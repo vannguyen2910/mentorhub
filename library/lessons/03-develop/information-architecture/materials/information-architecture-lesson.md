@@ -9,7 +9,7 @@
 
 ---
 
-<!-- **Sync note 2026-11-28 (reverse-sync từ deck Slides mới):** deck mới (https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6, 44 slide) được dựng lại theo skill slide-deck từ deck Claude Design 42 slide, nên khác cả lesson này lẫn outline cũ. Theo Deck edit rule, deck thắng; cấu trúc dưới đây lấy từ deck mới. Bản trước khi sync: `_archive/information-architecture-lesson-pre-deck-sync-2026-11-28.md` (và bản 2026-10-23). Key Concepts, Practice Activity và Assignment đã viết lại theo deck mới (2026-11-28, tiếng Việt, gửi trực tiếp cho học viên); "Coverage gaps" bên dưới ghi những gì lesson cũ có mà deck không còn. Cấu trúc buổi và coverage gaps: `_review/lesson-structure-and-gaps-2026-11-28.md`. -->
+<!-- **Sync note 2026-11-28 (reverse-sync từ deck Slides mới):** deck mới (https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6, 43 slide, sau khi Winnie xoá slide Activity) được dựng lại theo skill slide-deck từ deck Claude Design 42 slide, nên khác cả lesson này lẫn outline cũ. Theo Deck edit rule, deck thắng; cấu trúc dưới đây lấy từ deck mới. Bản trước khi sync: `_archive/information-architecture-lesson-pre-deck-sync-2026-11-28.md` (và bản 2026-10-23). Key Concepts, Practice Activity và Assignment đã viết lại theo deck mới (2026-11-28, tiếng Việt, gửi trực tiếp cho học viên); "Coverage gaps" bên dưới ghi những gì lesson cũ có mà deck không còn. Cấu trúc buổi và coverage gaps: `_review/lesson-structure-and-gaps-2026-11-28.md`. -->
 
 ## Key Concepts
 

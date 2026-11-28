@@ -2,7 +2,7 @@
 title: "Information Architecture"
 lesson_file: "information-architecture-lesson.md"
 level: ""
-slide_count: 44
+slide_count: 43
 duration: "120–135 min"      # [to confirm] khớp với lesson cũ; deck không ghi tổng giờ
 status: matches-built-deck
 built_deck: "https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6"
@@ -10,7 +10,7 @@ last_synced: 2026-11-28
 ---
 
 > **Source of truth:** `information-architecture-lesson.md`
-> Outline này được dựng lại từ deck Slides mới (44 slide, dựng theo skill slide-deck, deck wins theo Deck edit rule trong `CLAUDE.md`). Bản cũ (47 slide, từ deck Claude Design) nằm ở `_archive/information-architecture-slide-outline-pre-deck-sync-2026-11-28.md`.
+> Outline này được dựng lại từ deck Slides mới (43 slide, dựng theo skill slide-deck, deck wins theo Deck edit rule trong `CLAUDE.md`). Bản cũ (47 slide, từ deck Claude Design) nằm ở `_archive/information-architecture-slide-outline-pre-deck-sync-2026-11-28.md`.
 > Speaker notes chép nguyên văn từ deck, mỗi đoạn là một dòng `>`; chưa tách thành bullet nên `notes-audit.py` sẽ báo thiếu bullet. Ví dụ `bản nháp` vẫn chờ Winnie xác nhận.
 
 ---
@@ -28,10 +28,10 @@ last_synced: 2026-11-28
 
 ---
 
-## Slide structure — 44 slides
+## Slide structure — 43 slides
 
-- Arc: **Mở bài** (slide 1 đến 3) → **Phần 1** Inherited vs Evidence-Based (4 đến 6) → **Phần 2** Sitemap (7 đến 10) → **Phần 3** Card Sorting (11 đến 16) → **Phần 4** User Flows (17 đến 24) → **Phần 5** Process Map (25 đến 32) → **Phần 6** AI cho flow (33 đến 41) → **Activity và bài tập** (42, 43) → **Kết** (44).
-- Mọi activity dồn xuống cuối deck (Winnie chốt 2026-11-28). Deck có một Activity 30 phút (slide 42) và một bài tập về nhà (slide 43), cả hai chỉ còn user flow hoặc process map. Các Build, Hoạt động và Bảo vệ của outline cũ không còn trong deck.
+- Arc: **Mở bài** (slide 1 đến 3) → **Phần 1** Inherited vs Evidence-Based (4 đến 6) → **Phần 2** Sitemap (7 đến 10) → **Phần 3** Card Sorting (11 đến 16) → **Phần 4** User Flows (17 đến 24) → **Phần 5** Process Map (25 đến 32) → **Phần 6** AI cho flow (33 đến 41) → **Bài tập về nhà** (42) → **Kết** (43).
+- Mọi activity dồn xuống cuối deck (Winnie chốt 2026-11-28). Sau đó Winnie xoá slide Activity 30 phút, nên deck chỉ còn một bài tập về nhà (slide 42) cho user flow hoặc process map. Các Build, Hoạt động và Bảo vệ của outline cũ không còn trong deck.
 - Deck mới không còn Tree Testing, Defend Your IA và `ia-decision-record.md` ở dạng slide; cover vẫn nhắc `ia-decision-record.md` ở notes `[to confirm]`.
 - Phần 6 có hai slide thêm từ bài Explore Ideas: `ai-order` (bạn nghĩ trước, AI đến sau) và `ai-views` (một nguồn, nhiều view).
 - Deck mới không ghi thời lượng từng Phần. Số phút của outline cũ đã bỏ.
@@ -56,9 +56,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Buổi trước chúng ta đã chốt xong vấn đề. Hôm nay mở sang phần giải pháp, ở cấp độ cấu trúc.
+  > Buổi trước chúng ta đã xác định xong vấn đề. Hôm nay chúng ta chuyển sang phần giải pháp, ở cấp độ cấu trúc.
 
-  > Hôm nay không vẽ màn hình. Mọi thứ là cây, bộ thẻ, luồng hoặc hồ sơ quyết định. Đầu ra duy nhất là ia-decision-record.md, kèm một lần pitch cho người sở hữu mục bạn muốn dời.
+  > Hôm nay chúng ta không vẽ màn hình. Thay vào đó, chúng ta làm việc với cây, bộ thẻ, luồng và hồ sơ quyết định. Đầu ra duy nhất là ia-decision-record.md, kèm một lần pitch cho người sở hữu mục bạn muốn dời.
 
   > Cuối buổi, bạn bảo vệ phương án của mình trước chính người sở hữu mục đó.
 
@@ -133,9 +133,9 @@ last_synced: 2026-11-28
 
   > Một app ngân hàng có Cards, Loans, Savings vì mỗi mục do một team giữ. Khách chỉ hỏi: tiền của tôi đang ở đâu?
 
-  > IA là cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. Nó quyết định ba thứ: cái gì nằm ở đâu, tên gọi là gì, và đi tới đó bằng cách nào. Với người đã senior, chúng ta không định nghĩa dài dòng.
+  > IA là cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. Nó trả lời ba câu hỏi: cái gì nằm ở đâu, tên gọi là gì, và đi tới đó bằng cách nào.
 
-  > Vậy ai làm IA, và ai quyết định? Người làm là UX hoặc Product designer, hoặc IA specialist, cùng PM và content. Họ vẽ sitemap, chạy card sort và tree test rồi đề xuất cấu trúc. Người quyết định thường là PO, owner của từng mục, hoặc hệ thống cũ từ nhiều năm trước. Designer đề xuất, owner mới là người quyết định. Vì vậy cuối buổi bạn phải pitch cho owner, không chỉ vẽ cho đẹp.
+  > Vậy ai làm IA, và ai có quyền quyết định? Người làm là UX hoặc Product designer, hoặc IA specialist, cùng PM và content: họ vẽ sitemap, chạy card sort và tree test rồi đề xuất cấu trúc. Còn người quyết định thường là PO, owner của từng mục, hoặc chính hệ thống cũ từ nhiều năm trước. Designer chỉ đề xuất, owner mới là người quyết. Vì vậy cuối buổi bạn phải pitch cho owner, không chỉ vẽ cho đẹp.
 
   > Câu hỏi cho bạn: Sản phẩm của bạn có mục nào đặt tên theo team không?
 
@@ -316,7 +316,7 @@ last_synced: 2026-11-28
 ### DIAGRAM · Đọc kết quả card sort
 - Kicker: Cách đọc
 - Title: Đọc kết quả *card sort*
-- On-slide: Agreement cho bạn biết các nhóm. Divergence cho bạn biết vấn đề nằm ở đâu. | Thẻ “Đồ ăn của tôi bị trễ”: 15 người sort (số minh họa) | Nó đang ở đâu | 9 người · agreement | Hỗ trợ | 4 người | Đơn hàng | 2 người | Sáu người còn lại là divergence: thẻ này cần tìm được từ nhiều chỗ. | 5 người = pilot · khoảng 15 người = open sort đáng tin
+- On-slide: Agreement cho bạn biết các nhóm. Divergence cho bạn biết vấn đề nằm ở đâu. | Thẻ “Đồ ăn của tôi bị trễ”: 15 người sort (số minh họa) | Nó đang ở đâu | 9 người · agreement | Hỗ trợ | 4 người | Đơn hàng | 2 người | Sáu người còn lại là divergence: thẻ này cần tìm được từ nhiều chỗ.
 - Ví dụ: bản nháp (15 người sort thẻ “đồ ăn của tôi bị trễ”, số minh họa)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -403,7 +403,7 @@ last_synced: 2026-11-28
 
   > Một user flow cho task “Đặt và xác nhận một slot” không vẽ mười màn hình. Nó chỉ vẽ sáu bước và hai điểm quyết định.
 
-  > Chúng ta nói sớm: user flow không phải wireframe, vì nhiều người vẽ hộp màn hình rồi gọi là flow. Nó là các bước một user đi qua để xong một task, từ điểm vào đến kết quả. Nhấn vào “một người, một task”.
+  > Điều cần nói ngay từ đầu là user flow không phải wireframe, vì nhiều người vẽ hộp màn hình rồi gọi đó là flow. Nó là các bước một user đi qua để xong một task, từ điểm vào đến kết quả. Điểm cốt lõi là “một người, một task”.
 
   > Mục tiêu là xác định đường đi của task trước khi vẽ màn hình, và tìm ma sát cùng state còn thiếu khi sửa vẫn còn rẻ.
 
@@ -418,16 +418,16 @@ last_synced: 2026-11-28
 ### COMPARE · Phạm vi của user flow
 - Kicker: Phạm vi
 - Title: Phạm vi của *user flow*
-- On-slide: Trong phạm vi | Một user, một task, một điểm vào | Màn hình, hành động, quyết định | Những gì user nhìn thấy | Ngoài phạm vi | Các actor khác (admin, support, payment provider) | Việc hệ thống làm phía sau | Bàn giao nội bộ, thuộc về Process Map | Khi không có user flow | Thiết kế màn hình mà không biết trước và sau nó là gì | State lỗi và edge case chỉ lộ ra khi dev | Stakeholder cãi chi tiết màn hình khi chưa thống nhất cấu trúc task
+- On-slide: Trong phạm vi | Một user, một task, một điểm vào | Màn hình, hành động, quyết định | Những gì user nhìn thấy | Ngoài phạm vi | Các actor khác (admin, support, payment provider) | Việc hệ thống làm phía sau | Bàn giao nội bộ, thuộc về Process Map | Khi không có user flow | Thiết kế màn hình mà không biết trước và sau nó là gì | State lỗi và edge case chỉ lộ ra khi dev | Stakeholder cãi chi tiết màn hình khi chưa thống nhất cấu trúc của task
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
   > Phần lớn vấn đề thiết kế nằm ở flow, không nằm ở màn hình.
 
-  > Trong phạm vi của user flow là một user, một task, một điểm vào; màn hình, hành động, quyết định; và những gì user nhìn thấy. Ngoài phạm vi là các actor khác, việc hệ thống làm phía sau, và bàn giao nội bộ. Giữ phạm vi này giúp flow dễ đọc.
+  > Một user flow chỉ lo một user, một task và một điểm vào. Nó gồm màn hình, hành động và quyết định, tức là những gì user nhìn thấy. Các actor khác, việc hệ thống làm phía sau và bàn giao nội bộ thì để sang Process Map. Giữ phạm vi hẹp như vậy thì flow mới dễ đọc.
 
-  > Còn khi bỏ qua flow, chúng ta trả ba cái giá: thiết kế màn hình mà không biết trước và sau nó là gì; state lỗi và edge case chỉ lộ ra khi dev; và stakeholder cãi chi tiết màn hình khi chưa thống nhất cấu trúc của task.
+  > Nếu bỏ qua flow, chúng ta trả giá theo ba cách. Thiết kế màn hình mà không biết trước và sau nó là gì. State lỗi và edge case chỉ lộ ra khi dev. Còn stakeholder thì cãi chi tiết màn hình trong lúc chưa thống nhất cấu trúc của task.
 
 - 🎨 Visual hint: theo deck (slide 19, id `flow-scope`).
 
@@ -459,7 +459,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Năm hình mang toàn bộ ý nghĩa, và chúng ta đi qua trong khoảng một phút.
+  > Chỉ năm hình là đủ để vẽ một user flow.
 
   > Pill là điểm bắt đầu và kết thúc. Rectangle là một màn hình hoặc hành động của user. Diamond là điểm quyết định, và có đúng hai mũi tên ra, đều có nhãn như Yes và No. Arrow là hướng đi của flow. Note là ngữ cảnh không nhét vừa một hình, ví dụ “Friction: phải bấm 3 lần mới tới đây”.
 
@@ -479,9 +479,9 @@ last_synced: 2026-11-28
 
   > Ở bước cuối, màn hình xác nhận hiện “pending”, không phải “confirmed”. Tại sao lại là pending?
 
-  > Chúng ta đi từ trái sang phải, rồi xuống và quay ngược ở hàng hai. Dừng ở diamond “Slot còn trống?” và nhánh lỗi thanh toán.
+  > Flow đi từ trái sang phải, rồi xuống và quay ngược ở hàng hai. Hai chỗ đáng chú ý là diamond “Slot còn trống?” và nhánh lỗi thanh toán.
 
-  > Hãy để bạn đoán trước khi sang phần Process Map. Gợi ý đáp án: đơn vượt hạn mức tự duyệt và đang chờ Ops team. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân.
+  > Trước khi sang Process Map, bạn thử đoán vì sao lại là pending. Gợi ý đáp án: đơn vượt hạn mức tự duyệt và đang chờ Ops team. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân.
 
   > Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”. Câu trả lời nằm ở phần Process Map.
 
@@ -601,7 +601,7 @@ last_synced: 2026-11-28
 
   > Bước ba là đặt mỗi bước vào lane của người sở hữu, kể cả những bước user không bao giờ thấy. Bước bốn là đánh dấu handoff: mỗi mũi tên băng qua lane, và ghi rõ thứ được chuyển đi.
 
-  > Bước năm là tìm chỗ chờ, lặp, mồ côi. Bước sáu là so với user flow để thấy bước nào user chỉ cảm nhận như độ trễ. Đây là điểm ăn tiền của cả phương pháp.
+  > Bước năm là tìm chỗ chờ, lặp, mồ côi. Bước sáu là so với user flow để thấy bước nào user chỉ cảm nhận như độ trễ. Đây là bước cho thấy giá trị của cả phương pháp.
 
   > Câu hỏi cho bạn: Bước nào trong flow của bạn mà user chỉ cảm nhận như độ trễ?
 
@@ -732,9 +732,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Có một nghiên cứu đáng nhớ khi dùng AI để nghĩ ý. Nhóm nghiên cứu ở Wharton, đăng trên Nature Human Behaviour năm 2025, làm năm thí nghiệm brainstorming với một công cụ AI chat. AI nâng mức sáng tạo của từng ý, nhưng nhóm có AI cho tập ý hẹp hơn nhóm không có. Ví dụ trong một bài, ý của nhóm dùng AI trùng nhau tới 94%, còn nhóm không dùng AI thì không ý nào trùng. Đây là nhiệm vụ brainstorming đơn giản, nên chúng ta coi nó là một tín hiệu, chưa phải bằng chứng cho thiết kế sản phẩm thật.
+  > Nhóm nghiên cứu ở Wharton (đăng trên Nature Human Behaviour năm 2025) làm năm thí nghiệm brainstorming với một công cụ AI chat. AI nâng mức sáng tạo của từng ý, nhưng nhóm dùng AI lại cho tập ý hẹp hơn nhóm không dùng. Ở một đề bài, ý của nhóm dùng AI trùng nhau tới 94%, còn nhóm không dùng AI thì không ý nào trùng. Đây chỉ là nhiệm vụ brainstorming đơn giản, nên chúng ta xem nó là một tín hiệu, chưa phải bằng chứng cho thiết kế sản phẩm thật.
 
-  > Vì vậy thứ tự đúng là bạn nghĩ trước. Bạn viết cây, nhóm thẻ hoặc flow của mình rồi mới mở AI. Nếu hỏi AI trước, câu trả lời của nó thành ý số một và bạn bám theo.
+  > Vì vậy bạn nên nghĩ trước: viết cây, nhóm thẻ hoặc flow của mình rồi mới mở AI. Nếu hỏi AI trước, câu trả lời của nó thành ý số một và bạn dễ bám theo.
 
   > Sau khi có ý của mình, AI làm tốt việc mở rộng và phản biện. Hãy đổi đầu vào, ví dụ đưa ràng buộc khác hoặc hỏi “điều ngược lại là gì?”, thay vì xin thêm các ý cùng loại.
 
@@ -860,25 +860,6 @@ last_synced: 2026-11-28
 
 ---
 
-### MILESTONE · Vẽ user flow hoặc process map
-- Kicker: Activity · 30 phút
-- Title: Vẽ *user flow hoặc process map*
-- On-slide: 01 | Chọn một trong hai | User flow nếu cần biết user trải qua những gì, process map nếu cần biết ai làm gì phía sau | 02 | Vẽ | Cho Solution của bạn, từ điểm vào đến kết quả, và ghi rõ chỗ có friction | Note | Bạn có thể dùng AI ở bước này.
-- Giờ: 30 phút (theo deck)
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Activity 30 phút: bạn vẽ một user flow hoặc một process map cho Solution của bạn.
-
-  > Bạn chọn một trong hai theo câu hỏi cần trả lời, không theo thói quen. Cần biết user trải qua những gì thì vẽ user flow. Cần biết ai làm gì phía sau màn hình thì vẽ process map. Sau đó vẽ từ điểm vào đến kết quả, và ghi rõ chỗ có friction.
-
-  > Bạn có thể dùng AI để làm bước này, theo quy trình ở Phần 6.
-
-- 🎨 Visual hint: theo deck (slide 42, id `activity`).
-
----
-
 ### PRACTICE · User flow hoặc process map
 - Kicker: Practice
 - Title: *User flow hoặc process map*
@@ -895,7 +876,7 @@ last_synced: 2026-11-28
 
   > Bạn có thể dùng AI theo quy trình ở Phần 6, và nhớ file md là nguồn chuẩn. Mang kết quả sang buổi sau.
 
-- 🎨 Visual hint: TWO CARDS · theo deck (slide 43, id `homework`).
+- 🎨 Visual hint: TWO CARDS · theo deck (slide 42, id `homework`).
 
 ---
 
@@ -911,4 +892,4 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn còn câu hỏi nào không? Cảm ơn bạn.
 
-- 🎨 Visual hint: theo deck (slide 44, id `takeaway`).
+- 🎨 Visual hint: theo deck (slide 43, id `takeaway`).
