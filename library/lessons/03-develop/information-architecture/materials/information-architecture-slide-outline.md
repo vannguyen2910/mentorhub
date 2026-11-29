@@ -22,7 +22,7 @@ last_synced: 2026-11-28
 | Program | private-training / ux-class `[to confirm]` |
 | Track / session | Deck ghi "Buổi 5"; lesson cũ ghi session 04 và 05 (ui-ux-fundamentals) và (junior-to-mid-level) `[to confirm]` |
 | Stage | Develop |
-| Prior session | Synthesis & Problem Definition |
+| Prior session | Develop Solutions & Ideate (chọn solution) |
 | Next session | Design |
 | Running example | Food delivery (sitemap, card sort, user flow, process map); Travel Buddy ở phần AI |
 
@@ -56,11 +56,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Buổi trước chúng ta đã xác định xong vấn đề. Hôm nay chúng ta chuyển sang phần giải pháp, ở cấp độ cấu trúc.
+  > Buổi trước chúng ta đã chọn ra solution để theo tiếp. Hôm nay chúng ta làm rõ nó nằm ở đâu trong sản phẩm, ở cấp độ cấu trúc.
 
-  > Hôm nay chúng ta không vẽ màn hình. Thay vào đó, chúng ta làm việc với cây, bộ thẻ, luồng và hồ sơ quyết định. Đầu ra duy nhất là ia-decision-record.md, kèm một lần pitch cho người sở hữu mục bạn muốn dời.
-
-  > Cuối buổi, bạn bảo vệ phương án của mình trước chính người sở hữu mục đó.
+  > Hôm nay chúng ta không vẽ màn hình. Thay vào đó, chúng ta làm việc với cây, bộ thẻ và luồng. Đầu ra là một user flow hoặc process map cho Solution của bạn.
 
   > Câu hỏi cho bạn: Bạn đã bao giờ thử vẽ lại menu của sản phẩm mình đang làm chưa?
 
@@ -68,19 +66,19 @@ last_synced: 2026-11-28
 
 ---
 
-### STATEMENT · Brief của bạn đã nói vấn đề là gì. Nhưng chưa nói mọi thứ đang nằm ở đâu.
+### STATEMENT · Buổi trước bạn đã chọn solution. Nhưng chưa nói nó nằm ở đâu trong sản phẩm.
 - Kicker: Buổi trước mình dừng ở đâu
-- Title: Brief của bạn đã nói vấn đề là gì.\n*Nhưng chưa nói mọi thứ đang nằm ở đâu.*
-- On-slide: Kết luận chẩn đoán, giờ đặt lại thành một câu hỏi về cấu trúc.
+- Title: Buổi trước bạn đã chọn solution.\n*Nhưng chưa nói nó nằm ở đâu trong sản phẩm.*
+- On-slide: Solution đã chọn từ buổi Develop Solutions, giờ đặt lại thành một câu hỏi về cấu trúc.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Chúng ta đọc to bản chẩn đoán của buổi trước, giữ nguyên chữ. Câu chẩn đoán nằm trong brief của bạn, nên bạn tự đọc, không ai đọc thay.
+  > Buổi trước chúng ta đi từ insight đến opportunity, rồi chọn ra solution đáng làm tiếp. Solution đó là điểm xuất phát của buổi hôm nay.
 
-  > Slide này chuyển chúng ta từ “vấn đề là gì” sang “vấn đề nằm ở đâu trong cấu trúc”. Câu trả lời thường là ở ba nơi, của ba team, và đó là chất liệu của cả buổi hôm nay.
+  > Slide này chuyển chúng ta từ “làm gì” sang “nó nằm ở đâu trong cấu trúc”. Câu trả lời thường là ở ba nơi, của ba team, và đó là chất liệu của cả buổi hôm nay.
 
-  > Câu hỏi cho bạn: Vấn đề này đang nằm ở đâu trong sản phẩm của bạn?
+  > Câu hỏi cho bạn: Solution bạn chọn ở buổi trước sẽ nằm ở đâu trong sản phẩm của bạn?
 
 - 🎨 Visual hint: theo deck (slide 2, id `statement-last`).
 
@@ -472,7 +470,7 @@ last_synced: 2026-11-28
 ### DIAGRAM · Đặt và xác nhận một slot
 - Kicker: Ví dụ
 - Title: Đặt và xác nhận một slot
-- On-slide: Start | Chọn slot | Slot còn trống? | Thanh toán | Xem lại đặt chỗ | Thanh toán OK? | Đã xác nhận | End | YES | NO | YES | NO | Màn hình hiện “pending”, không phải “confirmed”. | Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”.
+- On-slide: Start | Chọn slot | Slot còn trống? | Thanh toán | Xem lại đặt chỗ | Thanh toán OK? | Đã xác nhận | End | YES | NO | YES | NO | Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”.
 - Ví dụ: có (đặt và xác nhận một slot; màn hình hiện “pending”)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -551,13 +549,13 @@ last_synced: 2026-11-28
   - What: Công việc chuyển qua lại giữa các actor, từ trigger đến kết quả, gồm cả phần user không thấy.
   - Why: Nhìn rõ handoff, phụ thuộc và bottleneck, và tìm bước user không hề cần.
   - When: Khi có hơn một actor, khi flow ổn nhưng user vẫn bị trễ, trước khi bàn giao cho engineering, hoặc để thống nhất ai chịu trách nhiệm bước nào.
-- Ví dụ: bản nháp (hoàn tiền: “Đang xử lý” suốt ba ngày)
+- Ví dụ: bản nháp (đặt và xác nhận một slot: màn hình “pending”, đơn chờ ở lane Ops team)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Khách bấm “Hoàn tiền” và thấy “Đang xử lý” suốt ba ngày. User flow chỉ có ba bước. Vậy đơn đang nằm ở đâu?
+  > Nhớ lại màn hình “pending” ở ví dụ đặt và xác nhận một slot. User flow chỉ cho thấy những gì user thấy, nên không cho biết đơn đang nằm ở đâu.
 
-  > Process map là công việc chuyển qua lại giữa các actor, từ trigger đến kết quả, gồm cả phần user không thấy. Ở ví dụ này có bốn lane: User, System, Support, Finance, và đơn nằm chờ ở lane Finance. User flow đi theo một người, còn process map cho thấy cả vận hành.
+  > Process map là công việc chuyển qua lại giữa các actor, từ trigger đến kết quả, gồm cả phần user không thấy. Ở ví dụ đặt slot, đơn nằm chờ ở lane Ops team. User flow đi theo một người, còn process map cho thấy cả vận hành.
 
   > Mục tiêu là lộ ra handoff, phụ thuộc, nút thắt cổ chai, và tìm bước tồn tại vì cách tổ chức hoặc hệ thống được xây, không vì user cần.
 
@@ -573,11 +571,11 @@ last_synced: 2026-11-28
 - Kicker: Phạm vi
 - Title: Phạm vi của *process map*
 - On-slide: Trong phạm vi | Nhiều actor | Front-stage và back-stage | Từ đầu đến cuối, từ trigger đến kết quả | Ngoài phạm vi | Layout và chi tiết màn hình | Cảm xúc và quyết định của một user | Tóm lại | Cùng task | Cùng flow | Khung nhìn rộng hơn
-- Ví dụ: có (ví dụ hoàn tiền ở slide trước)
+- Ví dụ: có (ví dụ đặt slot ở Phần 4)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Ở ví dụ hoàn tiền, process map bàn về điều gì, và không bàn về điều gì?
+  > Ở ví dụ đặt slot, process map bàn về điều gì, và không bàn về điều gì?
 
   > Trong phạm vi: nhiều actor, front-stage và back-stage, và đi từ trigger đến kết quả.
 
@@ -629,21 +627,21 @@ last_synced: 2026-11-28
 
 ---
 
-### DIAGRAM · Đặt và giao đồ ăn
-- Kicker: Ví dụ
-- Title: Đặt và giao đồ ăn
-- On-slide: Khách | App | Nhà hàng | Shipper | Đặt món | Chọn món khác | Nhận món | Gửi đơn | Báo hết món | Theo dõi đơn | Còn món? | Lấy món | NO | YES
-- Ví dụ: có (đặt và giao một đơn đồ ăn, bốn lane)
+### DIAGRAM · Đặt và xác nhận một slot
+- Kicker: Ví dụ · Cùng task
+- Title: Đặt và xác nhận một slot
+- On-slide: User | System | Payment provider | Ops team | Bấm Pay | Khoá slot | Kiểm tra thẻ | Vượt hạn mức | cần duyệt | Thấy “pending” | Ops review | Xác nhận | Email xác nhận | Màn hình “pending” khớp với bước chờ ở lane Ops team: đơn vượt hạn mức tự duyệt.
+- Ví dụ: bản nháp (đặt và xác nhận một slot, bốn lane: User, System, Payment provider, Ops team; cùng task với slide 22)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Bạn đặt món, thanh toán xong, rồi nhận tin “món đã hết”. User flow chỉ thấy ba bước. Vậy chuyện gì xảy ra ở giữa?
+  > Quay lại task “đặt và xác nhận một slot”. Ở user flow, user thấy màn hình hiện “pending” mà không biết vì sao. Process map của cùng task trả lời câu hỏi đó.
 
-  > Cùng task, nhưng ở đây có bốn lane: Khách, App, Nhà hàng, Shipper. Chúng ta lần theo handoff từ App sang Nhà hàng: nhà hàng là bên duy nhất biết món còn hay hết. Trong lúc lane Nhà hàng kiểm tra đơn, lane Khách yên lặng, và đó là lúc khách chỉ thấy “đang xử lý”.
+  > Có bốn lane: User, System, Payment provider và Ops team. User bấm Pay, System khoá slot, rồi Payment provider kiểm tra thẻ. Sau đó System thấy đơn vượt hạn mức tự duyệt, nên cùng lúc làm hai việc: hiện “pending” cho user và chuyển đơn sang Ops team để review. Handoff sang Ops team là chỗ đơn phải chờ.
 
-  > Cách sửa nằm ở quy trình, không nằm ở màn hình: đồng bộ tồn kho với app, hoặc báo hết món trước khi thanh toán.
+  > Chỉ khi Ops team duyệt xong, System mới xác nhận và user mới nhận email xác nhận. Vì vậy cách sửa nằm ở quy trình, không nằm ở màn hình: nâng hạn mức tự duyệt, hoặc nói rõ cho user rằng đơn đang chờ duyệt và chờ trong bao lâu.
 
-  > Câu hỏi cho bạn: Nếu app báo hết món trước khi thanh toán, bao nhiêu đơn không phải huỷ?
+  > Câu hỏi cho bạn: Task của bạn có bước nào phải chờ một team khác duyệt, mà user chỉ thấy là “đang xử lý”?
 
 - 🎨 Visual hint: SCHEMATIC · theo deck (slide 30, id `pm-example`).
 
@@ -671,15 +669,15 @@ last_synced: 2026-11-28
 - Kicker: So sánh
 - Title: User Flow vs *Process Map*
 - On-slide: User Flow | Process Map | Góc nhìn | Một user | Cả tổ chức | Câu hỏi | User trải qua những gì? | Ai làm gì, và công việc chờ ở đâu? | Hiển thị | Chỉ front-stage | Front-stage và back-stage | Hình dùng | Pill, Rectangle, Diamond, Arrow, Note | Thêm Swimlane, Parallelogram, Handoff arrow | Thứ tự | Vẽ trước | Vẽ sau, thu nhỏ khung
-- Ví dụ: bản nháp (đặt một phần cơm trưa và biết khi nào nó tới)
+- Ví dụ: bản nháp (đặt và xác nhận một slot, cùng task với slide 22 và 30)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
   > Chúng ta so sánh hai sơ đồ theo năm dòng. Về góc nhìn, user flow là một user, còn process map là cả tổ chức. Câu hỏi của user flow là user trải qua những gì, còn của process map là ai làm gì và công việc chờ ở đâu. User flow chỉ có front-stage, process map có cả front-stage và back-stage. Về hình, process map dùng thêm swimlane, parallelogram và handoff arrow. Về thứ tự, chúng ta vẽ flow trước, rồi vẽ map sau, thu nhỏ khung.
 
-  > Thử với task “đặt một phần cơm trưa và biết khi nào nó tới”. User flow có sáu bước: mở app, chọn quán, chọn món, thanh toán, theo dõi đơn, nhận hàng. Flow này có vấn đề gì không? Thường bạn sẽ thấy nó ổn và rõ ràng.
+  > Thử lại với task “đặt và xác nhận một slot”. User flow chỉ có những gì user thấy: chọn slot, thanh toán, xác nhận. Flow này có vấn đề gì không? Thường bạn sẽ thấy nó ổn và rõ ràng.
 
-  > Process map của cùng task có bốn lane: Khách, App, Quán, Tài xế. Có ba handoff: App sang Quán, Quán sang Tài xế, Tài xế sang App. Màn hình theo dõi chỉ đứng yên khi quán chưa bấm xong hoặc tài xế đang chờ món, và khách chỉ cảm nhận là app chậm. Cách sửa nằm ở quy trình, bằng cách báo “quán đang chuẩn bị” và ước tính thời gian nấu, không phải làm đẹp màn hình theo dõi.
+  > Process map của cùng task có bốn lane: User, System, Payment provider và Ops team. Có hai handoff mà user không thấy: System sang Payment provider để kiểm tra thẻ, và System sang Ops team để review. Màn hình “pending” chỉ đứng yên khi đơn đang chờ Ops team, và user chỉ cảm nhận là app chậm. Cách sửa nằm ở quy trình, bằng cách nói rõ đơn đang chờ duyệt và chờ trong bao lâu, không phải làm đẹp màn hình.
 
   > Câu hỏi cho bạn: Task của bạn có actor nào mà user không bao giờ thấy, và khi nào bạn dừng ở user flow mà không cần process map?
 

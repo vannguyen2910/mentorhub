@@ -179,7 +179,7 @@ Mỗi cặp nhu cầu của user và hệ quả cho flow là một quyết đị
 **What it is**
 Process map là sơ đồ cho thấy công việc chuyển qua lại giữa các actor (user, hệ thống, team nội bộ và bên thứ ba) từ trigger cho đến khi ra kết quả. User flow đi theo đường của một người. Process map cho thấy toàn bộ vận hành phía sau, kể cả phần user không bao giờ nhìn thấy.
 
-Ví dụ, khách bấm “Hoàn tiền” và thấy “Đang xử lý” suốt ba ngày. User flow chỉ có ba bước. Process map có bốn lane: User, System, Support, Finance, và đơn nằm chờ ở lane Finance. Màn hình không sai. Quy trình mới sai.
+Ví dụ, ở task “đặt và xác nhận một slot”, user thấy màn hình “pending” mà user flow không giải thích được vì sao. Process map của cùng task có bốn lane: User, System, Payment provider và Ops team, và đơn nằm chờ ở lane Ops team. Màn hình không sai. Quy trình mới sai.
 
 **Why use it**
 Nhìn rõ chỗ bàn giao (handoff), chỗ phụ thuộc lẫn nhau và chỗ nghẽn (bottleneck). Từ đó tìm ra những bước chỉ có vì cách tổ chức hoặc hệ thống được dựng, chứ user không hề cần.
@@ -218,10 +218,10 @@ Process map dùng lại năm hình của user flow, thêm hai thứ mới: hình
 | **Parallelogram** | Bước tự động của hệ thống | Khóa slot, gửi email, kiểm tra thẻ |
 | **Handoff arrow** | Công việc băng qua các lane | System → Ops team: “cần duyệt” |
 
-**Ví dụ: Đặt và giao đồ ăn**
-Bạn đặt món, thanh toán xong, rồi nhận tin “món đã hết”. User flow chỉ thấy ba bước. Process map của cùng task có bốn lane: Khách, App, Nhà hàng, Shipper. Handoff từ App sang Nhà hàng là chỗ quyết định: nhà hàng là bên duy nhất biết món còn hay hết. Trong lúc lane Nhà hàng kiểm tra đơn, lane Khách yên lặng, và đó là lúc khách chỉ thấy “đang xử lý”.
+**Ví dụ: Đặt và xác nhận một slot**
+Ở user flow, user bấm Pay rồi thấy màn hình “pending” và không biết vì sao. Process map của cùng task có bốn lane: User, System, Payment provider và Ops team. User bấm Pay, System khoá slot, Payment provider kiểm tra thẻ. Sau đó System thấy đơn vượt hạn mức tự duyệt, nên vừa hiện “pending” cho user vừa chuyển đơn sang Ops team để review. Handoff sang Ops team là chỗ đơn phải chờ, và user chỉ cảm nhận nó là “đang xử lý”.
 
-Cách sửa nằm ở quy trình, không nằm ở màn hình: đồng bộ tồn kho với app, hoặc báo hết món trước khi thanh toán.
+Cách sửa nằm ở quy trình, không nằm ở màn hình: nâng hạn mức tự duyệt, hoặc nói rõ cho user rằng đơn đang chờ duyệt và chờ trong bao lâu.
 
 **Quay lại câu hỏi “pending”**
 Ở ví dụ đặt slot, màn hình hiện “pending” vì đơn vượt hạn mức tự duyệt và đang chờ Ops team. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân. Cách sửa là tự động duyệt dưới một hạn mức và hiển thị trạng thái duyệt cho user.
