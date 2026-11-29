@@ -2,14 +2,14 @@
 
 **Type:** Lesson
 **Duration:** 120–135 minutes
-**Audience:** Intermediate
+**Audience:** Junior to mid
 **Methods:** Card Sorting · Sitemaps · User Flows · Process Map · AI Workflow for Flows
 **Programs:** ui-ux-fundamentals:04, junior-to-mid-level:05
 **Slides:** https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6
 
 ---
 
-<!-- **Sync note 2026-11-28 (reverse-sync từ deck Slides mới):** deck mới (https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6, 43 slide, sau khi Winnie xoá slide Activity) được dựng lại theo skill slide-deck từ deck Claude Design 42 slide, nên khác cả lesson này lẫn outline cũ. Theo Deck edit rule, deck thắng; cấu trúc dưới đây lấy từ deck mới. Bản trước khi sync: `_archive/information-architecture-lesson-pre-deck-sync-2026-11-28.md` (và bản 2026-10-23). Key Concepts, Practice Activity và Assignment đã viết lại theo deck mới (2026-11-28, tiếng Việt, gửi trực tiếp cho học viên); "Coverage gaps" bên dưới ghi những gì lesson cũ có mà deck không còn. Cấu trúc buổi và coverage gaps: `_review/lesson-structure-and-gaps-2026-11-28.md`. -->
+<!-- **Sync note 2026-11-28 (reverse-sync từ deck Slides mới):** deck mới (https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6, 43 slide, sau khi Winnie xoá slide Activity) được dựng lại theo skill slide-deck từ deck Claude Design 42 slide, nên khác cả lesson này lẫn outline cũ. Theo Deck edit rule, deck thắng; cấu trúc dưới đây lấy từ deck mới. Bản trước khi sync: `_archive/information-architecture-lesson-pre-deck-sync-2026-11-28.md` (và bản 2026-10-23). Key Concepts và Assignment đã viết lại theo deck mới (2026-11-28, tiếng Việt, gửi trực tiếp cho học viên); "Coverage gaps" bên dưới ghi những gì lesson cũ có mà deck không còn. Cấu trúc buổi và coverage gaps: `_review/lesson-structure-and-gaps-2026-11-28.md`. -->
 
 ## Key Concepts
 
@@ -19,7 +19,7 @@ IA (Information Architecture) là cách tổ chức, đặt tên và sắp xếp
 
 Ví dụ, một app ngân hàng có các mục Cards, Loans, Savings vì mỗi mục do một team sản phẩm giữ. Khách hàng chỉ hỏi một câu: tiền của tôi đang ở đâu?
 
-Người làm IA thường là UX hoặc Product designer, hoặc IA specialist, cùng PM và content. Họ vẽ sitemap, chạy card sort và tree test, rồi đề xuất cấu trúc. Người quyết định thường là PO, owner của từng mục, hoặc một hệ thống cũ từ nhiều năm trước. Designer đề xuất, owner là người quyết định cuối. Vì vậy một cấu trúc mới cần đủ bằng chứng để thuyết phục owner, không chỉ đẹp trên giấy.
+Người làm IA thường là UX hoặc Product designer, hoặc IA specialist, cùng PM và content. Họ vẽ sitemap, chạy card sort và tree test (cho người dùng tìm thử một mục trong cây chữ để kiểm tra cấu trúc), rồi đề xuất cấu trúc. Người quyết định thường là PO, owner của từng mục, hoặc một hệ thống cũ từ nhiều năm trước. Designer đề xuất, owner là người quyết định cuối. Vì vậy một cấu trúc mới cần đủ bằng chứng để thuyết phục owner, không chỉ đẹp trên giấy.
 
 ---
 
@@ -65,8 +65,24 @@ Sitemap của một app giao đồ ăn có năm mục cấp 1: Home, Search, Off
 
 Một khách lo vì đơn trễ có hai chỗ để tìm: Track trong Orders, hoặc Order issues trong Account. Hai chỗ đó do hai team giữ. Khách đang lo, còn cấu trúc lại đẩy việc tìm câu trả lời sang nhiều team khác nhau. Đây là bước kiểm kê, không phải phán xét, nên không đổ lỗi cho team nào.
 
+**Sitemap, IA và navigation**
+Ba thứ này hay bị gọi nhầm là một. IA là hệ thống tổ chức, đặt tên và sắp xếp nội dung. Sitemap chỉ là một bản vẽ của hệ thống đó, một cái cây các màn hình và mục. Navigation là phần user thấy và bấm, như menu và tab. Theo Nielsen Norman Group (NN/g), navigation giống phần nổi của tảng băng nằm trên IA, nên một menu đẹp chưa chứng minh IA đúng. NN/g từng đo trang sitemap trên website: ở lần thứ hai chỉ 7% người dùng tìm đến nó khi cần hiểu cấu trúc site, giảm từ 27% ở lần thứ nhất. Đây là trang sitemap cho khách truy cập, không phải sitemap làm công cụ nội bộ. Sitemap trong bài này là công cụ cho team.
+
+**Kiểm kê trước khi vẽ**
+Trước khi vẽ cây, bạn kiểm kê: mở sản phẩm thật, đi qua từng màn hình hoặc mục, và ghi mỗi mục một dòng gồm ID, cấp trong cây, tên màn hình, owner và loại nội dung. Nhiều hướng dẫn còn thêm URL, từ khoá và mô tả. Về độ sâu, một hướng dẫn nói hầu hết website nằm gọn trong hai cấp và chỉ thêm cấp ba khi còn quá nhiều trang con; một hướng dẫn khác nhắc rằng trang càng xa trang chủ thì càng khó tìm. Cột Owner là cột các hướng dẫn thường không có, nhưng ở bài này nó quan trọng nhất: khi cả một nhánh thuộc về một team, đó là dấu hiệu sơ đồ tổ chức.
+
+| ID | Cấp | Màn hình | Owner | Loại |
+|---|---|---|---|---|
+| S01 | 1 | Orders | Operations | Danh sách |
+| S02 | 2 | Current | Operations | Danh sách |
+| S03 | 2 | Order detail | Operations | Chi tiết |
+| S04 | 3 | Track | Operations | Theo dõi |
+| S05 | 2 | Help Centre | Customer Service | Hỗ trợ |
+
+(Bảng trên là ví dụ minh họa cho một app giao đồ ăn.)
+
 **Ví dụ: Travel Buddy**
-Một sitemap do AI dựng từ kết quả card sort: bảy nhóm dưới một app (Onboarding, Dashboard, Discover, Plan / Trip, Connect, Journal / Memories, Profile & Settings). Hai nhóm đầu là lối vào và điểm quay về. Năm nhóm sau là content pillar. Đường cam đánh dấu giả thuyết rủi ro nhất: user có thể gộp Discover và Plan / Trip thành một nhóm.
+Một sitemap do AI dựng từ kết quả card sort: bảy nhóm dưới một app (Onboarding, Dashboard, Discover, Plan / Trip, Connect, Journal / Memories, Profile & Settings). Hai nhóm đầu là lối vào và điểm quay về. Năm nhóm sau là content pillar. Giả thuyết rủi ro nhất là user có thể gộp Discover và Plan / Trip thành một nhóm (trên hình gốc được đánh dấu bằng đường cam).
 
 ---
 
@@ -93,6 +109,9 @@ Card sort phơi bày mental model của user, thay cho cấu trúc theo team hay
 
 Hãy chọn định dạng theo câu hỏi bạn cần trả lời: bạn đang cần biết nhóm, hay cần biết nhãn? Ví dụ, một app giao đồ ăn có ba nhóm Orders, Help, Account. Nếu team chưa chắc khách nhóm thế nào thì chạy open. Nếu team chỉ muốn biết tên gọi có dễ hiểu không thì chạy closed. Với dự án nhỏ, bạn có thể bắt đầu bằng open sort 5 người rồi quyết định bước tiếp theo.
 
+**Viết thẻ cho đúng**
+Card sort chỉ tốt khi bộ thẻ tốt. Thẻ lấy từ chính sitemap bạn vừa vẽ, mỗi thẻ là một nội dung hoặc màn hình có thật. Nhiều hướng dẫn nêu khoảng 30 đến 60 thẻ, và sort quá dài thì nhóm ở cuối phiên thường kém chất lượng hơn (đây là mức nhiều hướng dẫn thực hành nêu, không phải quy tắc cứng). Nhãn phải trung tính: người tham gia hay nhóm theo chữ trùng chứ không theo ý nghĩa, nên tránh các thẻ chứa cùng một cụm từ và tránh ngôn ngữ nội bộ của team. Ví dụ, hai thẻ “Hoàn tiền” và “Hoàn tiền đơn trễ” dễ bị gom chỉ vì cùng chữ “Hoàn tiền”. Giữ mọi thẻ cùng một định dạng, và nhờ một đồng nghiệp sort thử trước khi gửi cho người tham gia.
+
 **Đọc kết quả: agreement và divergence**
 Giả sử 15 người sort thẻ “đồ ăn của tôi bị trễ”: chín người xếp vào nhóm “Nó đang ở đâu”, bốn người vào “Hỗ trợ”, hai người vào “Đơn hàng”. Đây là số minh họa.
 
@@ -101,10 +120,13 @@ Giả sử 15 người sort thẻ “đồ ăn của tôi bị trễ”: chín n
 
 Agreement cho bạn biết các nhóm. Divergence cho bạn biết vấn đề nằm ở đâu.
 
-Khi báo kết quả, hãy nói cỡ mẫu ngay câu đầu. Năm người là pilot. Với open sort, khoảng 15 người mới đáng tin.
+Khi báo kết quả, hãy nói cỡ mẫu ngay câu đầu. Năm người là mức thử nhanh. Khoảng 15 người cho kết quả khá ổn định (Tullis và Wood, 2004: tương quan khoảng 0,90 so với kết quả của 168 người), và 20 đến 30 người ổn định hơn. Trong nghiên cứu đó bộ thẻ có 46 thẻ, nên đây là mức tham khảo chứ không phải quy tắc cứng.
+
+**Từ kết quả đến cấu trúc**
+Card sort cho một cấu trúc nháp, chưa phải cấu trúc cuối. Bạn chuẩn hoá tên nhóm (gộp các tên cùng nghĩa), đọc ma trận tương đồng (ô càng đậm thì càng nhiều người xếp hai thẻ chung nhóm), đặt tên các nhóm chính rồi vẽ cây nháp. Sau đó kiểm tra cây nháp với một nhóm người mới bằng tree test, đo tỉ lệ người tìm đúng chỗ; không dùng lại những người đã sort vì họ đã biết cấu trúc. Một case công khai (từ bài viết của một designer, không phải nghiên cứu có kiểm soát): ở Guggenheim, closed sort cho thấy người tham gia chỉ xếp khớp danh mục hiện có khoảng một nửa (52%); team viết lại nhãn, nhưng tree test sau đó không cải thiện, và tác giả cho là do nhóm người tham gia khác. Vì vậy kết quả card sort là một câu hỏi mới chứ chưa phải câu trả lời cuối.
 
 **Ví dụ: Travel Buddy**
-Một card sort do AI dựng từ Solution Pool, gồm năm nhóm: Discover (6 thẻ), Plan / Trip (7), Connect (5), Journal / Memories (5) và Settings / Account (3). Mỗi thẻ là một solution mang ID (D1, P3, C2…) nên truy ngược được nguồn. Đường cam là giả thuyết cần test. Đây là bản nháp của team, chưa phải kết quả của user. Open sort với user thật mới cho biết họ nhóm thế nào.
+Một card sort do AI dựng từ Solution Pool, gồm năm nhóm: Discover (6 thẻ), Plan / Trip (7), Connect (5), Journal / Memories (5) và Settings / Account (3). Mỗi thẻ là một solution mang ID (D1, P3, C2…) nên truy ngược được nguồn. Giả thuyết cần test là user có gộp Discover và Plan / Trip thành một nhóm không (trên hình gốc được đánh dấu bằng đường cam). Đây là bản nháp của team, chưa phải kết quả của user. Open sort với user thật mới cho biết họ nhóm thế nào.
 
 **Ví dụ: ReferPlus 2019**
 Một bài card sort làm trực tiếp trên whiteboard cho một sản phẩm có hai nhóm user là recruiter và headhunter. Đầu ra là cấu trúc navigation và sitemap. Phương pháp tốt, nhưng người tham gia là team nội bộ nên kết quả chỉ phản ánh giả định của team. Để gọi nó là evidence-based, cần chạy lại cùng bài sort với recruiter và headhunter thật, rồi tree test.
@@ -143,14 +165,14 @@ Khi không có user flow, bạn trả ba cái giá: thiết kế màn hình mà 
 |---|---|---|
 | **Pill** | Điểm bắt đầu và kết thúc | “User mở app”, “Đã xác nhận đặt chỗ” |
 | **Rectangle** | Một màn hình hoặc hành động của user | Xem danh sách slot, bấm “Pay” |
-| **Diamond** | Điểm quyết định, có đúng hai mũi tên ra | “Slot còn trống không?”, “Thanh toán thành công?” |
+| **Diamond** | Điểm quyết định. Trong bài này mỗi diamond có đúng hai mũi tên ra | “Slot còn trống không?”, “Thanh toán thành công?” |
 | **Arrow** | Hướng đi của flow, gắn nhãn cho nhánh | Yes / No, Success / Error |
 | **Note** | Ngữ cảnh không nhét vừa một hình | “Friction: phải bấm 3 lần mới tới đây” |
 
 Dùng hình nhất quán thì cả team đọc được flow mà không cần giải thích. Nếu bạn cần hình thứ sáu, đó thường là một bước của hệ thống, tức là chuyện của Process Map.
 
 **Ví dụ: Đặt và xác nhận một slot**
-Start → xem danh sách slot → chọn slot → ◇ Slot còn trống? (No → quay lại danh sách slot) → xem lại đặt chỗ → thanh toán → ◇ Thanh toán OK? (No → lỗi, thử lại hoặc đổi phương thức) → đã xác nhận → End.
+Start → chọn slot → ◇ Slot còn trống? (No → End) → thanh toán và xem lại đặt chỗ → ◇ Thanh toán OK? (No → quay lại thanh toán) → đã xác nhận → End.
 
 Ở bước cuối, màn hình xác nhận hiện “pending”, không phải “confirmed”. Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao lại hiện “pending”. Câu trả lời nằm ở phần Process Map.
 
@@ -159,7 +181,7 @@ Start → xem danh sách slot → chọn slot → ◇ Slot còn trống? (No →
 - Flow dài hơn mức cần thiết vì nội dung nằm sai chỗ trong IA.
 - Thiếu state: empty, error, loading, success.
 
-Một task cốt lõi mà dài hơn bảy bước thì nhiều khả năng lỗi nằm ở IA, không phải ở thiết kế màn hình.
+Theo kinh nghiệm của bài này, một task cốt lõi mà dài hơn bảy bước thì nhiều khả năng lỗi nằm ở IA, không phải ở thiết kế màn hình. Đây là ngưỡng thực hành, không phải con số từ nghiên cứu.
 
 **Đánh giá từng bước bằng JTBD**
 JTBD (Jobs-to-Be-Done) cho bạn một cách đọc flow: với mỗi bước, hãy hỏi bước này giúp user tiến gần job của họ, hay chỉ là friction do hệ thống tự tạo ra. Ví dụ, với job “tôi muốn biết đơn có tới kịp trước 7 giờ không”, hệ quả cho flow là hiển thị giờ dự kiến ngay ở màn hình đầu tiên, không bắt user bấm vào từng đơn.
@@ -219,12 +241,9 @@ Process map dùng lại năm hình của user flow, thêm hai thứ mới: hình
 | **Handoff arrow** | Công việc băng qua các lane | System → Ops team: “cần duyệt” |
 
 **Ví dụ: Đặt và xác nhận một slot**
-Ở user flow, user bấm Pay rồi thấy màn hình “pending” và không biết vì sao. Process map của cùng task có bốn lane: User, System, Payment provider và Ops team. User bấm Pay, System khoá slot, Payment provider kiểm tra thẻ. Sau đó System thấy đơn vượt hạn mức tự duyệt, nên vừa hiện “pending” cho user vừa chuyển đơn sang Ops team để review. Handoff sang Ops team là chỗ đơn phải chờ, và user chỉ cảm nhận nó là “đang xử lý”.
+Ở user flow, user bấm Pay rồi thấy màn hình “pending” và không biết vì sao. Process map của cùng task có bốn lane: User, System, Payment provider và Ops team. User bấm Pay, System khoá slot, Payment provider kiểm tra thẻ. Sau đó System thấy đơn vượt hạn mức tự duyệt, nên vừa hiện “pending” cho user vừa chuyển đơn sang Ops team để review. Handoff sang Ops team là chỗ đơn phải chờ, và user chỉ cảm nhận nó là “đang xử lý”. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân.
 
 Cách sửa nằm ở quy trình, không nằm ở màn hình: nâng hạn mức tự duyệt, hoặc nói rõ cho user rằng đơn đang chờ duyệt và chờ trong bao lâu.
-
-**Quay lại câu hỏi “pending”**
-Ở ví dụ đặt slot, màn hình hiện “pending” vì đơn vượt hạn mức tự duyệt và đang chờ Ops team. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân. Cách sửa là tự động duyệt dưới một hạn mức và hiển thị trạng thái duyệt cho user.
 
 **User Flow vs Process Map**
 
@@ -280,7 +299,9 @@ Mỗi dòng ghi ID, lane, label, bước tiếp theo, nguồn và status (stated
 | S01 | Traveler | Mở app | S02 | Solution đã chốt | stated |
 | S02 | Travel Buddy | Hiện tip ngay, không cần tài khoản | S03 | Solution đã chốt | stated |
 | S03 | Traveler | Muốn lưu tip hoặc nhắn tin? | S04 / S05 | Opportunities | stated |
-| S06 | Travel Buddy | Kiểm duyệt tip trước khi hiện | ? | — | unknown |
+| S04 | Traveler | Trả lời ba câu hỏi, đặt kiểm soát vị trí | S06 | Opportunities | stated |
+| S05 | Local | Viết tip | S06 | Solution Pool | stated |
+| S06 | Travel Buddy | Kiểm duyệt tip trước khi hiện | ? | chưa có | unknown |
 
 Dòng S06 là unknown vì các file không nói ai kiểm duyệt tip. AI không được đoán, và đây là câu hỏi bạn mang đi hỏi team. Một file md không có dòng unknown nào là dấu hiệu đáng ngờ. Dòng unknown giữ nguyên cho đến khi bạn tìm được câu trả lời.
 
@@ -318,33 +339,9 @@ Mỗi điểm dừng là một câu hỏi có đáp án có hoặc không.
 
 ---
 
-## Practice Activity — Vẽ user flow hoặc process map · 30 min
-
-Bạn vẽ một user flow hoặc một process map cho Solution của mình, từ điểm vào đến kết quả.
-
-**Steps:**
-
-1. **Chọn một trong hai** theo câu hỏi bạn cần trả lời, không theo thói quen.
-   - **User flow** nếu bạn cần biết user trải qua những gì.
-   - **Process map** nếu bạn cần biết ai làm gì phía sau màn hình.
-2. **Chọn task.** Lấy một task cốt lõi từ JTBD map, đặt tên cụ thể: không phải “mua hàng” mà là “tìm và lưu một sản phẩm để xem lại”.
-3. **Vẽ từ điểm vào đến kết quả.**
-   - User flow: Start và End trước, happy path, rồi một nhánh lỗi cho mỗi diamond.
-   - Process map: bắt đầu từ user flow của task đó, mỗi actor một swimlane, thêm các bước back-stage và đánh dấu mọi handoff.
-4. **Ghi rõ chỗ có friction.** Đánh dấu bước dài, bước gây bất ngờ, hoặc bước user chỉ cảm nhận như độ trễ.
-
-Bạn có thể dùng AI ở bước này, theo quy trình ở phần AI cho flow.
-
-**Debrief prompts:**
-- Bước nào làm bạn bất ngờ, tức bước bạn không nhận ra là có cho đến khi vẽ?
-- Điểm quyết định nào hệ thống có thể tự xử lý, để bỏ hẳn một bước?
-- Vấn đề nào hóa ra là vấn đề của quy trình, không phải của màn hình?
-
----
-
 ## Assignment (before next session)
 
-Hoàn thành **một** user flow hoặc **một** process map cho Solution bạn đã chọn hôm nay. Chọn cái phù hợp với câu hỏi đang cần trả lời.
+Hoàn thành **một** user flow hoặc **một** process map cho Solution bạn đã chọn ở buổi trước. Chọn cái phù hợp với câu hỏi đang cần trả lời.
 
 - **User flow:** chọn một task cốt lõi của Solution. Vẽ từ điểm vào đến kết quả, có nhánh lỗi. Ghi chú chỗ có friction.
 - **Process map:** bắt đầu từ user flow của task đó. Mỗi actor một swimlane, đánh dấu handoff. Tìm bước mà user chỉ cảm nhận như độ trễ.
@@ -355,9 +352,9 @@ Bạn có thể dùng AI theo quy trình ở phần AI cho flow. Hãy nhớ file
 
 ## Related Notion Resources
 
-- [Design Activities by DT Stage — Reference](https://www.notion.so/3248a6b135db810385bdf06991f4f87a) — Card sorting and tree testing in context of the full DT cycle
-- [Session 1 Playback — Design Thinking in Practice](https://www.notion.so/3318a6b135db81a2a1ebf83b4ec081a5) — "Organise for users — Evidence-based sitemap, Task flows"
-- [Progress Tracker](https://www.notion.so/3238a6b135db816db041d2cfbc58fa8c) — Evidence-based sitemap is the S4 artifact
+- [Design Activities by DT Stage, Reference](https://www.notion.so/3248a6b135db810385bdf06991f4f87a): Card sorting and tree testing in context of the full DT cycle
+- [Session 1 Playback, Design Thinking in Practice](https://www.notion.so/3318a6b135db81a2a1ebf83b4ec081a5): "Organise for users, Evidence-based sitemap, Task flows"
+- [Progress Tracker](https://www.notion.so/3238a6b135db816db041d2cfbc58fa8c): Evidence-based sitemap is the S4 artifact
 
 ---
 
