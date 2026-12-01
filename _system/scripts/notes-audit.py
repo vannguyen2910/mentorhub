@@ -10,12 +10,24 @@ Checks per slide (rules: _system/rules/slide-deck-rules.md -> Speaker notes rule
   - estimated spoken minutes (130-150 words a minute)
   - concept layouts with no example status
   - Title over 6 words, Kicker with a Phần/Buổi number, Kicker repeating Title
+  - layout name not in the fixed catalogue (DESIGN METHOD, ACTIVITY, COMPARISON, SECTION are drift)
+  - every slide has Ví dụ and Câu hỏi hay gặp (write None. rather than omit)
+  - definition slides (NUMBERED, label "What is ..."): Kicker Định nghĩa, Title ends "là gì?",
+    On-slide has What, Why, When rows, no "Where AI helps" row
+  - Visual hint prefix: DIAGRAM SCHEMATIC, IMAGE REAL, PRACTICE TWO CARDS, Q&A SPLIT
+  - presenter instructions in notes bullets (Ghi..., Nối..., Mời..., Hỏi lớp:...)
+  - AGENDA lines match the SECTION DIVIDER titles, same order (printed after the table)
+Bracket markers such as `[to confirm]` and citations like [2] are ignored.
 """
 import json
 import re
 import sys
 
 CONCEPT = {"NUMBERED", "COMPARE", "FORMULA", "STATEMENT", "DIAGRAM", "PROCESS", "QUOTE"}
+LAYOUTS = {"COVER", "AGENDA", "SECTION DIVIDER", "STATEMENT", "NUMBERED", "COMPARE", "PROCESS", "QUOTE",
+           "MILESTONE", "PRACTICE", "END", "DIAGRAM", "FORMULA", "IMAGE", "Q&A"}
+HINT_PREFIX = {"DIAGRAM": "SCHEMATIC", "IMAGE": "REAL", "PRACTICE": "TWO CARDS", "Q&A": "SPLIT"}
+PRESENTER = re.compile(r"^[-*]\s*(Ghi|Nối|Nhắc|Chia|Nói thẳng|Nói to|Không đọc|Mời|Giữ bảng|Hỏi lớp|Chiếu)\b[:\s]")
 SKIP_EXAMPLE = {"COVER", "SECTION DIVIDER", "MILESTONE", "END", "IMAGE", "PRACTICE"}
 WPM_LOW, WPM_HIGH = 130, 150
 # Title and kicker copy rule: _system/rules/slide-deck-rules.md. STATEMENT titles may be a full sentence.
@@ -59,6 +71,29 @@ def audit(path):
         spoken = words(" ".join(verbatim + bullets))
         vidu = field(s["body"], "Ví dụ")
         issues = []
+        if s["layout"] not in LAYOUTS:
+            issues.append(f"layout {s['layout']!r} không có trong catalogue")
+        if vidu is None:
+            issues.append("thiếu field Ví dụ")
+        if field(s["body"], "Câu hỏi hay gặp") is None:
+            issues.append("thiếu field Câu hỏi hay gặp")
+        hint = field(s["body"], "🎨 Visual hint") or ""
+        want = HINT_PREFIX.get(s["layout"])
+        if want and not hint.upper().startswith(want):
+            issues.append(f"Visual hint nên bắt đầu bằng {want}")
+        if s["layout"] == "NUMBERED" and s["label"].lower().startswith("what is"):
+            onslide = s["body"].split("- On-slide:")[1].split("\n- ")[0] if "- On-slide:" in s["body"] else ""
+            if (field(s["body"], "Kicker") or "") != "Định nghĩa":
+                issues.append("slide định nghĩa: Kicker phải là Định nghĩa")
+            if not (field(s["body"], "Title") or "").rstrip("*").endswith("là gì?"):
+                issues.append('slide định nghĩa: Title phải kết bằng "là gì?"')
+            for lab in ("What", "Why", "When"):
+                if not re.search(rf"^\s*- {lab}:", onslide, flags=re.M):
+                    issues.append(f"slide định nghĩa: thiếu hàng {lab}")
+            if "Where AI helps" in onslide:
+                issues.append("slide định nghĩa: bỏ hàng Where AI helps, đưa vào notes")
+        if any(PRESENTER.match(l) for l in lines):
+            issues.append("notes có câu ra lệnh cho người dạy, viết thành câu mô tả")
         if s["layout"] not in NO_TITLE_CHECK:
             title = (field(s["body"], "Title") or "").replace("\\n", " ").replace("*", "")
             kicker = field(s["body"], "Kicker") or ""
@@ -70,7 +105,9 @@ def audit(path):
                 issues.append("Kicker lặp Title")
         if not notes.strip():
             issues.append("không có speaker notes")
-        if re.search(r"\[[^\]]*\]", re.sub(r"\[[^\]]*\]\([^)]*\)", "", notes)):
+        clean = re.sub(r"\[[^\]]*\]\([^)]*\)", "", notes)
+        clean = re.sub(r"`?\[to confirm[^\]]*\]`?|\[\d+\]", "", clean)
+        if re.search(r"\[[^\]]*\]", clean):
             issues.append("có chỉ dẫn trong ngoặc vuông")
         if len(bullets) > 8:
             issues.append(f"{len(bullets)} bullet (>8), cân nhắc tách slide")
@@ -92,6 +129,23 @@ def audit(path):
     return rows
 
 
+def norm(t):
+    t = re.sub(r"^\d+\s*[·.]\s*", "", t.replace("\\n", " ").replace("*", "")).strip().lower()
+    return re.sub(r"\s+", " ", t)
+
+
+def agenda_sync(path):
+    src = open(path, encoding="utf-8").read()
+    slides = split_slides(src)
+    agenda = [s for s in slides if s["layout"] == "AGENDA"]
+    if not agenda:
+        return []
+    block = agenda[0]["body"].split("- On-slide:")[-1].split("\n- ")[0]
+    lines = [norm(l.strip()[2:]) for l in block.splitlines() if l.strip().startswith("- ")]
+    divs = [norm(field(s["body"], "Title") or "") for s in slides if s["layout"] == "SECTION DIVIDER"]
+    return [] if lines == divs else [f"AGENDA {lines} khác SECTION DIVIDER {divs}"]
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -103,6 +157,8 @@ def main():
     for r in rows:
         print(f"{r['n']:>2}  {r['layout']:<16} {r['verbatim']:>2} {r['bullets']:>2} "
               f"{r['words']:>4} {r['est_min']:>4}  {'; '.join(r['issues']) or 'ok'}")
+    for msg in agenda_sync(sys.argv[1]):
+        print("\n" + msg)
     flagged = sum(1 for r in rows if r["issues"])
     print(f"\n{flagged}/{len(rows)} slide có vấn đề.")
 

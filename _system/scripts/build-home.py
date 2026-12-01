@@ -880,7 +880,7 @@ def load_mentees():
     people = []
     if not MENTEES.exists():
         return people
-    for d in sorted(p for p in MENTEES.iterdir() if p.is_dir()):
+    for d in sorted(p for p in MENTEES.iterdir() if p.is_dir() and visible(p)):
         plan = next(iter(sorted((d / "plan").glob("*.md"))), None) if (d / "plan").exists() else None
         plan_pdf = next(iter(sorted((d / "plan").glob("*.pdf"))), None) if (d / "plan").exists() else None
         meta, body = ({}, "")

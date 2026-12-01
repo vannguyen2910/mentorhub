@@ -2,7 +2,7 @@
 title: "Information Architecture"
 lesson_file: "information-architecture-lesson.md"
 level: ""
-slide_count: 47
+slide_count: 46
 duration: "120–135 min"      # [to confirm] khớp với lesson cũ; deck không ghi tổng giờ
 status: matches-built-deck
 built_deck: "https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6"
@@ -10,7 +10,7 @@ last_synced: 2026-11-28
 ---
 
 > **Source of truth:** `information-architecture-lesson.md`
-> Outline này được dựng lại từ deck Slides mới (47 slide, dựng theo skill slide-deck, deck wins theo Deck edit rule trong `CLAUDE.md`). Bản cũ (47 slide, từ deck Claude Design) nằm ở `_archive/information-architecture-slide-outline-pre-deck-sync-2026-11-28.md`.
+> Outline này được dựng lại từ deck Slides mới (46 slide, dựng theo skill slide-deck, deck wins theo Deck edit rule trong `CLAUDE.md`). Phần Inherited vs Evidence-Based (3 slide: `divider-01`, `definition`, `compare-ia`) đã bị xoá ngày 2026-11-30, và thêm hai slide mở bài trước agenda: `ia-what` (IA là gì: tổ chức, đặt tên, điều hướng) và một slide giá trị (`value-themes`: ba lý do khách tìm thấy, sửa khi còn rẻ, dễ thuyết phục; số liệu nằm ở notes, nguồn ở `_review/value-of-ia-research-2026-11-30.md`). Bản cũ (47 slide, từ deck Claude Design) nằm ở `_archive/information-architecture-slide-outline-pre-deck-sync-2026-11-28.md`.
 > Speaker notes chép nguyên văn từ deck, mỗi đoạn là một dòng `>`; chưa tách thành bullet nên `notes-audit.py` sẽ báo thiếu bullet. Ví dụ `bản nháp` vẫn chờ Winnie xác nhận.
 
 ---
@@ -28,13 +28,13 @@ last_synced: 2026-11-28
 
 ---
 
-## Slide structure — 47 slides
+## Slide structure — 46 slides
 
-- Arc: **Mở bài** (slide 1 đến 3) → **Phần 1** Inherited vs Evidence-Based (4 đến 6) → **Phần 2** Sitemap (7 đến 12) → **Phần 3** Card Sorting (13 đến 20) → **Phần 4** User Flows (21 đến 28) → **Phần 5** Process Map (29 đến 36) → **Phần 6** AI cho flow (37 đến 45) → **Bài tập về nhà** (46) → **Kết** (47).
-- Phần 2 và 3 có thêm bốn slide từ research 2026-11-29 (`_review/sitemap-card-sorting-research-2026-11-29.md`): `sitemap-vs-ia`, `sitemap-inventory`, `cardsort-cards`, `cardsort-structure`.
-- Mọi activity dồn xuống cuối deck (Winnie chốt 2026-11-28). Sau đó Winnie xoá slide Activity 30 phút, nên deck chỉ còn một bài tập về nhà (slide 42) cho user flow hoặc process map. Các Build, Hoạt động và Bảo vệ của outline cũ không còn trong deck.
+- Arc: **Mở bài** (slide 1 đến 5, gồm `ia-what` và `value-themes` trước agenda) → **Phần 1** Sitemap (6 đến 11) → **Phần 2** Card Sorting (12 đến 19) → **Phần 3** User Flows (20 đến 27) → **Phần 4** Process Map (28 đến 35) → **Phần 5** AI cho flow (36 đến 44) → **Bài tập về nhà** (45) → **Kết** (46).
+- Phần 1 và 2 có thêm bốn slide từ research 2026-11-29 (`_review/sitemap-card-sorting-research-2026-11-29.md`): `sitemap-vs-ia`, `sitemap-inventory`, `cardsort-cards`, `cardsort-structure`.
+- Mọi activity dồn xuống cuối deck (Winnie chốt 2026-11-28). Sau đó Winnie xoá slide Activity 30 phút, nên deck chỉ còn một bài tập về nhà (slide 45) cho user flow hoặc process map. Các Build, Hoạt động và Bảo vệ của outline cũ không còn trong deck.
 - Deck mới không còn Tree Testing, Defend Your IA và `ia-decision-record.md` ở dạng slide; cover vẫn nhắc `ia-decision-record.md` ở notes `[to confirm]`.
-- Phần 6 có hai slide thêm từ bài Explore Ideas: `ai-order` (bạn nghĩ trước, AI đến sau) và `ai-views` (một nguồn, nhiều view).
+- Phần 5 có hai slide thêm từ bài Explore Ideas: `ai-order` (bạn nghĩ trước, AI đến sau) và `ai-views` (một nguồn, nhiều view).
 - Deck mới không ghi thời lượng từng Phần. Số phút của outline cũ đã bỏ.
 - Title slide có thể dài hơn 6 từ ở slide tiêu đề câu (ví dụ `cardsort-results`); `/notes-audit` có thể báo.
 
@@ -85,89 +85,74 @@ last_synced: 2026-11-28
 
 ---
 
+### ? · Information Architecture là gì?
+- Kicker: Định nghĩa
+- Title: Information Architecture *là gì?*
+- On-slide: Cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. | Tổ chức | Cái gì nằm ở đâu. | Theo dõi đơn nằm trong Orders hay Account? | Đặt tên | Mỗi mục gọi là gì. | “Order issues” hay “Đơn có vấn đề”? | Điều hướng | Đi tới đó bằng cách nào. | Từ Home tới màn hình theo dõi đơn mất mấy chạm? | Designer đề xuất, owner quyết định cuối.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > IA, viết tắt của information architecture, là cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. Điểm cần nhớ: IA là phần cấu trúc nằm sau giao diện. Người dùng không nhìn thấy nó, nhưng họ cảm nhận được ngay khi không tìm ra thứ mình cần.
+
+  > Để dễ hình dung, hãy nghĩ tới một siêu thị. Hàng hoá xếp vào từng khu và từng lối đi, đó là tổ chức. Mỗi lối đi có một tấm biển, đó là đặt tên. Biển chỉ đường và sơ đồ ở cửa giúp bạn đi từ cổng tới đúng kệ, đó là điều hướng. Đẹp hay không là chuyện của giao diện. Siêu thị xếp sai chỗ thì khách vẫn lạc, dù biển đẹp tới đâu.
+
+  > Bây giờ lấy app giao đồ ăn mà chúng ta dùng xuyên suốt buổi, và xem mỗi phần có thể sai ở đâu.
+
+  > Về tổ chức: tính năng theo dõi đơn nằm trong Orders hay trong Account? Nếu đặt sai chỗ, khách đang lo đơn trễ sẽ phải đoán. Về đặt tên: mục hỗ trợ gọi là “Order issues” hay “Đơn có vấn đề”? Tên đặt theo cách nghĩ của team thì khách thường không nhận ra mình đang cần mục đó. Về điều hướng: từ Home tới màn hình theo dõi đơn mất mấy chạm? Mỗi chạm thêm là một cơ hội để khách bỏ cuộc.
+
+  > Có ba hiểu lầm hay gặp. Thứ nhất, IA không phải là giao diện hay menu đẹp, mà là logic nằm bên dưới menu. Thứ hai, điều hướng chỉ là một phần của IA, không phải toàn bộ. Thứ ba, không có ai thiết kế IA không có nghĩa là không có IA: cấu trúc vẫn tồn tại, và thường chia theo cách công ty tổ chức team thay vì theo việc của khách. Chúng ta sẽ gặp lại điều này ở phần sitemap.
+
+  > IA không phải việc của riêng designer. Designer đề xuất, còn người quyết định cuối thường là PO hoặc owner của từng mục. Vì vậy một cấu trúc mới cần đủ bằng chứng để thuyết phục owner, không chỉ đẹp trên giấy. Đó là lý do buổi hôm nay đi từ sản phẩm thật, qua khách hàng, tới bằng chứng: sitemap cho thấy cái gì đang có, card sorting cho thấy khách nhóm thế nào, user flow và process map cho thấy cái giá của cấu trúc.
+
+  > Câu hỏi cho bạn: Trong sản phẩm của bạn, mục nào đang có cái tên mà khách hàng có thể không hiểu?
+
+- 🎨 Visual hint: theo deck (slide 3, id `ia-what`).
+
+---
+
+### ? · Học xong, bạn được gì
+- Kicker: Giá trị của buổi
+- Title: Học xong, *bạn được gì*
+- On-slide: Khách tìm thấy | Người dùng tới đúng chỗ họ cần, thay vì đoán theo cách công ty tổ chức. | Cây chưa kiểm: trung vị 62% tìm đúng chỗ trong tree test | Sửa khi còn rẻ | Cấu trúc sai thì sửa trên giấy nhẹ hơn nhiều so với sửa sau khi đã vẽ màn hình. | Khoảng 86% chi phí được định đoạt ở giai đoạn đầu | Dễ thuyết phục | Quyết định có nguồn thì owner dễ đồng ý hơn một cái cây chỉ trông hợp lý. | Wayfair và GoDaddy: conversion tăng 11,5% đến 15% | Cả ba đều xảy ra trước khi bạn vẽ màn hình đầu tiên.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Trước khi vào từng phương pháp, chúng ta nói buổi này giúp bạn được gì. Có ba lý do, và cả ba đều xảy ra trước khi bạn vẽ màn hình đầu tiên.
+
+  > Lý do thứ nhất: khách tìm thấy. Mục tiêu của cấu trúc là người dùng tới đúng chỗ họ cần, và điều này không tự có. Trong 98 bài tree test mà Albert và Tullis xem lại, trung vị tỉ lệ người tìm đúng chỗ là 62%, khoảng giữa trải từ 37% đến 83%. Nielsen Norman Group dẫn lại con số này và nhắc rằng tree test khắt khe hơn sản phẩm thật, vì chỉ có cây chữ. Vì vậy chúng ta xem 62% là mức tham chiếu, không phải chuẩn đạt hay trượt. Một case khác: team Smart Pension test app của họ và thấy tỉ lệ task thành công trung bình tăng từ 44% lên 75% sau khi làm lại cấu trúc. Đây là bài do chính team viết, chưa ai kiểm chứng độc lập.
+
+  > Lý do thứ hai: sửa khi còn rẻ. Nếu cấu trúc sai, sửa một cái cây hay một flow trên giấy nhẹ hơn nhiều so với sửa sau khi đã vẽ xong bộ màn hình. Nghiên cứu của Tan, Otto và Wood trên Design Science cho thấy các quyết định trước khi đóng băng thiết kế quyết định khoảng 86% chi phí dự kiến, và một yêu cầu bị bỏ sót mà phát hiện muộn có hệ số làm lại hơn 10 lần. Cần nói rõ đây là nghiên cứu về hệ thống kỹ thuật, không riêng sản phẩm số, nên chúng ta dùng nó để thấy hướng chứ không để tính tiền. Con số “100 lần” hay gặp trên mạng đang bị tranh cãi, nên chúng ta không dùng.
+
+  > Lý do thứ ba: dễ thuyết phục. Người quyết định cuối thường là PO hoặc owner của từng mục, và họ cần một lý do có nguồn, không chỉ một cái cây trông hợp lý. Một vài case công khai: Wayfair nhóm lại danh mục theo mục tiêu của khách và ghi nhận conversion tăng 15%. GoDaddy chạy card sort và tree test trước khi đổi, và ghi nhận conversion toàn cầu tăng 11,5%. Cả hai là bài của practitioner, không có nhóm đối chứng, nên chúng ta xem đây là ví dụ, không phải bằng chứng rằng cấu trúc là nguyên nhân duy nhất.
+
+  > Câu hỏi cho bạn: Trong ba lý do này, lý do nào bạn đang cần nhất ở dự án hiện tại?
+
+- 🎨 Visual hint: theo deck (slide 4, id `value-themes`).
+
+---
+
 ### NUMBERED · Mục tiêu buổi học
 - Kicker: Tổng quan buổi
 - Title: Mục tiêu\n*buổi học*
-- On-slide: Bạn đi từ một câu hỏi đến một quyết định bạn bảo vệ được. | 01 | Inherited vs evidence-based: nhận ra cấu trúc thừa hưởng | 02 | Sitemap: vẽ cây hiện tại từ sản phẩm thật | 03 | Card sorting: xem khách hàng tự nhóm thế nào | 04 | User flow: xem cấu trúc này bắt user trả giá những gì | 05 | Process map: xem ai làm gì phía sau màn hình | 06 | AI cho flow
+- On-slide: Bạn đi từ một câu hỏi đến một quyết định bạn bảo vệ được. | 01 | Sitemap | Sơ đồ các màn hình của sản phẩm | 02 | Card sorting | Khách hàng nhóm các category như thế nào | 03 | User flow | Các bước user đi để hoàn thành một task | 04 | Process map | Ai làm gì phía sau màn hình | 05 | AI cho flow | Dùng AI mà vẫn giữ file md làm nguồn chuẩn
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Hôm nay có sáu phần, đi theo thứ tự từ 01 đến 06. Thứ tự này có lý do: chúng ta vẽ cây hiện tại trước khi sort, vì thẻ card sort lấy từ sitemap.
+  > Hôm nay có năm phần, đi theo thứ tự từ 01 đến 05. Thứ tự này có lý do: chúng ta vẽ cây hiện tại trước khi sort, vì thẻ card sort lấy từ sitemap.
 
-  > Phần 1 giúp bạn nhận ra cấu trúc thừa hưởng. Phần 2 và 3 là sitemap và card sorting, đi từ cây đang có sang cách khách hàng tự nhóm. Phần 4 và 5 là user flow và process map, cho thấy cấu trúc bắt user trả giá gì và ai làm gì phía sau màn hình. Phần 6 là cách dùng AI cho flow.
+  > Phần 1 và 2 là sitemap và card sorting, đi từ cây đang có sang cách khách hàng tự nhóm. Phần 3 và 4 là user flow và process map, cho thấy cấu trúc bắt user trả giá gì và ai làm gì phía sau màn hình. Phần 5 là cách dùng AI cho flow.
 
   > Cuối buổi, bạn đi từ một câu hỏi đến một quyết định mà bạn bảo vệ được.
 
-- 🎨 Visual hint: theo deck (slide 3, id `agenda`).
-
----
-
-### SECTION DIVIDER · Inherited vs Evidence-Based
-- Num: 01
-- Kicker: Inherited vs Evidence-Based
-- Title: Inherited vs Evidence-Based
-- Sub: Hầu hết designer nhận IA có sẵn rồi dùng luôn, không hỏi lại.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Phần đầu chỉ có một mục tiêu: bạn tự nhận ra dấu hiệu sơ đồ tổ chức trong chính sản phẩm của mình. Đây là phần ngắn nhất, và chúng ta không đi sâu vào định nghĩa.
-
-  > Hầu hết designer thừa hưởng IA có sẵn và không bao giờ đặt câu hỏi cho nó. Slide kế tiếp sẽ cho bạn câu hỏi để tự trả lời.
-
-  > Câu hỏi cho bạn: Mục nào trong menu của bạn chỉ giải thích được bằng tên team?
-
-- 🎨 Visual hint: theo deck (slide 4, id `divider-01`).
-
----
-
-### STATEMENT · IA quyết định cái gì nằm ở đâu
-- Kicker: Định nghĩa
-- Title: IA quyết định\n*cái gì nằm ở đâu*
-- On-slide: Tên gọi là gì, và đi tới đó bằng cách nào.
-- Ví dụ: bản nháp (app ngân hàng xếp theo dòng sản phẩm: Cards, Loans, Savings)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Một app ngân hàng có Cards, Loans, Savings vì mỗi mục do một team giữ. Khách chỉ hỏi: tiền của tôi đang ở đâu?
-
-  > IA là cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. Nó trả lời ba câu hỏi: cái gì nằm ở đâu, tên gọi là gì, và đi tới đó bằng cách nào.
-
-  > Vậy ai làm IA, và ai có quyền quyết định? Người làm là UX hoặc Product designer, hoặc IA specialist, cùng PM và content: họ vẽ sitemap, chạy card sort và tree test rồi đề xuất cấu trúc. Còn người quyết định thường là PO, owner của từng mục, hoặc chính hệ thống cũ từ nhiều năm trước. Designer chỉ đề xuất, owner mới là người quyết. Vì vậy cuối buổi bạn phải pitch cho owner, không chỉ vẽ cho đẹp.
-
-  > Câu hỏi cho bạn: Sản phẩm của bạn có mục nào đặt tên theo team không?
-
-- 🎨 Visual hint: theo deck (slide 5, id `definition`).
-
----
-
-### COMPARE · Hai cách làm IA
-- Kicker: So sánh
-- Title: Hai cách làm *IA*
-- On-slide: Inherited IA | Nguồn | PO, stakeholder, hệ thống cũ | Logic | Theo team, theo quyền sở hữu tính năng, theo hệ thống | Rủi ro | “Nghe hợp lý với bên mình” | Evidence-Based IA | Nguồn | Card sort, tree test, dữ liệu search và support | Logic | Theo mental model và task của user | Rủi ro | Cần thời gian và kỷ luật phương pháp | Cách nhận ra: nếu một mục chỉ có lý khi bạn nói ra ai sở hữu nó, thì đó là cấu trúc inherited.
-- Ví dụ: bản nháp (Support, Orders, Account so với Đơn của tôi, Sự cố với đơn, Thanh toán)
-- Câu hỏi hay gặp:
-  - Inherited có phải luôn sai không? Không; chỉ là chưa được kiểm chứng.
-  - Có phải lúc nào cũng làm evidence-based đủ bộ không? Không; nó tốn thời gian nên không phải lúc nào cũng làm đủ.
-- Speaker notes:
-
-  > Đây là hai cách làm IA mà chúng ta hay gặp. Bên trái là inherited: Support, Orders, Account, tức là ba team. Bên phải là evidence-based: Đơn của tôi, Sự cố với đơn, Thanh toán, tức là ba việc khách muốn làm. Nội dung giống nhau, chỉ khác cách chia.
-
-  > Với inherited, nguồn là PO, stakeholder và hệ thống cũ, logic theo team, và rủi ro là “nghe hợp lý với bên mình”. Inherited không phải lúc nào cũng sai, nó chỉ là chưa được kiểm chứng.
-
-  > Với evidence-based, nguồn là card sort, tree test, dữ liệu search và support, còn logic theo mental model và task của user. Đây không phải ý kiến của designer, nên mới có dòng Nguồn. Cái giá là cần thời gian và kỷ luật phương pháp, vì vậy không phải lúc nào chúng ta cũng làm đủ bộ.
-
-  > Cách nhận ra: nếu một mục chỉ có lý khi bạn nói ra ai sở hữu nó, thì đó là cấu trúc inherited.
-
-  > Câu hỏi cho bạn: Sản phẩm của bạn đang ở cột nào, và mục cấp 1 nào qua được bài kiểm tra này?
-
-- 🎨 Visual hint: theo deck (slide 6, id `compare-ia`).
+- 🎨 Visual hint: theo deck (slide 5, id `agenda`).
 
 ---
 
 ### SECTION DIVIDER · Sitemap
-- Num: 02
+- Num: 01
 - Kicker: Sitemap
 - Title: Sitemap
 - Sub: Vẽ cây hiện tại của sản phẩm, trước khi có ý kiến về cách sửa.
@@ -175,13 +160,13 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Phần này chỉ có một việc: vẽ cây hiện tại của sản phẩm, từ sản phẩm thật. Phần 1 vừa cho chúng ta thấy cấu trúc nào là thừa hưởng, nên bây giờ cần một bản đồ đầy đủ để nhìn vào.
+  > Phần này chỉ có một việc: vẽ cây hiện tại của sản phẩm, từ sản phẩm thật. Chúng ta cần một bản đồ đầy đủ của những gì đang chạy để nhìn vào, trước khi nói về cách sửa.
 
   > Chúng ta chưa có ý kiến về cách sửa. Sitemap là chất liệu cho card sort ở phần sau.
 
   > Vẽ từ sản phẩm thật, không vẽ từ trí nhớ.
 
-- 🎨 Visual hint: theo deck (slide 7, id `divider-02`).
+- 🎨 Visual hint: theo deck (slide 6, id `divider-02`).
 
 ---
 
@@ -190,7 +175,7 @@ last_synced: 2026-11-28
 - Title: Sitemap\n*là gì?*
 - On-slide:
   - What: Mọi màn hình và mục user đang chạm vào hôm nay, xếp lồng nhau từ cha đến con, đúng như sản phẩm thật.
-  - Why: Chưa kiểm kê nội dung thì không viết được bộ thẻ. Sitemap cũng phơi ra dấu hiệu “sơ đồ tổ chức” ngay trên bảng, trước khi có bằng chứng từ user.
+  - Why: Chưa kiểm kê nội dung thì không viết được bộ thẻ. Sitemap cũng phơi ra “dấu hiệu sơ đồ tổ chức”: menu chia theo team thay vì theo việc của khách.
   - When: Làm trước card sorting, khi bạn chưa có ý kiến về cách sửa. Các thẻ sau này lấy thẳng từ danh sách này.
 - Ví dụ: có (Food delivery, slide kế tiếp)
 - Câu hỏi hay gặp: None.
@@ -198,13 +183,13 @@ last_synced: 2026-11-28
 
   > Sitemap là mọi màn hình và mục user đang chạm vào hôm nay, lồng nhau từ cha đến con, đúng như sản phẩm thật.
 
-  > Chúng ta cần nó vì chưa kiểm kê nội dung thì không viết được bộ thẻ cho card sorting. Sitemap cũng phơi ra dấu hiệu sơ đồ tổ chức ngay trên bảng, trước khi có bằng chứng từ user để phản biện.
+  > Chúng ta cần nó vì chưa kiểm kê nội dung thì không viết được bộ thẻ cho card sorting. Sitemap cũng phơi ra dấu hiệu sơ đồ tổ chức, tức là menu chia theo team trong công ty thay vì theo việc của khách. Nhìn thấy nó trên bảng thì chúng ta mới có chỗ để hỏi lại.
 
   > Làm sitemap trước card sorting, khi bạn chưa có ý kiến về cách sửa. Nếu đã có ý kiến, bạn sẽ vẽ sitemap theo hướng đã chọn sẵn.
 
   > Đây là sitemap của sản phẩm đang chạy, không phải bản thiết kế mong muốn, nên bạn vẽ từ sản phẩm thật chứ không vẽ từ trí nhớ. Slide sau cho chúng ta xem một sitemap như vậy.
 
-- 🎨 Visual hint: theo deck (slide 8, id `sitemap-what`).
+- 🎨 Visual hint: theo deck (slide 7, id `sitemap-what`).
 
 ---
 
@@ -222,7 +207,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Trong sản phẩm của bạn, menu hiện tại có khớp với cấu trúc thật bên dưới không?
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 9, id `sitemap-vs-ia`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 8, id `sitemap-vs-ia`).
 
 ---
 
@@ -238,11 +223,11 @@ last_synced: 2026-11-28
 
   > Bảng trên là ví dụ của một app giao đồ ăn (bản nháp). Orders là cấp 1, Current và Order detail là cấp 2, Track là cấp 3, còn Help Centre là một mục khác thuộc nhánh Account. Về độ sâu, một hướng dẫn nói hầu hết website nằm gọn trong hai cấp và chỉ thêm cấp ba khi còn quá nhiều trang con. Một hướng dẫn khác nhắc rằng trang càng xa trang chủ thì càng khó tìm.
 
-  > Cột Owner là cột các hướng dẫn thường không có, nhưng ở buổi này nó quan trọng nhất. Khi cả một nhánh thuộc về một team, đó là dấu hiệu sơ đồ tổ chức.
+  > Cột Owner là cột các hướng dẫn thường không có, nhưng ở buổi này nó quan trọng nhất. Khi cả một nhánh thuộc về một team, đó là dấu hiệu sơ đồ tổ chức: cấu trúc chia theo team thay vì theo việc của khách.
 
   > Câu hỏi cho bạn: Mục cấp 1 nào trong sản phẩm của bạn có owner là một team?
 
-- 🎨 Visual hint: theo deck (slide 10, id `sitemap-inventory`).
+- 🎨 Visual hint: theo deck (slide 9, id `sitemap-inventory`).
 
 ---
 
@@ -260,7 +245,7 @@ last_synced: 2026-11-28
 
   > Đây là khảo cổ, không phải phán xét, nên chúng ta không đổ lỗi cho team nào.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 11, id `diagram-sitemap`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 10, id `diagram-sitemap`).
 
 ---
 
@@ -280,12 +265,12 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Nhóm nào trong sitemap của bạn là giả thuyết rủi ro nhất?
 
-- 🎨 Visual hint: REAL · theo deck (slide 12, id `example-sitemap`).
+- 🎨 Visual hint: REAL · theo deck (slide 11, id `example-sitemap`).
 
 ---
 
 ### SECTION DIVIDER · Card Sorting
-- Num: 03
+- Num: 02
 - Kicker: Card Sorting
 - Title: Card Sorting
 - Sub: Khách hàng sẽ nhóm và đặt tên cho những gì bạn vừa vẽ ra sao.
@@ -299,7 +284,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Khách hàng sẽ nhóm và đặt tên cho những gì bạn vừa vẽ ra sao?
 
-- 🎨 Visual hint: theo deck (slide 13, id `divider-03`).
+- 🎨 Visual hint: theo deck (slide 12, id `divider-03`).
 
 ---
 
@@ -322,7 +307,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn đang cần biết nhóm, hay cần biết nhãn?
 
-- 🎨 Visual hint: theo deck (slide 14, id `cardsort-what`).
+- 🎨 Visual hint: theo deck (slide 13, id `cardsort-what`).
 
 ---
 
@@ -346,7 +331,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn đang cần biết nhóm, hay cần biết nhãn?
 
-- 🎨 Visual hint: theo deck (slide 15, id `cardsort-formats`).
+- 🎨 Visual hint: theo deck (slide 14, id `cardsort-formats`).
 
 ---
 
@@ -366,7 +351,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Thẻ nào trong bộ của bạn có chữ trùng với thẻ khác?
 
-- 🎨 Visual hint: theo deck (slide 16, id `cardsort-cards`).
+- 🎨 Visual hint: theo deck (slide 15, id `cardsort-cards`).
 
 ---
 
@@ -386,7 +371,7 @@ last_synced: 2026-11-28
 
   > Mỗi lần báo kết quả, bạn nói cỡ mẫu ngay câu đầu: 5 người là pilot, khoảng 15 người mới đáng tin với open sort.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 17, id `cardsort-results`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 16, id `cardsort-results`).
 
 ---
 
@@ -406,7 +391,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn sẽ kiểm tra cây nháp với ai, và tìm họ ở đâu?
 
-- 🎨 Visual hint: theo deck (slide 18, id `cardsort-structure`).
+- 🎨 Visual hint: theo deck (slide 17, id `cardsort-structure`).
 
 ---
 
@@ -426,7 +411,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn sẽ test giả thuyết nào trước?
 
-- 🎨 Visual hint: REAL · theo deck (slide 19, id `example-cardsort`).
+- 🎨 Visual hint: REAL · theo deck (slide 18, id `example-cardsort`).
 
 ---
 
@@ -444,14 +429,14 @@ last_synced: 2026-11-28
 
   > Đây là phương pháp tốt, nhưng người tham gia là nội bộ nên bài sort chỉ phản ánh giả định của team, chưa phải bằng chứng người dùng.
 
-  > Câu hỏi cho bạn: Cần thêm gì để gọi nó là evidence-based? Câu trả lời mong đợi là cùng bài sort với recruiter và headhunter thật, rồi tree test.
+  > Câu hỏi cho bạn: Cần thêm gì để kết quả này dựa trên bằng chứng từ người dùng? Câu trả lời mong đợi là cùng bài sort với recruiter và headhunter thật, rồi tree test.
 
-- 🎨 Visual hint: REAL · theo deck (slide 20, id `referplus`).
+- 🎨 Visual hint: REAL · theo deck (slide 19, id `referplus`).
 
 ---
 
 ### SECTION DIVIDER · User Flows
-- Num: 04
+- Num: 03
 - Kicker: User Flows
 - Title: User Flows
 - Sub: Màn hình đẹp nằm trong flow sai thì vẫn là thiết kế hỏng.
@@ -463,7 +448,7 @@ last_synced: 2026-11-28
 
   > Màn hình đẹp nằm trong flow sai thì vẫn là thiết kế hỏng.
 
-- 🎨 Visual hint: theo deck (slide 21, id `divider-04`).
+- 🎨 Visual hint: theo deck (slide 20, id `divider-04`).
 
 ---
 
@@ -488,7 +473,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Flow trong dự án của bạn có đúng là một người, một task không?
 
-- 🎨 Visual hint: theo deck (slide 22, id `flow-what`).
+- 🎨 Visual hint: theo deck (slide 21, id `flow-what`).
 
 ---
 
@@ -506,7 +491,7 @@ last_synced: 2026-11-28
 
   > Nếu bỏ qua flow, chúng ta trả giá theo ba cách. Thiết kế màn hình mà không biết trước và sau nó là gì. State lỗi và edge case chỉ lộ ra khi dev. Còn stakeholder thì cãi chi tiết màn hình trong lúc chưa thống nhất cấu trúc của task.
 
-- 🎨 Visual hint: theo deck (slide 23, id `flow-scope`).
+- 🎨 Visual hint: theo deck (slide 22, id `flow-scope`).
 
 ---
 
@@ -524,7 +509,7 @@ last_synced: 2026-11-28
 
   > Cuối cùng là kiểm tra: mỗi diamond có hai mũi tên ra, đều có nhãn, và không có hình nào bị bỏ lẻ. Mỗi nhánh phải có đích, không để mũi tên treo.
 
-- 🎨 Visual hint: theo deck (slide 24, id `flow-method`).
+- 🎨 Visual hint: theo deck (slide 23, id `flow-method`).
 
 ---
 
@@ -542,7 +527,7 @@ last_synced: 2026-11-28
 
   > Dùng hình nhất quán thì cả team đọc được flow mà không cần giải thích. Nếu cần hình thứ sáu, đó thường là một bước của hệ thống, tức là chuyện của process map.
 
-- 🎨 Visual hint: theo deck (slide 25, id `flow-shapes`).
+- 🎨 Visual hint: theo deck (slide 24, id `flow-shapes`).
 
 ---
 
@@ -562,7 +547,7 @@ last_synced: 2026-11-28
 
   > Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”. Câu trả lời nằm ở phần Process Map.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 26, id `flow-example`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 25, id `flow-example`).
 
 ---
 
@@ -580,7 +565,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Task cốt lõi của bạn có bao nhiêu bước, và bước nào thuộc một trong ba nhóm này?
 
-- 🎨 Visual hint: theo deck (slide 27, id `flow-good`).
+- 🎨 Visual hint: theo deck (slide 26, id `flow-good`).
 
 ---
 
@@ -600,12 +585,12 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Job nào trong JTBD map của bạn, và hệ quả cho flow của nó là gì?
 
-- 🎨 Visual hint: theo deck (slide 28, id `flow-jtbd`).
+- 🎨 Visual hint: theo deck (slide 27, id `flow-jtbd`).
 
 ---
 
 ### SECTION DIVIDER · Process Map
-- Num: 05
+- Num: 04
 - Kicker: Process Map
 - Title: Process Map
 - Sub: Lùi ra xa để thấy ai làm gì phía sau màn hình
@@ -617,7 +602,7 @@ last_synced: 2026-11-28
 
   > Process map là cùng một task với user flow, nhưng thu nhỏ lại để nhìn toàn cảnh. Câu hỏi của cả phần này là: ai làm gì phía sau màn hình, và công việc chờ ở đâu?
 
-- 🎨 Visual hint: theo deck (slide 29, id `divider-05`).
+- 🎨 Visual hint: theo deck (slide 28, id `divider-05`).
 
 ---
 
@@ -642,7 +627,7 @@ last_synced: 2026-11-28
 
   > Màn hình không sai. Quy trình mới sai.
 
-- 🎨 Visual hint: theo deck (slide 30, id `pm-what`).
+- 🎨 Visual hint: theo deck (slide 29, id `pm-what`).
 
 ---
 
@@ -662,7 +647,7 @@ last_synced: 2026-11-28
 
   > Tóm lại, cùng task, cùng flow, chỉ là khung nhìn rộng hơn.
 
-- 🎨 Visual hint: theo deck (slide 31, id `pm-scope`).
+- 🎨 Visual hint: theo deck (slide 30, id `pm-scope`).
 
 ---
 
@@ -682,7 +667,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bước nào trong flow của bạn mà user chỉ cảm nhận như độ trễ?
 
-- 🎨 Visual hint: theo deck (slide 32, id `pm-build`).
+- 🎨 Visual hint: theo deck (slide 31, id `pm-build`).
 
 ---
 
@@ -702,7 +687,7 @@ last_synced: 2026-11-28
 
   > Đáp án: gửi email xác nhận và kiểm tra thẻ là hình bình hành. Ops review đơn là hình chữ nhật trong lane Ops.
 
-- 🎨 Visual hint: theo deck (slide 33, id `pm-shapes`).
+- 🎨 Visual hint: theo deck (slide 32, id `pm-shapes`).
 
 ---
 
@@ -722,7 +707,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Task của bạn có bước nào phải chờ một team khác duyệt, mà user chỉ thấy là “đang xử lý”?
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 34, id `pm-example`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 33, id `pm-example`).
 
 ---
 
@@ -740,7 +725,7 @@ last_synced: 2026-11-28
 
   > Nhiều handoff thường nghĩa là nhiều độ trễ.
 
-- 🎨 Visual hint: REAL · theo deck (slide 35, id `pm-real`).
+- 🎨 Visual hint: REAL · theo deck (slide 34, id `pm-real`).
 
 ---
 
@@ -760,12 +745,12 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Task của bạn có actor nào mà user không bao giờ thấy, và khi nào bạn dừng ở user flow mà không cần process map?
 
-- 🎨 Visual hint: theo deck (slide 36, id `flow-vs-pm`).
+- 🎨 Visual hint: theo deck (slide 35, id `flow-vs-pm`).
 
 ---
 
 ### SECTION DIVIDER · AI cho flow
-- Num: 06
+- Num: 05
 - Kicker: AI cho flow
 - Title: AI cho flow
 - Sub: Đầu vào bạn đưa cho AI, và đầu ra bạn kiểm tra trước khi vẽ.
@@ -777,7 +762,7 @@ last_synced: 2026-11-28
 
   > Đây là một quy trình làm việc với file, không phải một prompt. Phần này nói về đầu vào bạn đưa cho AI và đầu ra bạn chỉnh trước khi vẽ.
 
-- 🎨 Visual hint: theo deck (slide 37, id `divider-06`).
+- 🎨 Visual hint: theo deck (slide 36, id `divider-06`).
 
 ---
 
@@ -797,7 +782,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Làm sao bạn biết bước nào trong một sơ đồ AI vẽ là thật?
 
-- 🎨 Visual hint: theo deck (slide 38, id `ai-problem`).
+- 🎨 Visual hint: theo deck (slide 37, id `ai-problem`).
 
 ---
 
@@ -817,9 +802,9 @@ last_synced: 2026-11-28
 
   > Cuối cùng, mọi thứ AI đưa ra là hypothesis. Chưa gắn được vào một dòng có nguồn thì chúng ta chưa đưa vào map.
 
-  > Câu hỏi cho bạn: Ở Phần 2 và 3, bạn đã hỏi AI trước hay nghĩ trước?
+  > Câu hỏi cho bạn: Ở Phần 1 và 2, bạn đã hỏi AI trước hay nghĩ trước?
 
-- 🎨 Visual hint: theo deck (slide 39, id `ai-order`).
+- 🎨 Visual hint: theo deck (slide 38, id `ai-order`).
 
 ---
 
@@ -837,7 +822,7 @@ last_synced: 2026-11-28
 
   > File md là nguồn sự thật. Diagram chỉ là một cách nhìn vào file.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 40, id `ai-process`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 39, id `ai-process`).
 
 ---
 
@@ -855,7 +840,7 @@ last_synced: 2026-11-28
 
   > Đầu ra đầu tiên là file md, chưa phải sơ đồ, gồm các bước theo lane, handoff và chỗ chưa biết. Bạn sửa trên file md, không sửa trên diagram. Diagram HTML chỉ được vẽ sau khi bạn chỉnh xong.
 
-- 🎨 Visual hint: theo deck (slide 41, id `ai-io`).
+- 🎨 Visual hint: theo deck (slide 40, id `ai-io`).
 
 ---
 
@@ -873,7 +858,7 @@ last_synced: 2026-11-28
 
   > Dòng S06 là unknown: các file không nói ai kiểm duyệt tip. AI không được đoán, và đây là câu hỏi bạn mang đi hỏi team. Nếu một file md không có dòng unknown nào thì đó là dấu hiệu đáng ngờ. Dòng unknown giữ nguyên cho đến khi bạn tìm được câu trả lời, và bạn sửa ngay trên file md rồi mới cho agent vẽ.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 42, id `ai-md`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 41, id `ai-md`).
 
 ---
 
@@ -891,7 +876,7 @@ last_synced: 2026-11-28
 
   > Mọi bước trong diagram phải có một dòng trong file md. Nếu không có, đó là bước agent tự thêm.
 
-- 🎨 Visual hint: REAL · theo deck (slide 43, id `ai-result`).
+- 🎨 Visual hint: REAL · theo deck (slide 42, id `ai-result`).
 
 ---
 
@@ -911,7 +896,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Flow của bạn hiện có mấy nơi đang giữ cùng một dữ liệu?
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 44, id `ai-views`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 43, id `ai-views`).
 
 ---
 
@@ -933,7 +918,7 @@ last_synced: 2026-11-28
 
   > AI không biết ràng buộc thật của hệ thống. Nó có thể đề xuất bỏ một bước mà hệ thống bắt buộc phải có, nên bạn hỏi người sở hữu trước.
 
-- 🎨 Visual hint: theo deck (slide 45, id `ai-checks`).
+- 🎨 Visual hint: theo deck (slide 44, id `ai-checks`).
 
 ---
 
@@ -951,9 +936,9 @@ last_synced: 2026-11-28
 
   > Nếu chọn process map, bạn bắt đầu từ user flow của task đó, cho mỗi actor một swimlane, đánh dấu handoff, và tìm bước mà user chỉ cảm nhận như độ trễ.
 
-  > Bạn có thể dùng AI theo quy trình ở Phần 6, và nhớ file md là nguồn chuẩn. Mang kết quả sang buổi sau.
+  > Bạn có thể dùng AI theo quy trình ở Phần 5, và nhớ file md là nguồn chuẩn. Mang kết quả sang buổi sau.
 
-- 🎨 Visual hint: TWO CARDS · theo deck (slide 46, id `homework`).
+- 🎨 Visual hint: TWO CARDS · theo deck (slide 45, id `homework`).
 
 ---
 
@@ -969,4 +954,4 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn còn câu hỏi nào không? Cảm ơn bạn.
 
-- 🎨 Visual hint: theo deck (slide 47, id `takeaway`).
+- 🎨 Visual hint: theo deck (slide 46, id `takeaway`).
