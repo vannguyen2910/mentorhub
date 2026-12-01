@@ -2,7 +2,7 @@
 title: "Information Architecture"
 lesson_file: "information-architecture-lesson.md"
 level: ""
-slide_count: 44
+slide_count: 47
 duration: "120–135 min"      # [to confirm] khớp với lesson cũ; deck không ghi tổng giờ
 status: matches-built-deck
 built_deck: "https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6"
@@ -10,7 +10,7 @@ last_synced: 2026-11-28
 ---
 
 > **Source of truth:** `information-architecture-lesson.md`
-> Outline này được dựng lại từ deck Slides mới (44 slide, dựng theo skill slide-deck, deck wins theo Deck edit rule trong `CLAUDE.md`). Bản cũ (47 slide, từ deck Claude Design) nằm ở `_archive/information-architecture-slide-outline-pre-deck-sync-2026-11-28.md`.
+> Outline này được dựng lại từ deck Slides mới (47 slide, dựng theo skill slide-deck, deck wins theo Deck edit rule trong `CLAUDE.md`). Bản cũ (47 slide, từ deck Claude Design) nằm ở `_archive/information-architecture-slide-outline-pre-deck-sync-2026-11-28.md`.
 > Speaker notes chép nguyên văn từ deck, mỗi đoạn là một dòng `>`; chưa tách thành bullet nên `notes-audit.py` sẽ báo thiếu bullet. Ví dụ `bản nháp` vẫn chờ Winnie xác nhận.
 
 ---
@@ -22,16 +22,17 @@ last_synced: 2026-11-28
 | Program | private-training / ux-class `[to confirm]` |
 | Track / session | Deck ghi "Buổi 5"; lesson cũ ghi session 04 và 05 (ui-ux-fundamentals) và (junior-to-mid-level) `[to confirm]` |
 | Stage | Develop |
-| Prior session | Synthesis & Problem Definition |
+| Prior session | Develop Solutions & Ideate (chọn solution) |
 | Next session | Design |
 | Running example | Food delivery (sitemap, card sort, user flow, process map); Travel Buddy ở phần AI |
 
 ---
 
-## Slide structure — 44 slides
+## Slide structure — 47 slides
 
-- Arc: **Mở bài** (slide 1 đến 3) → **Phần 1** Inherited vs Evidence-Based (4 đến 6) → **Phần 2** Sitemap (7 đến 10) → **Phần 3** Card Sorting (11 đến 16) → **Phần 4** User Flows (17 đến 24) → **Phần 5** Process Map (25 đến 32) → **Phần 6** AI cho flow (33 đến 41) → **Activity và bài tập** (42, 43) → **Kết** (44).
-- Mọi activity dồn xuống cuối deck (Winnie chốt 2026-11-28). Deck có một Activity 30 phút (slide 42) và một bài tập về nhà (slide 43), cả hai chỉ còn user flow hoặc process map. Các Build, Hoạt động và Bảo vệ của outline cũ không còn trong deck.
+- Arc: **Mở bài** (slide 1 đến 3) → **Phần 1** Inherited vs Evidence-Based (4 đến 6) → **Phần 2** Sitemap (7 đến 12) → **Phần 3** Card Sorting (13 đến 20) → **Phần 4** User Flows (21 đến 28) → **Phần 5** Process Map (29 đến 36) → **Phần 6** AI cho flow (37 đến 45) → **Bài tập về nhà** (46) → **Kết** (47).
+- Phần 2 và 3 có thêm bốn slide từ research 2026-11-29 (`_review/sitemap-card-sorting-research-2026-11-29.md`): `sitemap-vs-ia`, `sitemap-inventory`, `cardsort-cards`, `cardsort-structure`.
+- Mọi activity dồn xuống cuối deck (Winnie chốt 2026-11-28). Sau đó Winnie xoá slide Activity 30 phút, nên deck chỉ còn một bài tập về nhà (slide 42) cho user flow hoặc process map. Các Build, Hoạt động và Bảo vệ của outline cũ không còn trong deck.
 - Deck mới không còn Tree Testing, Defend Your IA và `ia-decision-record.md` ở dạng slide; cover vẫn nhắc `ia-decision-record.md` ở notes `[to confirm]`.
 - Phần 6 có hai slide thêm từ bài Explore Ideas: `ai-order` (bạn nghĩ trước, AI đến sau) và `ai-views` (một nguồn, nhiều view).
 - Deck mới không ghi thời lượng từng Phần. Số phút của outline cũ đã bỏ.
@@ -56,11 +57,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Buổi trước chúng ta đã chốt xong vấn đề. Hôm nay mở sang phần giải pháp, ở cấp độ cấu trúc.
+  > Buổi trước chúng ta đã chọn ra solution để theo tiếp. Hôm nay chúng ta làm rõ nó nằm ở đâu trong sản phẩm, ở cấp độ cấu trúc.
 
-  > Hôm nay không vẽ màn hình. Mọi thứ là cây, bộ thẻ, luồng hoặc hồ sơ quyết định. Đầu ra duy nhất là ia-decision-record.md, kèm một lần pitch cho người sở hữu mục bạn muốn dời.
-
-  > Cuối buổi, bạn bảo vệ phương án của mình trước chính người sở hữu mục đó.
+  > Hôm nay chúng ta không vẽ màn hình. Thay vào đó, chúng ta làm việc với cây, bộ thẻ và luồng. Đầu ra là một user flow hoặc process map cho Solution của bạn.
 
   > Câu hỏi cho bạn: Bạn đã bao giờ thử vẽ lại menu của sản phẩm mình đang làm chưa?
 
@@ -68,19 +67,19 @@ last_synced: 2026-11-28
 
 ---
 
-### STATEMENT · Brief của bạn đã nói vấn đề là gì. Nhưng chưa nói mọi thứ đang nằm ở đâu.
+### STATEMENT · Buổi trước bạn đã chọn solution. Nhưng chưa nói nó nằm ở đâu trong sản phẩm.
 - Kicker: Buổi trước mình dừng ở đâu
-- Title: Brief của bạn đã nói vấn đề là gì.\n*Nhưng chưa nói mọi thứ đang nằm ở đâu.*
-- On-slide: Kết luận chẩn đoán, giờ đặt lại thành một câu hỏi về cấu trúc.
+- Title: Buổi trước bạn đã chọn solution.\n*Nhưng chưa nói nó nằm ở đâu trong sản phẩm.*
+- On-slide: Solution đã chọn từ buổi Develop Solutions, giờ đặt lại thành một câu hỏi về cấu trúc.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Chúng ta đọc to bản chẩn đoán của buổi trước, giữ nguyên chữ. Câu chẩn đoán nằm trong brief của bạn, nên bạn tự đọc, không ai đọc thay.
+  > Buổi trước chúng ta đi từ insight đến opportunity, rồi chọn ra solution đáng làm tiếp. Solution đó là điểm xuất phát của buổi hôm nay.
 
-  > Slide này chuyển chúng ta từ “vấn đề là gì” sang “vấn đề nằm ở đâu trong cấu trúc”. Câu trả lời thường là ở ba nơi, của ba team, và đó là chất liệu của cả buổi hôm nay.
+  > Slide này chuyển chúng ta từ “làm gì” sang “nó nằm ở đâu trong cấu trúc”. Câu trả lời thường là ở ba nơi, của ba team, và đó là chất liệu của cả buổi hôm nay.
 
-  > Câu hỏi cho bạn: Vấn đề này đang nằm ở đâu trong sản phẩm của bạn?
+  > Câu hỏi cho bạn: Solution bạn chọn ở buổi trước sẽ nằm ở đâu trong sản phẩm của bạn?
 
 - 🎨 Visual hint: theo deck (slide 2, id `statement-last`).
 
@@ -133,9 +132,9 @@ last_synced: 2026-11-28
 
   > Một app ngân hàng có Cards, Loans, Savings vì mỗi mục do một team giữ. Khách chỉ hỏi: tiền của tôi đang ở đâu?
 
-  > IA là cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. Nó quyết định ba thứ: cái gì nằm ở đâu, tên gọi là gì, và đi tới đó bằng cách nào. Với người đã senior, chúng ta không định nghĩa dài dòng.
+  > IA là cách tổ chức, đặt tên và sắp xếp nội dung để người dùng tìm được thứ họ cần. Nó trả lời ba câu hỏi: cái gì nằm ở đâu, tên gọi là gì, và đi tới đó bằng cách nào.
 
-  > Vậy ai làm IA, và ai quyết định? Người làm là UX hoặc Product designer, hoặc IA specialist, cùng PM và content. Họ vẽ sitemap, chạy card sort và tree test rồi đề xuất cấu trúc. Người quyết định thường là PO, owner của từng mục, hoặc hệ thống cũ từ nhiều năm trước. Designer đề xuất, owner mới là người quyết định. Vì vậy cuối buổi bạn phải pitch cho owner, không chỉ vẽ cho đẹp.
+  > Vậy ai làm IA, và ai có quyền quyết định? Người làm là UX hoặc Product designer, hoặc IA specialist, cùng PM và content: họ vẽ sitemap, chạy card sort và tree test rồi đề xuất cấu trúc. Còn người quyết định thường là PO, owner của từng mục, hoặc chính hệ thống cũ từ nhiều năm trước. Designer chỉ đề xuất, owner mới là người quyết. Vì vậy cuối buổi bạn phải pitch cho owner, không chỉ vẽ cho đẹp.
 
   > Câu hỏi cho bạn: Sản phẩm của bạn có mục nào đặt tên theo team không?
 
@@ -209,6 +208,44 @@ last_synced: 2026-11-28
 
 ---
 
+### DIAGRAM · IA, sitemap và navigation
+- Kicker: Phân biệt
+- Title: IA, sitemap và *navigation*
+- On-slide: IA | Hệ thống tổ chức, đặt tên và sắp xếp nội dung. | Sitemap | Một bản vẽ của IA: cây các màn hình và mục. | Navigation | Phần user thấy và bấm: menu, tab, đường dẫn. | Sitemap là công cụ cho team. Một nghiên cứu của NN/g cho thấy chỉ 7% người dùng tìm đến trang sitemap của website.
+- Ví dụ: có (NN/g: 7% người dùng tìm đến trang sitemap)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Ba thứ này hay bị gọi nhầm là một. IA là hệ thống: cách tổ chức, đặt tên và sắp xếp nội dung. Sitemap chỉ là một bản vẽ của hệ thống đó, một cái cây các màn hình và mục. Navigation là phần user thấy và bấm, như menu và tab. Theo Nielsen Norman Group, navigation giống phần nổi của tảng băng nằm trên IA.
+
+  > Vì vậy một menu đẹp chưa chứng minh IA đúng, vì menu có thể không khớp với cấu trúc thật bên dưới. Về sitemap, Nielsen Norman Group từng đo trang sitemap trên website: ở lần thứ hai chỉ 7% người dùng tìm đến nó khi cần hiểu cấu trúc site, giảm từ 27% ở lần thứ nhất. Đó là trang sitemap cho khách truy cập, không phải sitemap làm công cụ nội bộ. Sitemap trong buổi này là công cụ cho team.
+
+  > Câu hỏi cho bạn: Trong sản phẩm của bạn, menu hiện tại có khớp với cấu trúc thật bên dưới không?
+
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 9, id `sitemap-vs-ia`).
+
+---
+
+### PROCESS · Kiểm kê trước khi vẽ
+- Kicker: Cách làm
+- Title: Kiểm kê *trước khi vẽ*
+- On-slide: Mỗi màn hình hoặc mục là một dòng. Ví dụ từ app giao đồ ăn. | ID | Cấp | Màn hình | Owner | Loại | S01 | 1 | Orders | Operations | Danh sách | S02 | 2 | Current | Operations | Danh sách | S03 | 2 | Order detail | Operations | Chi tiết | S04 | 3 | Track | Operations | Theo dõi | S05 | 2 | Help Centre | Customer Service | Hỗ trợ | Cột Owner là chỗ lộ dấu hiệu sơ đồ tổ chức: cả một nhánh thuộc về một team.
+- Ví dụ: bản nháp (inventory của app giao đồ ăn: Orders, Current, Order detail, Track, Help Centre)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Trước khi vẽ cây, chúng ta kiểm kê. Bạn mở sản phẩm thật, đi qua từng màn hình hoặc mục, và ghi mỗi mục một dòng: ID, cấp trong cây, tên màn hình, owner và loại nội dung. Nhiều hướng dẫn còn thêm URL, từ khoá và mô tả, nhưng với một app thì năm cột này đủ để bắt đầu.
+
+  > Bảng trên là ví dụ của một app giao đồ ăn (bản nháp). Orders là cấp 1, Current và Order detail là cấp 2, Track là cấp 3, còn Help Centre là một mục khác thuộc nhánh Account. Về độ sâu, một hướng dẫn nói hầu hết website nằm gọn trong hai cấp và chỉ thêm cấp ba khi còn quá nhiều trang con. Một hướng dẫn khác nhắc rằng trang càng xa trang chủ thì càng khó tìm.
+
+  > Cột Owner là cột các hướng dẫn thường không có, nhưng ở buổi này nó quan trọng nhất. Khi cả một nhánh thuộc về một team, đó là dấu hiệu sơ đồ tổ chức.
+
+  > Câu hỏi cho bạn: Mục cấp 1 nào trong sản phẩm của bạn có owner là một team?
+
+- 🎨 Visual hint: theo deck (slide 10, id `sitemap-inventory`).
+
+---
+
 ### DIAGRAM · Sitemap food delivery
 - Kicker: Ví dụ
 - Title: Sitemap food delivery
@@ -223,7 +260,7 @@ last_synced: 2026-11-28
 
   > Đây là khảo cổ, không phải phán xét, nên chúng ta không đổ lỗi cho team nào.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 9, id `diagram-sitemap`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 11, id `diagram-sitemap`).
 
 ---
 
@@ -243,7 +280,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Nhóm nào trong sitemap của bạn là giả thuyết rủi ro nhất?
 
-- 🎨 Visual hint: REAL · theo deck (slide 10, id `example-sitemap`).
+- 🎨 Visual hint: REAL · theo deck (slide 12, id `example-sitemap`).
 
 ---
 
@@ -262,7 +299,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Khách hàng sẽ nhóm và đặt tên cho những gì bạn vừa vẽ ra sao?
 
-- 🎨 Visual hint: theo deck (slide 11, id `divider-03`).
+- 🎨 Visual hint: theo deck (slide 13, id `divider-03`).
 
 ---
 
@@ -285,7 +322,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn đang cần biết nhóm, hay cần biết nhãn?
 
-- 🎨 Visual hint: theo deck (slide 12, id `cardsort-what`).
+- 🎨 Visual hint: theo deck (slide 14, id `cardsort-what`).
 
 ---
 
@@ -309,14 +346,34 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn đang cần biết nhóm, hay cần biết nhãn?
 
-- 🎨 Visual hint: theo deck (slide 13, id `cardsort-formats`).
+- 🎨 Visual hint: theo deck (slide 15, id `cardsort-formats`).
+
+---
+
+### PROCESS · Viết thẻ cho đúng
+- Kicker: Cách làm
+- Title: Viết thẻ\n*cho đúng*
+- On-slide: Kết quả chỉ tốt khi bộ thẻ tốt. | 01 | Lấy thẻ từ sitemap | Mỗi thẻ là một nội dung có thật, khoảng 30 đến 60 thẻ. | 02 | Dùng nhãn trung tính | Tránh các thẻ có chữ trùng nhau, vì người sort sẽ gom theo chữ. | 03 | Giữ một định dạng | Mọi thẻ cùng kiểu chữ, cùng cỡ, không ghi chú thêm. | 04 | Chạy thử với một người | Một đồng nghiệp sort thử trước khi gửi cho người tham gia.
+- Ví dụ: bản nháp (thẻ “Hoàn tiền” và “Hoàn tiền đơn trễ” cùng chữ)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Card sort chỉ tốt khi thẻ tốt. Thẻ lấy từ chính sitemap bạn vừa vẽ, mỗi thẻ là một nội dung hoặc màn hình có thật. Nhiều hướng dẫn nêu khoảng 30 đến 60 thẻ, và sort quá dài thì nhóm ở cuối phiên thường kém chất lượng hơn. Con số này chưa kiểm được trong bài gốc của Nielsen Norman Group.
+
+  > Nhãn phải trung tính. Ví dụ hai thẻ “Hoàn tiền” và “Hoàn tiền đơn trễ” cùng chứa chữ “Hoàn tiền”, nên người tham gia dễ gom chúng chỉ vì chữ giống nhau, không vì ý nghĩa (bản nháp). Nielsen Norman Group gọi đó là việc nhóm theo từ khoá trùng. Chúng ta cũng tránh ngôn ngữ nội bộ của team.
+
+  > Mọi thẻ nên cùng một định dạng, vì thẻ khác kiểu sẽ tự thu hút sự chú ý. Cuối cùng, nhờ một đồng nghiệp sort thử trước khi gửi cho người tham gia.
+
+  > Câu hỏi cho bạn: Thẻ nào trong bộ của bạn có chữ trùng với thẻ khác?
+
+- 🎨 Visual hint: theo deck (slide 16, id `cardsort-cards`).
 
 ---
 
 ### DIAGRAM · Đọc kết quả card sort
 - Kicker: Cách đọc
 - Title: Đọc kết quả *card sort*
-- On-slide: Agreement cho bạn biết các nhóm. Divergence cho bạn biết vấn đề nằm ở đâu. | Thẻ “Đồ ăn của tôi bị trễ”: 15 người sort (số minh họa) | Nó đang ở đâu | 9 người · agreement | Hỗ trợ | 4 người | Đơn hàng | 2 người | Sáu người còn lại là divergence: thẻ này cần tìm được từ nhiều chỗ. | 5 người = pilot · khoảng 15 người = open sort đáng tin
+- On-slide: Agreement cho bạn biết các nhóm. Divergence cho bạn biết vấn đề nằm ở đâu. | Thẻ “Đồ ăn của tôi bị trễ”: 15 người sort (số minh họa) | Nó đang ở đâu | 9 người · agreement | Hỗ trợ | 4 người | Đơn hàng | 2 người | Sáu người còn lại là divergence: thẻ này cần tìm được từ nhiều chỗ.
 - Ví dụ: bản nháp (15 người sort thẻ “đồ ăn của tôi bị trễ”, số minh họa)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -329,7 +386,27 @@ last_synced: 2026-11-28
 
   > Mỗi lần báo kết quả, bạn nói cỡ mẫu ngay câu đầu: 5 người là pilot, khoảng 15 người mới đáng tin với open sort.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 14, id `cardsort-results`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 17, id `cardsort-results`).
+
+---
+
+### PROCESS · Từ kết quả đến cấu trúc
+- Kicker: Cách làm
+- Title: Từ kết quả\n*đến cấu trúc*
+- On-slide: Card sort cho một cấu trúc nháp, chưa phải cấu trúc cuối. | 01 | Chuẩn hoá tên nhóm | Gộp các tên cùng nghĩa mà người tham gia đã đặt. | 02 | Đọc ma trận tương đồng | Cặp thẻ nào nhiều người xếp chung, cặp nào bị tách ra. | 03 | Vẽ cây nháp | Đặt tên các nhóm chính rồi dựng cây từ đó. | 04 | Kiểm tra với người mới | Tree test với nhóm khác, đo tỉ lệ tìm đúng chỗ.
+- Ví dụ: có (Guggenheim: closed sort khớp 52%, tree test không cải thiện; blog công khai, chưa kiểm chứng độc lập)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Card sort cho chúng ta một cấu trúc nháp, chưa phải cấu trúc cuối. Bước đầu là chuẩn hoá tên nhóm: người tham gia đặt nhiều tên cho cùng một ý, nên chúng ta gộp các tên cùng nghĩa. Sau đó đọc ma trận tương đồng, trong đó ô càng đậm thì càng nhiều người xếp hai thẻ chung nhóm. Từ đó chúng ta tự đặt tên các nhóm chính và vẽ cây nháp.
+
+  > Bước cuối là kiểm tra cây nháp với một nhóm người mới bằng tree test, đo tỉ lệ người tìm đúng chỗ. Chúng ta không dùng lại những người đã sort, vì họ đã biết cấu trúc.
+
+  > Một case công khai, từ bài blog của một designer và chưa được kiểm chứng độc lập: ở bảo tàng Guggenheim, closed sort cho thấy người tham gia chỉ xếp khớp danh mục hiện có khoảng một nửa, 52%. Team viết lại nhãn, nhưng tree test sau đó không cải thiện, và tác giả cho là do nhóm người tham gia khác. Vì vậy kết quả card sort là một câu hỏi mới chứ chưa phải câu trả lời cuối.
+
+  > Câu hỏi cho bạn: Bạn sẽ kiểm tra cây nháp với ai, và tìm họ ở đâu?
+
+- 🎨 Visual hint: theo deck (slide 18, id `cardsort-structure`).
 
 ---
 
@@ -349,7 +426,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn sẽ test giả thuyết nào trước?
 
-- 🎨 Visual hint: REAL · theo deck (slide 15, id `example-cardsort`).
+- 🎨 Visual hint: REAL · theo deck (slide 19, id `example-cardsort`).
 
 ---
 
@@ -369,7 +446,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Cần thêm gì để gọi nó là evidence-based? Câu trả lời mong đợi là cùng bài sort với recruiter và headhunter thật, rồi tree test.
 
-- 🎨 Visual hint: REAL · theo deck (slide 16, id `referplus`).
+- 🎨 Visual hint: REAL · theo deck (slide 20, id `referplus`).
 
 ---
 
@@ -386,7 +463,7 @@ last_synced: 2026-11-28
 
   > Màn hình đẹp nằm trong flow sai thì vẫn là thiết kế hỏng.
 
-- 🎨 Visual hint: theo deck (slide 17, id `divider-04`).
+- 🎨 Visual hint: theo deck (slide 21, id `divider-04`).
 
 ---
 
@@ -403,7 +480,7 @@ last_synced: 2026-11-28
 
   > Một user flow cho task “Đặt và xác nhận một slot” không vẽ mười màn hình. Nó chỉ vẽ sáu bước và hai điểm quyết định.
 
-  > Chúng ta nói sớm: user flow không phải wireframe, vì nhiều người vẽ hộp màn hình rồi gọi là flow. Nó là các bước một user đi qua để xong một task, từ điểm vào đến kết quả. Nhấn vào “một người, một task”.
+  > Điều cần nói ngay từ đầu là user flow không phải wireframe, vì nhiều người vẽ hộp màn hình rồi gọi đó là flow. Nó là các bước một user đi qua để xong một task, từ điểm vào đến kết quả. Điểm cốt lõi là “một người, một task”.
 
   > Mục tiêu là xác định đường đi của task trước khi vẽ màn hình, và tìm ma sát cùng state còn thiếu khi sửa vẫn còn rẻ.
 
@@ -411,25 +488,25 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Flow trong dự án của bạn có đúng là một người, một task không?
 
-- 🎨 Visual hint: theo deck (slide 18, id `flow-what`).
+- 🎨 Visual hint: theo deck (slide 22, id `flow-what`).
 
 ---
 
 ### COMPARE · Phạm vi của user flow
 - Kicker: Phạm vi
 - Title: Phạm vi của *user flow*
-- On-slide: Trong phạm vi | Một user, một task, một điểm vào | Màn hình, hành động, quyết định | Những gì user nhìn thấy | Ngoài phạm vi | Các actor khác (admin, support, payment provider) | Việc hệ thống làm phía sau | Bàn giao nội bộ, thuộc về Process Map | Khi không có user flow | Thiết kế màn hình mà không biết trước và sau nó là gì | State lỗi và edge case chỉ lộ ra khi dev | Stakeholder cãi chi tiết màn hình khi chưa thống nhất cấu trúc task
+- On-slide: Trong phạm vi | Một user, một task, một điểm vào | Màn hình, hành động, quyết định | Những gì user nhìn thấy | Ngoài phạm vi | Các actor khác (admin, support, payment provider) | Việc hệ thống làm phía sau | Bàn giao nội bộ, thuộc về Process Map | Khi không có user flow | Thiết kế màn hình mà không biết trước và sau nó là gì | State lỗi và edge case chỉ lộ ra khi dev | Stakeholder cãi chi tiết màn hình khi chưa thống nhất cấu trúc của task
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
   > Phần lớn vấn đề thiết kế nằm ở flow, không nằm ở màn hình.
 
-  > Trong phạm vi của user flow là một user, một task, một điểm vào; màn hình, hành động, quyết định; và những gì user nhìn thấy. Ngoài phạm vi là các actor khác, việc hệ thống làm phía sau, và bàn giao nội bộ. Giữ phạm vi này giúp flow dễ đọc.
+  > Một user flow chỉ lo một user, một task và một điểm vào. Nó gồm màn hình, hành động và quyết định, tức là những gì user nhìn thấy. Các actor khác, việc hệ thống làm phía sau và bàn giao nội bộ thì để sang Process Map. Giữ phạm vi hẹp như vậy thì flow mới dễ đọc.
 
-  > Còn khi bỏ qua flow, chúng ta trả ba cái giá: thiết kế màn hình mà không biết trước và sau nó là gì; state lỗi và edge case chỉ lộ ra khi dev; và stakeholder cãi chi tiết màn hình khi chưa thống nhất cấu trúc của task.
+  > Nếu bỏ qua flow, chúng ta trả giá theo ba cách. Thiết kế màn hình mà không biết trước và sau nó là gì. State lỗi và edge case chỉ lộ ra khi dev. Còn stakeholder thì cãi chi tiết màn hình trong lúc chưa thống nhất cấu trúc của task.
 
-- 🎨 Visual hint: theo deck (slide 19, id `flow-scope`).
+- 🎨 Visual hint: theo deck (slide 23, id `flow-scope`).
 
 ---
 
@@ -447,7 +524,7 @@ last_synced: 2026-11-28
 
   > Cuối cùng là kiểm tra: mỗi diamond có hai mũi tên ra, đều có nhãn, và không có hình nào bị bỏ lẻ. Mỗi nhánh phải có đích, không để mũi tên treo.
 
-- 🎨 Visual hint: theo deck (slide 20, id `flow-method`).
+- 🎨 Visual hint: theo deck (slide 24, id `flow-method`).
 
 ---
 
@@ -459,33 +536,33 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Năm hình mang toàn bộ ý nghĩa, và chúng ta đi qua trong khoảng một phút.
+  > Chỉ năm hình là đủ để vẽ một user flow.
 
   > Pill là điểm bắt đầu và kết thúc. Rectangle là một màn hình hoặc hành động của user. Diamond là điểm quyết định, và có đúng hai mũi tên ra, đều có nhãn như Yes và No. Arrow là hướng đi của flow. Note là ngữ cảnh không nhét vừa một hình, ví dụ “Friction: phải bấm 3 lần mới tới đây”.
 
   > Dùng hình nhất quán thì cả team đọc được flow mà không cần giải thích. Nếu cần hình thứ sáu, đó thường là một bước của hệ thống, tức là chuyện của process map.
 
-- 🎨 Visual hint: theo deck (slide 21, id `flow-shapes`).
+- 🎨 Visual hint: theo deck (slide 25, id `flow-shapes`).
 
 ---
 
 ### DIAGRAM · Đặt và xác nhận một slot
 - Kicker: Ví dụ
 - Title: Đặt và xác nhận một slot
-- On-slide: Start | Chọn slot | Slot còn trống? | Thanh toán | Xem lại đặt chỗ | Thanh toán OK? | Đã xác nhận | End | YES | NO | YES | NO | Màn hình hiện “pending”, không phải “confirmed”. | Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”.
+- On-slide: Start | Chọn slot | Slot còn trống? | Thanh toán | Xem lại đặt chỗ | Thanh toán OK? | Đã xác nhận | End | YES | NO | YES | NO | Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”.
 - Ví dụ: có (đặt và xác nhận một slot; màn hình hiện “pending”)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
   > Ở bước cuối, màn hình xác nhận hiện “pending”, không phải “confirmed”. Tại sao lại là pending?
 
-  > Chúng ta đi từ trái sang phải, rồi xuống và quay ngược ở hàng hai. Dừng ở diamond “Slot còn trống?” và nhánh lỗi thanh toán.
+  > Flow đi từ trái sang phải, rồi xuống và quay ngược ở hàng hai. Hai chỗ đáng chú ý là diamond “Slot còn trống?” và nhánh lỗi thanh toán.
 
-  > Hãy để bạn đoán trước khi sang phần Process Map. Gợi ý đáp án: đơn vượt hạn mức tự duyệt và đang chờ Ops team. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân.
+  > Trước khi sang Process Map, bạn thử đoán vì sao lại là pending. Gợi ý đáp án: đơn vượt hạn mức tự duyệt và đang chờ Ops team. Màn hình không có lỗi, quy trình phía sau mới là nguyên nhân.
 
   > Flow chỉ cho thấy những gì user thấy, nên không giải thích được vì sao hiện “pending”. Câu trả lời nằm ở phần Process Map.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 22, id `flow-example`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 26, id `flow-example`).
 
 ---
 
@@ -503,7 +580,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Task cốt lõi của bạn có bao nhiêu bước, và bước nào thuộc một trong ba nhóm này?
 
-- 🎨 Visual hint: theo deck (slide 23, id `flow-good`).
+- 🎨 Visual hint: theo deck (slide 27, id `flow-good`).
 
 ---
 
@@ -523,7 +600,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Job nào trong JTBD map của bạn, và hệ quả cho flow của nó là gì?
 
-- 🎨 Visual hint: theo deck (slide 24, id `flow-jtbd`).
+- 🎨 Visual hint: theo deck (slide 28, id `flow-jtbd`).
 
 ---
 
@@ -540,7 +617,7 @@ last_synced: 2026-11-28
 
   > Process map là cùng một task với user flow, nhưng thu nhỏ lại để nhìn toàn cảnh. Câu hỏi của cả phần này là: ai làm gì phía sau màn hình, và công việc chờ ở đâu?
 
-- 🎨 Visual hint: theo deck (slide 25, id `divider-05`).
+- 🎨 Visual hint: theo deck (slide 29, id `divider-05`).
 
 ---
 
@@ -551,13 +628,13 @@ last_synced: 2026-11-28
   - What: Công việc chuyển qua lại giữa các actor, từ trigger đến kết quả, gồm cả phần user không thấy.
   - Why: Nhìn rõ handoff, phụ thuộc và bottleneck, và tìm bước user không hề cần.
   - When: Khi có hơn một actor, khi flow ổn nhưng user vẫn bị trễ, trước khi bàn giao cho engineering, hoặc để thống nhất ai chịu trách nhiệm bước nào.
-- Ví dụ: bản nháp (hoàn tiền: “Đang xử lý” suốt ba ngày)
+- Ví dụ: bản nháp (đặt và xác nhận một slot: màn hình “pending”, đơn chờ ở lane Ops team)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Khách bấm “Hoàn tiền” và thấy “Đang xử lý” suốt ba ngày. User flow chỉ có ba bước. Vậy đơn đang nằm ở đâu?
+  > Nhớ lại màn hình “pending” ở ví dụ đặt và xác nhận một slot. User flow chỉ cho thấy những gì user thấy, nên không cho biết đơn đang nằm ở đâu.
 
-  > Process map là công việc chuyển qua lại giữa các actor, từ trigger đến kết quả, gồm cả phần user không thấy. Ở ví dụ này có bốn lane: User, System, Support, Finance, và đơn nằm chờ ở lane Finance. User flow đi theo một người, còn process map cho thấy cả vận hành.
+  > Process map là công việc chuyển qua lại giữa các actor, từ trigger đến kết quả, gồm cả phần user không thấy. Ở ví dụ đặt slot, đơn nằm chờ ở lane Ops team. User flow đi theo một người, còn process map cho thấy cả vận hành.
 
   > Mục tiêu là lộ ra handoff, phụ thuộc, nút thắt cổ chai, và tìm bước tồn tại vì cách tổ chức hoặc hệ thống được xây, không vì user cần.
 
@@ -565,7 +642,7 @@ last_synced: 2026-11-28
 
   > Màn hình không sai. Quy trình mới sai.
 
-- 🎨 Visual hint: theo deck (slide 26, id `pm-what`).
+- 🎨 Visual hint: theo deck (slide 30, id `pm-what`).
 
 ---
 
@@ -573,11 +650,11 @@ last_synced: 2026-11-28
 - Kicker: Phạm vi
 - Title: Phạm vi của *process map*
 - On-slide: Trong phạm vi | Nhiều actor | Front-stage và back-stage | Từ đầu đến cuối, từ trigger đến kết quả | Ngoài phạm vi | Layout và chi tiết màn hình | Cảm xúc và quyết định của một user | Tóm lại | Cùng task | Cùng flow | Khung nhìn rộng hơn
-- Ví dụ: có (ví dụ hoàn tiền ở slide trước)
+- Ví dụ: có (ví dụ đặt slot ở Phần 4)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Ở ví dụ hoàn tiền, process map bàn về điều gì, và không bàn về điều gì?
+  > Ở ví dụ đặt slot, process map bàn về điều gì, và không bàn về điều gì?
 
   > Trong phạm vi: nhiều actor, front-stage và back-stage, và đi từ trigger đến kết quả.
 
@@ -585,7 +662,7 @@ last_synced: 2026-11-28
 
   > Tóm lại, cùng task, cùng flow, chỉ là khung nhìn rộng hơn.
 
-- 🎨 Visual hint: theo deck (slide 27, id `pm-scope`).
+- 🎨 Visual hint: theo deck (slide 31, id `pm-scope`).
 
 ---
 
@@ -601,11 +678,11 @@ last_synced: 2026-11-28
 
   > Bước ba là đặt mỗi bước vào lane của người sở hữu, kể cả những bước user không bao giờ thấy. Bước bốn là đánh dấu handoff: mỗi mũi tên băng qua lane, và ghi rõ thứ được chuyển đi.
 
-  > Bước năm là tìm chỗ chờ, lặp, mồ côi. Bước sáu là so với user flow để thấy bước nào user chỉ cảm nhận như độ trễ. Đây là điểm ăn tiền của cả phương pháp.
+  > Bước năm là tìm chỗ chờ, lặp, mồ côi. Bước sáu là so với user flow để thấy bước nào user chỉ cảm nhận như độ trễ. Đây là bước cho thấy giá trị của cả phương pháp.
 
   > Câu hỏi cho bạn: Bước nào trong flow của bạn mà user chỉ cảm nhận như độ trễ?
 
-- 🎨 Visual hint: theo deck (slide 28, id `pm-build`).
+- 🎨 Visual hint: theo deck (slide 32, id `pm-build`).
 
 ---
 
@@ -625,27 +702,27 @@ last_synced: 2026-11-28
 
   > Đáp án: gửi email xác nhận và kiểm tra thẻ là hình bình hành. Ops review đơn là hình chữ nhật trong lane Ops.
 
-- 🎨 Visual hint: theo deck (slide 29, id `pm-shapes`).
+- 🎨 Visual hint: theo deck (slide 33, id `pm-shapes`).
 
 ---
 
-### DIAGRAM · Đặt và giao đồ ăn
-- Kicker: Ví dụ
-- Title: Đặt và giao đồ ăn
-- On-slide: Khách | App | Nhà hàng | Shipper | Đặt món | Chọn món khác | Nhận món | Gửi đơn | Báo hết món | Theo dõi đơn | Còn món? | Lấy món | NO | YES
-- Ví dụ: có (đặt và giao một đơn đồ ăn, bốn lane)
+### DIAGRAM · Đặt và xác nhận một slot
+- Kicker: Ví dụ · Cùng task
+- Title: Đặt và xác nhận một slot
+- On-slide: User | System | Payment provider | Ops team | Bấm Pay | Khoá slot | Kiểm tra thẻ | Vượt hạn mức | cần duyệt | Thấy “pending” | Ops review | Xác nhận | Email xác nhận | Màn hình “pending” khớp với bước chờ ở lane Ops team: đơn vượt hạn mức tự duyệt.
+- Ví dụ: bản nháp (đặt và xác nhận một slot, bốn lane: User, System, Payment provider, Ops team; cùng task với slide 22)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Bạn đặt món, thanh toán xong, rồi nhận tin “món đã hết”. User flow chỉ thấy ba bước. Vậy chuyện gì xảy ra ở giữa?
+  > Quay lại task “đặt và xác nhận một slot”. Ở user flow, user thấy màn hình hiện “pending” mà không biết vì sao. Process map của cùng task trả lời câu hỏi đó.
 
-  > Cùng task, nhưng ở đây có bốn lane: Khách, App, Nhà hàng, Shipper. Chúng ta lần theo handoff từ App sang Nhà hàng: nhà hàng là bên duy nhất biết món còn hay hết. Trong lúc lane Nhà hàng kiểm tra đơn, lane Khách yên lặng, và đó là lúc khách chỉ thấy “đang xử lý”.
+  > Có bốn lane: User, System, Payment provider và Ops team. User bấm Pay, System khoá slot, rồi Payment provider kiểm tra thẻ. Sau đó System thấy đơn vượt hạn mức tự duyệt, nên cùng lúc làm hai việc: hiện “pending” cho user và chuyển đơn sang Ops team để review. Handoff sang Ops team là chỗ đơn phải chờ.
 
-  > Cách sửa nằm ở quy trình, không nằm ở màn hình: đồng bộ tồn kho với app, hoặc báo hết món trước khi thanh toán.
+  > Chỉ khi Ops team duyệt xong, System mới xác nhận và user mới nhận email xác nhận. Vì vậy cách sửa nằm ở quy trình, không nằm ở màn hình: nâng hạn mức tự duyệt, hoặc nói rõ cho user rằng đơn đang chờ duyệt và chờ trong bao lâu.
 
-  > Câu hỏi cho bạn: Nếu app báo hết món trước khi thanh toán, bao nhiêu đơn không phải huỷ?
+  > Câu hỏi cho bạn: Task của bạn có bước nào phải chờ một team khác duyệt, mà user chỉ thấy là “đang xử lý”?
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 30, id `pm-example`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 34, id `pm-example`).
 
 ---
 
@@ -663,7 +740,7 @@ last_synced: 2026-11-28
 
   > Nhiều handoff thường nghĩa là nhiều độ trễ.
 
-- 🎨 Visual hint: REAL · theo deck (slide 31, id `pm-real`).
+- 🎨 Visual hint: REAL · theo deck (slide 35, id `pm-real`).
 
 ---
 
@@ -671,19 +748,19 @@ last_synced: 2026-11-28
 - Kicker: So sánh
 - Title: User Flow vs *Process Map*
 - On-slide: User Flow | Process Map | Góc nhìn | Một user | Cả tổ chức | Câu hỏi | User trải qua những gì? | Ai làm gì, và công việc chờ ở đâu? | Hiển thị | Chỉ front-stage | Front-stage và back-stage | Hình dùng | Pill, Rectangle, Diamond, Arrow, Note | Thêm Swimlane, Parallelogram, Handoff arrow | Thứ tự | Vẽ trước | Vẽ sau, thu nhỏ khung
-- Ví dụ: bản nháp (đặt một phần cơm trưa và biết khi nào nó tới)
+- Ví dụ: bản nháp (đặt và xác nhận một slot, cùng task với slide 22 và 30)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
   > Chúng ta so sánh hai sơ đồ theo năm dòng. Về góc nhìn, user flow là một user, còn process map là cả tổ chức. Câu hỏi của user flow là user trải qua những gì, còn của process map là ai làm gì và công việc chờ ở đâu. User flow chỉ có front-stage, process map có cả front-stage và back-stage. Về hình, process map dùng thêm swimlane, parallelogram và handoff arrow. Về thứ tự, chúng ta vẽ flow trước, rồi vẽ map sau, thu nhỏ khung.
 
-  > Thử với task “đặt một phần cơm trưa và biết khi nào nó tới”. User flow có sáu bước: mở app, chọn quán, chọn món, thanh toán, theo dõi đơn, nhận hàng. Flow này có vấn đề gì không? Thường bạn sẽ thấy nó ổn và rõ ràng.
+  > Thử lại với task “đặt và xác nhận một slot”. User flow chỉ có những gì user thấy: chọn slot, thanh toán, xác nhận. Flow này có vấn đề gì không? Thường bạn sẽ thấy nó ổn và rõ ràng.
 
-  > Process map của cùng task có bốn lane: Khách, App, Quán, Tài xế. Có ba handoff: App sang Quán, Quán sang Tài xế, Tài xế sang App. Màn hình theo dõi chỉ đứng yên khi quán chưa bấm xong hoặc tài xế đang chờ món, và khách chỉ cảm nhận là app chậm. Cách sửa nằm ở quy trình, bằng cách báo “quán đang chuẩn bị” và ước tính thời gian nấu, không phải làm đẹp màn hình theo dõi.
+  > Process map của cùng task có bốn lane: User, System, Payment provider và Ops team. Có hai handoff mà user không thấy: System sang Payment provider để kiểm tra thẻ, và System sang Ops team để review. Màn hình “pending” chỉ đứng yên khi đơn đang chờ Ops team, và user chỉ cảm nhận là app chậm. Cách sửa nằm ở quy trình, bằng cách nói rõ đơn đang chờ duyệt và chờ trong bao lâu, không phải làm đẹp màn hình.
 
   > Câu hỏi cho bạn: Task của bạn có actor nào mà user không bao giờ thấy, và khi nào bạn dừng ở user flow mà không cần process map?
 
-- 🎨 Visual hint: theo deck (slide 32, id `flow-vs-pm`).
+- 🎨 Visual hint: theo deck (slide 36, id `flow-vs-pm`).
 
 ---
 
@@ -700,7 +777,7 @@ last_synced: 2026-11-28
 
   > Đây là một quy trình làm việc với file, không phải một prompt. Phần này nói về đầu vào bạn đưa cho AI và đầu ra bạn chỉnh trước khi vẽ.
 
-- 🎨 Visual hint: theo deck (slide 33, id `divider-06`).
+- 🎨 Visual hint: theo deck (slide 37, id `divider-06`).
 
 ---
 
@@ -720,7 +797,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Làm sao bạn biết bước nào trong một sơ đồ AI vẽ là thật?
 
-- 🎨 Visual hint: theo deck (slide 34, id `ai-problem`).
+- 🎨 Visual hint: theo deck (slide 38, id `ai-problem`).
 
 ---
 
@@ -732,9 +809,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Có một nghiên cứu đáng nhớ khi dùng AI để nghĩ ý. Nhóm nghiên cứu ở Wharton, đăng trên Nature Human Behaviour năm 2025, làm năm thí nghiệm brainstorming với một công cụ AI chat. AI nâng mức sáng tạo của từng ý, nhưng nhóm có AI cho tập ý hẹp hơn nhóm không có. Ví dụ trong một bài, ý của nhóm dùng AI trùng nhau tới 94%, còn nhóm không dùng AI thì không ý nào trùng. Đây là nhiệm vụ brainstorming đơn giản, nên chúng ta coi nó là một tín hiệu, chưa phải bằng chứng cho thiết kế sản phẩm thật.
+  > Nhóm nghiên cứu ở Wharton (đăng trên Nature Human Behaviour năm 2025) làm năm thí nghiệm brainstorming với một công cụ AI chat. AI nâng mức sáng tạo của từng ý, nhưng nhóm dùng AI lại cho tập ý hẹp hơn nhóm không dùng. Ở một đề bài, ý của nhóm dùng AI trùng nhau tới 94%, còn nhóm không dùng AI thì không ý nào trùng. Đây chỉ là nhiệm vụ brainstorming đơn giản, nên chúng ta xem nó là một tín hiệu, chưa phải bằng chứng cho thiết kế sản phẩm thật.
 
-  > Vì vậy thứ tự đúng là bạn nghĩ trước. Bạn viết cây, nhóm thẻ hoặc flow của mình rồi mới mở AI. Nếu hỏi AI trước, câu trả lời của nó thành ý số một và bạn bám theo.
+  > Vì vậy bạn nên nghĩ trước: viết cây, nhóm thẻ hoặc flow của mình rồi mới mở AI. Nếu hỏi AI trước, câu trả lời của nó thành ý số một và bạn dễ bám theo.
 
   > Sau khi có ý của mình, AI làm tốt việc mở rộng và phản biện. Hãy đổi đầu vào, ví dụ đưa ràng buộc khác hoặc hỏi “điều ngược lại là gì?”, thay vì xin thêm các ý cùng loại.
 
@@ -742,7 +819,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Ở Phần 2 và 3, bạn đã hỏi AI trước hay nghĩ trước?
 
-- 🎨 Visual hint: theo deck (slide 35, id `ai-order`).
+- 🎨 Visual hint: theo deck (slide 39, id `ai-order`).
 
 ---
 
@@ -760,7 +837,7 @@ last_synced: 2026-11-28
 
   > File md là nguồn sự thật. Diagram chỉ là một cách nhìn vào file.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 36, id `ai-process`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 40, id `ai-process`).
 
 ---
 
@@ -778,7 +855,7 @@ last_synced: 2026-11-28
 
   > Đầu ra đầu tiên là file md, chưa phải sơ đồ, gồm các bước theo lane, handoff và chỗ chưa biết. Bạn sửa trên file md, không sửa trên diagram. Diagram HTML chỉ được vẽ sau khi bạn chỉnh xong.
 
-- 🎨 Visual hint: theo deck (slide 37, id `ai-io`).
+- 🎨 Visual hint: theo deck (slide 41, id `ai-io`).
 
 ---
 
@@ -796,7 +873,7 @@ last_synced: 2026-11-28
 
   > Dòng S06 là unknown: các file không nói ai kiểm duyệt tip. AI không được đoán, và đây là câu hỏi bạn mang đi hỏi team. Nếu một file md không có dòng unknown nào thì đó là dấu hiệu đáng ngờ. Dòng unknown giữ nguyên cho đến khi bạn tìm được câu trả lời, và bạn sửa ngay trên file md rồi mới cho agent vẽ.
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 38, id `ai-md`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 42, id `ai-md`).
 
 ---
 
@@ -814,7 +891,7 @@ last_synced: 2026-11-28
 
   > Mọi bước trong diagram phải có một dòng trong file md. Nếu không có, đó là bước agent tự thêm.
 
-- 🎨 Visual hint: REAL · theo deck (slide 39, id `ai-result`).
+- 🎨 Visual hint: REAL · theo deck (slide 43, id `ai-result`).
 
 ---
 
@@ -834,7 +911,7 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Flow của bạn hiện có mấy nơi đang giữ cùng một dữ liệu?
 
-- 🎨 Visual hint: SCHEMATIC · theo deck (slide 40, id `ai-views`).
+- 🎨 Visual hint: SCHEMATIC · theo deck (slide 44, id `ai-views`).
 
 ---
 
@@ -856,38 +933,19 @@ last_synced: 2026-11-28
 
   > AI không biết ràng buộc thật của hệ thống. Nó có thể đề xuất bỏ một bước mà hệ thống bắt buộc phải có, nên bạn hỏi người sở hữu trước.
 
-- 🎨 Visual hint: theo deck (slide 41, id `ai-checks`).
-
----
-
-### MILESTONE · Vẽ user flow hoặc process map
-- Kicker: Activity · 30 phút
-- Title: Vẽ *user flow hoặc process map*
-- On-slide: 01 | Chọn một trong hai | User flow nếu cần biết user trải qua những gì, process map nếu cần biết ai làm gì phía sau | 02 | Vẽ | Cho Solution của bạn, từ điểm vào đến kết quả, và ghi rõ chỗ có friction | Note | Bạn có thể dùng AI ở bước này.
-- Giờ: 30 phút (theo deck)
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Activity 30 phút: bạn vẽ một user flow hoặc một process map cho Solution của bạn.
-
-  > Bạn chọn một trong hai theo câu hỏi cần trả lời, không theo thói quen. Cần biết user trải qua những gì thì vẽ user flow. Cần biết ai làm gì phía sau màn hình thì vẽ process map. Sau đó vẽ từ điểm vào đến kết quả, và ghi rõ chỗ có friction.
-
-  > Bạn có thể dùng AI để làm bước này, theo quy trình ở Phần 6.
-
-- 🎨 Visual hint: theo deck (slide 42, id `activity`).
+- 🎨 Visual hint: theo deck (slide 45, id `ai-checks`).
 
 ---
 
 ### PRACTICE · User flow hoặc process map
 - Kicker: Practice
 - Title: *User flow hoặc process map*
-- On-slide: User flow | Chọn một task cốt lõi của Solution | Vẽ từ điểm vào đến kết quả, có nhánh lỗi | Ghi chú chỗ có friction | Process map | Bắt đầu từ user flow của task đó | Mỗi actor một swimlane, đánh dấu handoff | Tìm bước user chỉ cảm nhận như độ trễ | Chọn một. Áp dụng vào Solution bạn đã chọn hôm nay, rồi mang kết quả sang buổi sau.
+- On-slide: User flow | Chọn một task cốt lõi của Solution | Vẽ từ điểm vào đến kết quả, có nhánh lỗi | Ghi chú chỗ có friction | Process map | Bắt đầu từ user flow của task đó | Mỗi actor một swimlane, đánh dấu handoff | Tìm bước user chỉ cảm nhận như độ trễ | Chọn một. Áp dụng vào Solution bạn đã chọn ở buổi trước, rồi mang kết quả sang buổi sau.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Bài tập về nhà: bạn hoàn thành một user flow hoặc một process map cho Solution bạn đã chọn hôm nay. Chỉ cần một trong hai, và bạn chọn cái phù hợp với câu hỏi đang cần trả lời.
+  > Bài tập về nhà: bạn hoàn thành một user flow hoặc một process map cho Solution bạn đã chọn ở buổi trước. Chỉ cần một trong hai, và bạn chọn cái phù hợp với câu hỏi đang cần trả lời.
 
   > Nếu chọn user flow, bạn chọn một task cốt lõi, vẽ từ điểm vào đến kết quả, có nhánh lỗi, và ghi chú chỗ có friction.
 
@@ -895,7 +953,7 @@ last_synced: 2026-11-28
 
   > Bạn có thể dùng AI theo quy trình ở Phần 6, và nhớ file md là nguồn chuẩn. Mang kết quả sang buổi sau.
 
-- 🎨 Visual hint: TWO CARDS · theo deck (slide 43, id `homework`).
+- 🎨 Visual hint: TWO CARDS · theo deck (slide 46, id `homework`).
 
 ---
 
@@ -911,4 +969,4 @@ last_synced: 2026-11-28
 
   > Câu hỏi cho bạn: Bạn còn câu hỏi nào không? Cảm ơn bạn.
 
-- 🎨 Visual hint: theo deck (slide 44, id `takeaway`).
+- 🎨 Visual hint: theo deck (slide 47, id `takeaway`).
