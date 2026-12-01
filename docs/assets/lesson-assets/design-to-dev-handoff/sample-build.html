@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch hẹn của tôi</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #1F2328; background: #FFFFFF; line-height: 1.5; }
+  .app { position: relative; max-width: 800px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 18px; line-height: 44px; margin-bottom: 16px; padding-right: 150px; }
+  .primary { font: inherit; font-weight: 600; min-width: 44px; min-height: 44px; padding: 0 16px; border: 0; border-radius: 8px; background: #1D4ED8; color: #FFFFFF; cursor: pointer; }
+  .new { position: absolute; top: 16px; right: 16px; }
+  .list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; list-style: none; }
+  .card { border: 1px solid #D0D7DE; border-radius: 12px; padding: 16px; min-width: 0; }
+  .card h2 { font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .meta { color: #57606A; font-size: 14px; }
+  .actions { display: flex; justify-content: flex-end; gap: 2px; margin-top: 8px; }
+  .icon { width: 18px; height: 18px; display: grid; place-items: center; border: 0; background: none; color: #57606A; cursor: pointer; }
+  .icon svg { width: 16px; height: 16px; }
+  .message { text-align: center; padding: 48px 0; }
+  .message p { margin-bottom: 16px; }
+  .error p { color: #B42318; }
+  button:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 2px; }
+  .icon:focus-visible { outline-offset: 0; }
+  @media (min-width: 600px) {
+    .app { padding: 24px; }
+    .new { top: 24px; right: 24px; }
+    .list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <h1>Lịch hẹn của tôi</h1>
+  <main id="content"></main>
+  <button class="primary new" type="button">Đặt lịch mới</button>
+</div>
+<script>
+  const items = [
+    ["Tư vấn định kỳ", "Thứ Hai, 09:00", "Chi nhánh Quận 1"],
+    ["Kiểm tra và bảo dưỡng thiết bị tại nhà cho gia đình", "Thứ Ba, 14:30", "Tại nhà"],
+    ["Tư vấn trực tuyến", "Thứ Năm, 10:00", "Cuộc gọi video"],
+    ["Nhận kết quả", "Thứ Sáu, 16:00", "Chi nhánh Quận 3"]
+  ];
+  const edit = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M11 2.5l2.5 2.5L6 12.5 2.5 13.5 3.5 10z"/></svg>';
+  const cancel = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>';
+  const views = {
+    default: () => '<ul class="list">' + items.map(([name, time, place]) =>
+      `<li class="card"><h2 title="${name}">${name}</h2><p class="meta">${time}</p><p class="meta">${place}</p>
+       <div class="actions">
+         <button class="icon" type="button" aria-label="Sửa lịch hẹn: ${name}">${edit}</button>
+         <button class="icon" type="button" aria-label="Hủy lịch hẹn: ${name}">${cancel}</button>
+       </div></li>`).join("") + "</ul>",
+    empty: () => '<div class="message"><p>Bạn chưa có lịch hẹn nào.</p></div>',
+    error: () => '<div class="message error" role="alert"><p>Không tải được lịch hẹn.</p><button class="primary" type="button">Thử lại</button></div>',
+    loading: () => ""
+  };
+  const state = new URLSearchParams(location.search).get("state");
+  document.getElementById("content").innerHTML = (Object.hasOwn(views, state) ? views[state] : views.default)();
+</script>
+</body>
+</html>

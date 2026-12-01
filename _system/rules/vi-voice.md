@@ -80,6 +80,28 @@ Rút ra khi sửa speaker notes Lesson 1 (2026-11-17):
 
 Bản đầy đủ: `~/Downloads/design-process-with-ai-slide-outline-improved.md`. Quyết định của Winnie (2026-11-17): viết hoa "Product", "Business", "Design" khi chỉ các bên (team, chức năng) trong một tổ chức. Ví dụ: "cùng Product và Business xác định vấn đề cần giải quyết", "Design mang theo research và evidence". Khi nói về sản phẩm hay thiết kế nói chung thì vẫn viết thường ("product design", "thiết kế sản phẩm"). Các thuật ngữ khác, kể cả decision và outcome, vẫn theo bảng thuật ngữ bên dưới.
 
+## Câu đủ ý và từ đời thường (cập nhật 2026-11-27)
+
+Winnie so notes Lesson 2 với bản biên tập của một công cụ khác và chọn giọng dưới đây. Mục này **thắng** mọi chỗ cũ trong file khi hai bên mâu thuẫn.
+
+- Viết câu đủ ý và có từ nối ("vì vậy", "tuy nhiên", "tất nhiên"). Mỗi bullet notes là một câu trọn vẹn có lý do, không viết kiểu "Nhãn: mảnh câu".
+- Dẫn vào chủ đề như đang nói với lớp, ví dụ "Đầu tiên là Context Library. Chúng ta sẽ cùng tìm hiểu:".
+- Thay từ nén hoặc từ nghe như dịch bằng cách nói đời thường theo bảng. Sửa theo từng câu, không thay hàng loạt.
+- Khoá AI Design Workflow giữ **"chúng ta"** cho cả nhóm (theo `CLAUDE.md` của repo khoá học), kể cả khi lấy giọng từ bản dùng "mình".
+
+| Tránh | Dùng |
+|---|---|
+| Mỗi nguồn cho thấy gì, thiên lệch ở đâu | Mỗi nguồn cho thấy gì, còn thiếu gì |
+| Thiên lệch (tên cột) | Cần lưu ý |
+| ghi điểm thiên lệch ở đầu file | ghi lưu ý khi dùng nguồn đó, kèm một ví dụ |
+| AI nghiêng theo cách đặt câu hỏi | AI dễ trả lời theo cách chúng ta hỏi |
+| thiên kiến tinh vi | những bias khó nhận ra |
+| nghiêng về hai đầu cảm xúc | thường là người rất thích hoặc rất bực |
+| chỉ gồm người chịu liên hệ | chỉ có những người chủ động liên hệ |
+| giải pháp đội lốt vấn đề | nghe như vấn đề nhưng thật ra là giải pháp |
+| chốt (scope, danh sách) | quyết, hoặc thống nhất |
+| truy về, dẫn về | tìm lại được nguồn, xuất phát từ |
+
 ## File lesson chia sẻ với học viên (cập nhật 2026-11-06)
 
 Từ 2026-11-06, `*-lesson.md` là **một bản duy nhất** gửi cho học viên và là nguồn để đẩy lên Notion (card Nội dung chính). Không còn bản paper riêng cho partner. Lesson 5 là bản mẫu; các lesson khác cập nhật theo. Quy ước:

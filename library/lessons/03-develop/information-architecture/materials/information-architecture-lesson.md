@@ -9,7 +9,20 @@
 
 ---
 
-<!-- **Sync note 2026-11-28 (reverse-sync từ deck Slides mới):** deck mới (https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6, 43 slide, sau khi Winnie xoá slide Activity) được dựng lại theo skill slide-deck từ deck Claude Design 42 slide, nên khác cả lesson này lẫn outline cũ. Theo Deck edit rule, deck thắng; cấu trúc dưới đây lấy từ deck mới. Bản trước khi sync: `_archive/information-architecture-lesson-pre-deck-sync-2026-11-28.md` (và bản 2026-10-23). Key Concepts và Assignment đã viết lại theo deck mới (2026-11-28, tiếng Việt, gửi trực tiếp cho học viên); "Coverage gaps" bên dưới ghi những gì lesson cũ có mà deck không còn. Cấu trúc buổi và coverage gaps: `_review/lesson-structure-and-gaps-2026-11-28.md`. -->
+<!-- **Sync note 2026-11-28 (reverse-sync từ deck Slides mới):** deck mới (https://claude.ai/artifact/2GcoGVH1bSg29CUWZ1NcY6, 46 slide, sau khi Winnie xoá slide Activity) được dựng lại theo skill slide-deck từ deck Claude Design 42 slide, nên khác cả lesson này lẫn outline cũ. Theo Deck edit rule, deck thắng; cấu trúc dưới đây lấy từ deck mới. Bản trước khi sync: `_archive/information-architecture-lesson-pre-deck-sync-2026-11-28.md` (và bản 2026-10-23). Key Concepts và Assignment đã viết lại theo deck mới (2026-11-28, tiếng Việt, gửi trực tiếp cho học viên); "Coverage gaps" bên dưới ghi những gì lesson cũ có mà deck không còn. Cấu trúc buổi và coverage gaps: `_review/lesson-structure-and-gaps-2026-11-28.md`. -->
+
+<!-- **Sync note 2026-11-30:** Winnie xoá Phần 1 (Inherited vs Evidence-Based) khỏi deck, còn 44 slide, rồi thêm hai slide mở bài trước agenda (slide định nghĩa IA và slide ba lý do) (46 slide). Mục Inherited IA vs Evidence-Based IA cũng bỏ khỏi lesson; "What is IA?" giữ làm nền, deck định nghĩa IA ở slide `sitemap-vs-ia`. -->
+
+## Why this lesson
+
+Sau buổi Develop Solutions & Ideate, học viên có một solution. Buổi này không vào design ngay: học viên đặt solution vào cấu trúc, đo cái giá của cấu trúc, rồi bảo vệ quyết định. Giá trị được nói trước phương pháp, gói thành ba lý do (slide `value-themes`). Số liệu nằm ở speaker notes; nguồn và giới hạn ở `_review/value-of-ia-research-2026-11-30.md`.
+
+**Học xong, học viên được:**
+- **Khách tìm thấy.** Người dùng tới đúng chỗ họ cần thay vì đoán theo cách công ty tổ chức. Cây chưa kiểm thường chỉ đạt mức trung vị 62% tìm đúng chỗ trong tree test (Albert và Tullis theo NN/g; mức tham chiếu, vì tree test khắt khe hơn thiết kế cuối). Smart Pension đi từ 44% lên 75% task thành công sau khi làm lại IA.
+- **Sửa khi còn rẻ.** Sửa cây hay flow trên giấy nhẹ hơn sửa sau khi đã vẽ màn hình. Quyết định trước khi đóng băng thiết kế định đoạt khoảng 86% chi phí dự kiến, sửa muộn một yêu cầu bị bỏ sót tốn hơn 10 lần (Tan, Otto và Wood; hệ thống kỹ thuật, không riêng UX).
+- **Dễ thuyết phục.** Quyết định có nguồn thì owner dễ đồng ý hơn. Wayfair +15% conversion, GoDaddy +11,5% (sau card sort và tree test). Đều là bài của practitioner, chưa có kiểm chứng độc lập.
+
+---
 
 ## Key Concepts
 
@@ -19,26 +32,9 @@ IA (Information Architecture) là cách tổ chức, đặt tên và sắp xếp
 
 Ví dụ, một app ngân hàng có các mục Cards, Loans, Savings vì mỗi mục do một team sản phẩm giữ. Khách hàng chỉ hỏi một câu: tiền của tôi đang ở đâu?
 
+Slide `ia-what` trình bày IA qua ba việc: tổ chức (cái gì nằm ở đâu), đặt tên (mỗi mục gọi là gì), điều hướng (đi tới đó bằng cách nào).
+
 Người làm IA thường là UX hoặc Product designer, hoặc IA specialist, cùng PM và content. Họ vẽ sitemap, chạy card sort và tree test (cho người dùng tìm thử một mục trong cây chữ để kiểm tra cấu trúc), rồi đề xuất cấu trúc. Người quyết định thường là PO, owner của từng mục, hoặc một hệ thống cũ từ nhiều năm trước. Designer đề xuất, owner là người quyết định cuối. Vì vậy một cấu trúc mới cần đủ bằng chứng để thuyết phục owner, không chỉ đẹp trên giấy.
-
----
-
-### Inherited IA vs Evidence-Based IA
-
-Đây là điểm phân biệt quan trọng nhất của bài. Hầu hết designer nhận một IA có sẵn rồi dùng luôn, không hỏi lại. Cấu trúc đó thường do PO, engineer hoặc stakeholder dựng theo cách *doanh nghiệp* nghĩ: theo tính năng, theo team, theo dòng sản phẩm. Người dùng không tổ chức thông tin theo cách đó.
-
-Ví dụ, cùng một nội dung nhưng chia theo hai cách:
-
-- Inherited: Support, Orders, Account. Ba mục này là ba team.
-- Evidence-Based: Đơn của tôi, Sự cố với đơn, Thanh toán. Ba mục này là ba việc khách muốn làm.
-
-| | Inherited IA | Evidence-Based IA |
-|---|---|---|
-| **Nguồn** | PO, stakeholder, hệ thống cũ | Card sort, tree test, dữ liệu search và support |
-| **Logic** | Theo team, theo quyền sở hữu tính năng, theo hệ thống | Theo mental model và task của user |
-| **Rủi ro** | “Nghe hợp lý với bên mình” | Cần thời gian và phương pháp |
-
-Inherited không phải lúc nào cũng sai, chỉ là chưa được kiểm chứng. Evidence-Based cũng không phải ý kiến của designer, nên bảng có cột nguồn. Có một cách nhận ra nhanh: nếu một mục chỉ có lý khi bạn nói ra ai sở hữu nó, thì đó là cấu trúc inherited.
 
 ---
 
@@ -49,16 +45,16 @@ Sitemap là sơ đồ mọi màn hình và mục mà user đang chạm vào hôm
 
 **Why use it**
 - Chưa kiểm kê nội dung thì không viết được bộ thẻ cho card sort.
-- Sitemap phơi ra dấu hiệu “sơ đồ tổ chức” (org-chart tell) ngay trên bảng, trước khi bạn có bằng chứng từ user để phản biện.
+- Sitemap phơi ra dấu hiệu “sơ đồ tổ chức” (org-chart tell): menu chia theo team trong công ty thay vì theo việc của khách. Thấy nó trên bảng thì bạn có chỗ để hỏi lại.
 
 **When to use it**
 - Làm trước card sorting, khi bạn chưa có ý kiến về cách sửa. Nếu đã có ý kiến, bạn sẽ vẽ sitemap thiên lệch.
 - Khi bắt đầu một đợt redesign, hoặc khi vào một sản phẩm mới và cần cùng team nhìn một bức tranh hiện trạng.
 
 **How to use it**
-Vẽ từ sản phẩm đang chạy, không vẽ từ trí nhớ. Chụp màn hình, đi qua từng màn hình và ghi màn hình cha của nó. Cuối cùng ghi owner cho từng mục cấp 1. Mục nào chỉ giải thích được bằng tên team là dấu hiệu inherited.
+Vẽ từ sản phẩm đang chạy, không vẽ từ trí nhớ. Chụp màn hình, đi qua từng màn hình và ghi màn hình cha của nó. Cuối cùng ghi owner cho từng mục cấp 1. Mục nào chỉ giải thích được bằng tên team là dấu hiệu sơ đồ tổ chức.
 
-Các thẻ của card sort lấy thẳng từ sitemap này. Sau card sort, bạn dựng thêm sitemap thứ hai quanh việc của user, gọi là sitemap evidence-based.
+Các thẻ của card sort lấy thẳng từ sitemap này. Sau card sort, bạn dựng thêm sitemap thứ hai quanh việc của user, dựa trên cách khách hàng nhóm và việc họ muốn làm.
 
 **Ví dụ: Food delivery**
 Sitemap của một app giao đồ ăn có năm mục cấp 1: Home, Search, Offers (Growth), Orders (Operations) và Account (Customer Service). Orders có Current, Order detail và Track. Account có Help Centre và Order issues.
@@ -129,7 +125,7 @@ Card sort cho một cấu trúc nháp, chưa phải cấu trúc cuối. Bạn ch
 Một card sort do AI dựng từ Solution Pool, gồm năm nhóm: Discover (6 thẻ), Plan / Trip (7), Connect (5), Journal / Memories (5) và Settings / Account (3). Mỗi thẻ là một solution mang ID (D1, P3, C2…) nên truy ngược được nguồn. Giả thuyết cần test là user có gộp Discover và Plan / Trip thành một nhóm không (trên hình gốc được đánh dấu bằng đường cam). Đây là bản nháp của team, chưa phải kết quả của user. Open sort với user thật mới cho biết họ nhóm thế nào.
 
 **Ví dụ: ReferPlus 2019**
-Một bài card sort làm trực tiếp trên whiteboard cho một sản phẩm có hai nhóm user là recruiter và headhunter. Đầu ra là cấu trúc navigation và sitemap. Phương pháp tốt, nhưng người tham gia là team nội bộ nên kết quả chỉ phản ánh giả định của team. Để gọi nó là evidence-based, cần chạy lại cùng bài sort với recruiter và headhunter thật, rồi tree test.
+Một bài card sort làm trực tiếp trên whiteboard cho một sản phẩm có hai nhóm user là recruiter và headhunter. Đầu ra là cấu trúc navigation và sitemap. Phương pháp tốt, nhưng người tham gia là team nội bộ nên kết quả chỉ phản ánh giả định của team. Để kết quả dựa trên bằng chứng từ người dùng, cần chạy lại cùng bài sort với recruiter và headhunter thật, rồi tree test.
 
 ---
 

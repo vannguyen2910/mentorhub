@@ -20,6 +20,8 @@ Raise a flag when:
 | **Overdue session** | Days since the last dated row in `sessions.md` exceed the cadence interval (weekly 7, every 2 weeks 14, otherwise ask) plus 3 days of grace, and no future session is on the calendar |
 | **Unlogged sessions** | `sessions.md` has no rows or rows with no date, but the mentee has a start date earlier than today. Say which sessions look unlogged. Do not guess what happened |
 | **Homework not in** | The latest recap's Commitments & Next Steps lists a task and nothing in `homework/` is newer than that recap |
+| **Homework not reviewed** | A file in `homework/<lesson-slug>/` is newer than that session's recap and there is no `sessions/review-NN-*.md`. Do not draft a message to the mentee. Tell the user to run `/review-homework <mentee> <session>` |
+| **Inbox not sorted** | `mentees/_inbox/` holds any file other than `.gitkeep`. List the files and tell the user to run `/review-homework <mentee> <session>` to sort them. Do not move anything yourself |
 | **Next session with no prep** | A session with this mentee is on Google Calendar within the next 48 hours and there is no `prep-NN-*.md` for that number |
 | **Near the end** | Fewer than 2 sessions remain, and no baseline or close-out plan is on file |
 | **No recap after a session** | A transcript exists in `transcripts/` with no matching `session-NN-*.md` recap |

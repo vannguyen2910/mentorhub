@@ -24,6 +24,7 @@ Work out the mentee and the session number (default: the next number after the l
 - `mentees/<slug>/plan/`: the coaching plan, for what this session is supposed to move forward
 - `mentees/<slug>/sessions.md` and the most recent file in `mentees/<slug>/sessions/`: last recap, its Commitments & Next Steps, and its Next Session Plan seed
 - `mentees/<slug>/homework/`: anything submitted since the last session
+- `mentees/<slug>/sessions/review-NN-*.md`: the review of that homework, if `/review-homework` was run. Use its verdict, its 3 priorities and its `## Talking points` as the basis for the homework check-in in the agenda and for the questions in section 3.5. If homework was submitted and there is no review, say so under Gaps and suggest `/review-homework <mentee> <session>` before the session
 - `mentees/<slug>/assessment.md`: baseline numbers, for steering focus (do not quote scores in anything the mentee sees)
 - the matching lesson in `library/lessons/**/<slug>/materials/<slug>-lesson.md`, and a deck in `mentees/<slug>/slides/` named `Session N - ...` or one under the lesson's `slides/`
 
