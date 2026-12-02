@@ -54,7 +54,7 @@ Học viên trả lời được hai câu quick check, và nộp `tokens.md` cù
 
 ## Materials Needed
 
-- Deck 40 slide (link ở front matter). Sơ đồ được dựng trực tiếp trong deck; ảnh bìa và ảnh chụp Carbon nằm trong `../assets/` (nguồn ở `SOURCES.md`).
+- Deck 44 slide (link ở front matter). Sơ đồ được dựng trực tiếp trong deck; ảnh bìa và ảnh chụp Carbon nằm trong `../assets/` (nguồn ở `SOURCES.md`).
 - Trang Button của Carbon mở sẵn ba tab: trang thư viện Figma (carbondesignsystem.com/designing/kits/figma), trang usage và tab Code của Button.
 - Tài khoản Figma Pro của người hướng dẫn để demo publish library, Dev Mode và Code Connect. Xem mục Limitations.
 
@@ -165,7 +165,7 @@ Rút ra: cấu trúc phổ biến là **foundations (tokens), components, patter
 
 Phần này cũng là hướng dẫn để học viên dùng lại khi dựng file của mình.
 
-**Cấu trúc file đích.** Một file, không tách library riêng (vì gói Starter chưa chắc publish được library):
+**Cấu trúc file đích.** Một file, không tách library riêng (vì gói Starter không publish được library):
 
 | Page | Chứa gì |
 |---|---|
@@ -181,7 +181,7 @@ Phần này cũng là hướng dẫn để học viên dùng lại khi dựng fi
 - **Semantic:** đặt tên theo vai trò, alias về primitive. `color/action/primary` alias tới `blue/500`; `space/card/padding` alias tới `space/16`.
 - Component chỉ dùng variable semantic. Khi đổi màu thương hiệu, chỉ cần đổi chỗ primitive trỏ tới.
 
-Gói Professional cho tối đa 10 mode mỗi collection, Organization 20. Bảng gói của Figma không ghi rõ số mode cho Starter `[to confirm]`, nên buổi này không bắt buộc dùng mode.
+Gói Professional cho tối đa 10 mode mỗi collection, Organization 20. Gói Starter không có mode, nên buổi này chưa dùng mode.
 
 **Component.**
 
@@ -190,7 +190,7 @@ Gói Professional cho tối đa 10 mode mỗi collection, Organization 20. Bản
 - Thêm mô tả trong ô Description của component: một dòng dùng khi nào, một dòng không dùng khi nào.
 - Component nền chỉ dùng để dựng component khác thì chọn Hide when publishing, để nó không xuất hiện ở file khác. Publish library cần gói trả phí.
 
-**Kiểm tra.** Tính năng Check designs của Figma (tìm giá trị gõ tay, component bị detach) chỉ có ở gói Organization và Enterprise. Trên Starter và Professional, học viên dùng plugin FigmaLint hoặc kiểm tra bằng tay: chọn một frame, xem panel bên phải có giá trị nào không gắn variable.
+**Kiểm tra.** Tính năng Check designs của Figma (tìm giá trị gõ tay, component bị detach) có ở gói Organization, Enterprise, Government và Education K-12. Trên Starter và Professional, học viên dùng plugin FigmaLint hoặc kiểm tra bằng tay: chọn một frame, xem panel bên phải có giá trị nào không gắn variable.
 
 **Phần chỉ demo** (tài khoản Pro của người hướng dẫn): publish library và dùng ở file khác, Dev Mode hiện code syntax của variable.
 
@@ -229,7 +229,7 @@ Bảng này là kiến thức chung để dạy khái niệm, không phải ánh
 - **Design tokens theo chuẩn DTCG.** Nhóm cộng đồng Design Tokens của W3C ra bản đặc tả ổn định đầu tiên ngày 28/10/2025. Đây là báo cáo của nhóm cộng đồng, chưa phải chuẩn chính thức của W3C. Nó định nghĩa cách ghi tokens bằng JSON để công cụ nào cũng đọc được.
 - **Code syntax của variable.** Mỗi variable trong Figma có thể đặt thêm tên dùng trong code, để Dev Mode hiện `--color-action-primary` thay vì tên trong Figma.
 - **Dev Mode.** Chế độ xem cho developer trong Figma, hiện thông số và đoạn code. Có ở gói Professional trở lên.
-- **Code Connect.** Nối component trong Figma với component thật trong code, để Dev Mode và công cụ AI thấy đúng đoạn code của team. Gói dùng được còn mâu thuẫn giữa các trang của Figma `[to confirm]`.
+- **Code Connect.** Nối component trong Figma với component thật trong code, để Dev Mode và công cụ AI thấy đúng đoạn code của team. Cần gói Professional trở lên (hoặc Education) và Full hoặc Dev seat.
 - **Tokens Studio và Style Dictionary.** Plugin và công cụ chuyển tokens thành file cho từng nền tảng (CSS, iOS, Android).
 
 **Designer làm gì để hai bên ít lệch.**
@@ -315,8 +315,8 @@ Buổi này không có thực hành với AI. AI chỉ là lý do để làm fil
 
 ## Limitations
 
-- **Gói Figma.** Thông tin gói lấy từ figma.com/pricing và bảng so sánh gói ở help.figma.com (12/2026). Những điểm chưa xác nhận: Starter có publish và dùng library được không, số mode của Starter, Starter có trường code syntax của variable không, Code Connect dùng được từ gói nào. Thử trong app trước buổi.
-- **Tính năng mới.** Slots (Schema 2025 ghi early access, một nguồn nói GA từ 6/2026), extended collections, import và export variables chưa xác nhận trạng thái.
+- **Gói Figma.** Thông tin gói lấy từ figma.com/pricing và bảng so sánh gói ở help.figma.com (đối chiếu ngày 2026-12-01). Starter không có library, mode, Dev Mode và Code Connect; trường code syntax của variable có ở mọi gói. Chưa thử trong app, nên thử trước buổi.
+- **Tính năng mới.** Slot property đã có trong trang component properties của Figma (mọi gói). Extended collections, import và export variables chưa xác nhận trạng thái.
 - **AI đọc gì.** Danh sách lấy từ blog và tài liệu developer của Figma, đối chiếu ngày 2026-12-01. Hai trang trợ giúp của Figma ghi khác nhau về việc gói Starter dùng được package trong Make kit hay không.
 - **Bằng chứng về AI và design system** chỉ là chia sẻ của người làm nghề, chưa có nghiên cứu đo lường.
 - **Ví dụ app đặt lịch hẹn** là bản nháp, chưa lấy từ buổi dạy thật.

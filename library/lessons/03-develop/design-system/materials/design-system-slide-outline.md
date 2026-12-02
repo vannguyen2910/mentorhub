@@ -2,7 +2,7 @@
 title: "Design System"
 lesson_file: "design-system-lesson.md"
 level: "Intermediate"
-slide_count: 40
+slide_count: 44
 duration: "50 min"
 status: matches-built-deck
 built_deck: "https://claude.ai/artifact/NKyhZFYpLiJNdA9jDBDvbi"
@@ -20,7 +20,7 @@ last_synced: 2026-12-01
 | Next session | AI Prototype Development. Mang file Figma có tokens, component, template và bản chữ của design system |
 | Running example | App đặt lịch hẹn, ba màn hình Chọn dịch vụ, Chọn giờ, Xác nhận (bản nháp); Carbon Button cho phần Figma và code |
 
-**Slide structure:** 40 slide. Thứ tự: COVER, AGENDA, năm phần lý thuyết (mỗi phần mở bằng SECTION DIVIDER) với một quick check sau phần Setup in Figma và một quick check trước Q&A, rồi Q&A và PRACTICE (homework). Không có slide activity và slide END (Winnie xoá trên deck ngày 2026-12-01). Deck đang dùng là `built_deck`; deck cũ `slides/Design System.html` theo cấu trúc trước khi viết lại.
+**Slide structure:** 44 slide. Thứ tự: COVER, AGENDA, năm phần lý thuyết (mỗi phần mở bằng SECTION DIVIDER) với một quick check sau phần Setup in Figma và một quick check trước Q&A, rồi Q&A và PRACTICE (homework). Không có slide activity và slide END (Winnie xoá trên deck ngày 2026-12-01). Deck đang dùng là `built_deck`; deck cũ `slides/Design System.html` theo cấu trúc trước khi viết lại.
 
 ---
 
@@ -373,11 +373,31 @@ last_synced: 2026-12-01
   - Foundations chứa bảng variables hiện thành mẫu màu và khoảng cách, cùng text styles
   - Components có mỗi component set một section, mô tả nằm bên cạnh
   - Templates và Pages là nơi kiểm tra hệ thống
-  - Tất cả nằm trong một file, không tách library riêng, vì gói Starter chưa chắc publish được library
+  - Tất cả nằm trong một file, không tách library riêng, vì gói Starter không publish được library
   > File của bạn đang thiếu page nào trong năm page này?
 - Ví dụ: Không cần. Cấu trúc áp dụng thẳng lên file của học viên.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: SCHEMATIC. Cây file với năm page: Cover, Foundations, Components, Templates, Pages.
+
+---
+
+### IMAGE · Thư viện component
+- Kicker: Ví dụ thật
+- Title: Thư viện\n*component*
+- On-slide:
+  - Component gom theo page: Buttons, Inputs, Feedback
+  - Mỗi component set có tên và một vùng riêng
+  - Biến thể bày thành lưới, nhìn là so được
+  - Ảnh: Minimals Design System
+- Speaker notes:
+  > Đây là các page component của một file Figma mẫu, Minimals Design System.
+  - Mỗi page gom một nhóm: Buttons, Inputs, Feedback. Trong page, mỗi component set có tên và một vùng riêng
+  - Các biến thể bày thành lưới theo màu, kích thước và trạng thái, nên nhìn là thấy ngay chỗ còn thiếu
+  - Hệ thống của bạn không cần lớn như vậy. Ba đến năm component bày theo cách này là đủ
+  > Trong file của bạn, component đang nằm chung một chỗ hay rải rác trên các màn hình?
+- Ví dụ: có (ảnh chụp file Figma mẫu, `../assets/ds-ex-library.png`)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh bên trái, ba chú thích bên phải hiện theo click.
 
 ---
 
@@ -395,11 +415,31 @@ last_synced: 2026-12-01
   - Semantic đặt tên theo vai trò, như color/action/primary hay space/card/padding
   - Semantic alias tới primitive, tức là mượn giá trị của primitive thay vì giữ giá trị riêng
   - Component chỉ dùng semantic, nên đổi màu thương hiệu chỉ cần đổi chỗ alias trỏ tới
-  - Gói Professional cho tối đa mười mode mỗi collection, còn Starter chưa xác nhận nên chưa bắt buộc dùng mode
+  - Gói Professional cho tối đa mười mode mỗi collection, còn gói Starter không có mode, nên buổi này chưa dùng mode
   > File của bạn đang đặt tên màu theo giá trị hay theo vai trò?
 - Ví dụ: có (color/action/primary alias tới blue/500)
-- Câu hỏi hay gặp: Có cần mode không? Chưa bắt buộc, vì số mode cho gói Starter chưa xác nhận.
+- Câu hỏi hay gặp: Có cần mode không? Không. Gói Starter không có mode, nên buổi này chưa dùng.
 - 🎨 Visual hint: SCHEMATIC. Hai collection xếp cạnh nhau, mũi tên alias từ semantic sang primitive.
+
+---
+
+### IMAGE · Variables trong Figma
+- Kicker: Ví dụ thật
+- Title: Variables\n*trong Figma*
+- On-slide:
+  - Collection chia theo loại: Colors, Radius, Sizings, Spacing, Themes
+  - Tên có nhóm: primary/main, primary/dark
+  - contrast-text là alias tới white/main
+  - Ảnh: file Figma mẫu
+- Speaker notes:
+  > Đây là panel Variables của một file mẫu. Cột trái là các collection, chia theo loại giá trị.
+  - File này đặt tên collection là Core và Themes thay vì primitive và semantic. Tên có thể khác, điều cần giữ là tách giá trị gốc khỏi cách dùng
+  - Trong collection màu, tên được nhóm bằng dấu /, ví dụ primary/main và primary/dark
+  - Dòng contrast-text không giữ mã màu riêng mà alias tới white/main, nên đổi white/main thì nó đổi theo
+  > Collection của bạn đang chia theo cách nào?
+- Ví dụ: có (ảnh chụp file Figma mẫu, `../assets/ds-ex-variables.png`)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh bên trái, ba chú thích bên phải hiện theo click.
 
 ---
 
@@ -427,6 +467,26 @@ last_synced: 2026-12-01
 
 ---
 
+### IMAGE · Property của một Button
+- Kicker: Ví dụ thật
+- Title: Property của\n*một Button*
+- On-slide:
+  - Variant property: Variant, Color, Size, State
+  - Boolean property: Label, Start Icon, End Icon
+  - Link tài liệu code nằm ngay trên component
+  - Ảnh: file Figma mẫu
+- Speaker notes:
+  > Nút Post đang được chọn, panel bên phải là property của component Button.
+  - Bốn dòng đầu là variant property: Variant, Color, Size và State. Ba công tắc bên dưới là boolean property để bật tắt label và icon
+  - Ngay dưới tên component là link tới tài liệu Button của Material UI, một thư viện React
+  - Tên Variant, Color và Size trùng với prop của Material UI, nên developer đọc là hiểu. Còn State, trong code là hành vi cùng với prop như disabled
+  > Property nào trên nút của bạn đang đặt tên khác với code?
+- Ví dụ: có (ảnh chụp file Figma mẫu, `../assets/ds-ex-properties.png`)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh bên trái, ba chú thích bên phải hiện theo click.
+
+---
+
 ### NUMBERED · Tên và mô tả component
 - Kicker: Đặt tên
 - Title: Tên và mô tả\n*component*
@@ -448,6 +508,26 @@ last_synced: 2026-12-01
 
 ---
 
+### IMAGE · Tên có dấu gạch chéo
+- Kicker: Ví dụ thật
+- Title: Tên có dấu\n*gạch chéo*
+- On-slide:
+  - Dấu / gom nhóm: App/Welcome, App/TopAuthors
+  - App/Welcome có bản rộng và bản hẹp
+  - Mỗi khối là một khu vực riêng, ở cấp organism
+  - Ảnh: file Figma mẫu
+- Speaker notes:
+  > Đây là các component của một màn hình dashboard trong file mẫu, tên đều bắt đầu bằng App/.
+  - Dấu / giúp Figma gom chúng vào một nhóm trong panel Assets, nên tìm App là thấy cả bộ
+  - App/Welcome có hai bản, một rộng và một hẹp, cùng nội dung nhưng xếp khác nhau
+  - Theo Atomic Design, mỗi khối này là một organism: phức tạp hơn và tạo thành một khu vực riêng
+  > Nếu người khác tìm thẻ lịch hẹn của bạn, họ sẽ gõ tên gì?
+- Ví dụ: có (ảnh chụp file Figma mẫu, `../assets/ds-ex-components.png`)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh bên trái, ba chú thích bên phải hiện theo click.
+
+---
+
 ### COMPARE · Starter và Pro
 - Kicker: Gói Figma
 - Title: Starter làm\n*được gì*
@@ -456,16 +536,17 @@ last_synced: 2026-12-01
   - Làm được trên Starter: kiểm tra bằng FigmaLint hoặc bằng tay
   - Demo trên Pro: publish library
   - Demo trên Pro: Dev Mode hiện code syntax
+  - Check designs của Figma có ở gói Organization, Enterprise, Government và Education K-12
 - Speaker notes:
   > Lớp mình có bạn dùng Starter, nên cách dựng trong buổi này chạy được trên Starter.
   - Variables và component dựng trong cùng một file
-  - Check designs của Figma chỉ có ở gói Organization trở lên
+  - Check designs của Figma có ở gói Organization, Enterprise, Government và Education K-12
   - Thay vào đó, bạn dùng plugin FigmaLint hoặc chọn từng frame và xem giá trị nào chưa gắn variable
   - Publish library và Dev Mode được demo trên tài khoản Pro
   - Thông tin gói thay đổi theo thời gian, nên trang giá của Figma là nơi kiểm tra cuối cùng
   > Tài khoản bạn đang dùng gói nào?
 - Ví dụ: Không cần. Đây là thông tin gói.
-- Câu hỏi hay gặp: Starter publish được library không? Chưa xác nhận, nên cách dựng trong buổi này không dựa vào tính năng đó.
+- Câu hỏi hay gặp: Starter publish được library không? Không. Gói Starter không có library, nên cách dựng trong buổi này nằm trong một file.
 - 🎨 Visual hint: TYPOGRAPHIC. Hai cột Starter và Pro.
 
 ---
@@ -619,11 +700,11 @@ last_synced: 2026-12-01
   - Design tokens theo chuẩn DTCG: nhóm cộng đồng của W3C ra bản ổn định đầu tiên ngày 28/10/2025, để công cụ nào cũng đọc được tokens dạng JSON; đây chưa phải chuẩn chính thức của W3C
   - Code syntax: đặt thêm tên dùng trong code cho mỗi variable, để developer thấy --color-action-primary thay vì tên trong Figma
   - Dev Mode: chế độ xem cho developer, có thông số và đoạn code, có ở gói Professional trở lên
-  - Code Connect: nối component trên Figma với component thật trong code; gói dùng được còn mâu thuẫn giữa các trang của Figma
+  - Code Connect: nối component trên Figma với component thật trong code; cần gói Professional trở lên và Full hoặc Dev seat
   - Phần demo dùng tài khoản Pro, vì một số bạn đang dùng gói Starter
   > Bạn không cần cài những thứ này hôm nay, nhưng cần đặt tên sao cho chúng dùng được sau này.
 - Ví dụ: có (demo Dev Mode hiện code syntax của một variable)
-- Câu hỏi hay gặp: Gói Starter có Dev Mode không? Bảng gói của Figma không đánh dấu Starter, nên coi như không có cho đến khi thử được.
+- Câu hỏi hay gặp: Gói Starter có Dev Mode không? Không. Dev Mode có từ gói Professional.
 - 🎨 Visual hint: TYPOGRAPHIC. Bốn hàng, mỗi hàng một cầu nối và một dòng giải thích ngắn.
 
 ---
@@ -700,7 +781,7 @@ last_synced: 2026-12-01
   - Công cụ AI dựng giao diện ngay trong Figma nhận design system qua Make kit: component đến từ package code, library đã publish góp variables và styles, kèm guidelines. Tạo kit cần gói trả phí
   > Nếu AI chỉ đọc được tên, tên trong file của bạn đang nói gì với nó?
 - Ví dụ: có (Button với state bằng disabled so với Frame 12)
-- Câu hỏi hay gặp: Gói Starter có dùng MCP được không? Chưa xác nhận; buổi AI Prototype sẽ kiểm tra theo công cụ học viên chọn.
+- Câu hỏi hay gặp: Gói Starter có dùng MCP được không? Có, nhưng chỉ tối đa 20 lượt đọc mỗi tháng. Gói Professional với Full hoặc Dev seat được 200 lượt mỗi ngày.
 - 🎨 Visual hint: SCHEMATIC. File Figma bên trái, công cụ AI bên phải, một đầu nối USB ở giữa; bốn nhãn chạy qua đầu nối.
 
 ---
