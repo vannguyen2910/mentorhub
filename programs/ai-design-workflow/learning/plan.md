@@ -1,6 +1,8 @@
 # AI Design Workflow: Plan
 
-*Cập nhật 2026-10-22: lộ trình đi theo trang Notion "AI Design Workflow cho Product Designer" (12 buổi, 6 tuần). Bản 14 session (A/B) nằm ở `_archive/plan-2026-10-22-14-session.md`; bản đầy đủ cũ hơn ở `_archive/00-plan-full-2026-10-07.md`.*
+*Cập nhật 2026-10-30: practice là chuỗi việc làm ở nhà (khoảng 4 giờ mỗi tuần), buổi practice trên lớp làm tiếp và chấm; synthesis dạy sớm ở lesson 2; phỏng vấn user thật. Các file khác chưa cập nhật theo (xem mục 4).*
+
+*Cập nhật 2026-10-26: cấu trúc 12 buổi xen kẽ theory và practice, không còn Check point. Bản trước ở git; bản 14 session ở `_archive/plan-2026-10-22-14-session.md`; bản cũ hơn ở `_archive/00-plan-full-2026-10-07.md`.*
 
 **Trong file này**
 1. [Focus now](#1-focus-now)
@@ -9,123 +11,120 @@
 4. [Still open](#4-still-open)
 5. [Where things are](#5-where-things-are)
 
-> **Nguồn lộ trình:** Notion là nguồn chuẩn cho số buổi, thứ tự buổi và vị trí Check point. Khi file trong thư mục này lệch Notion, Notion thắng, trừ khi có ghi chú khác ở mục 4.
+> **Nguồn lộ trình:** file này là nguồn chuẩn cho cấu trúc từ 2026-10-26. Trang Notion có thể còn ghi cấu trúc cũ (9 buổi nội dung và 3 Check point); cần cập nhật Notion cho khớp.
 
 ---
 
 ## 1. Focus now
 
-Làm theo thứ tự. Chưa việc nào khác cần chú ý.
+Làm theo thứ tự.
 
-| # | Bước tiếp theo | Trạng thái |
+| # | Việc | Trạng thái |
 |---|---|---|
-| 1 | Đồng bộ `lesson-details.md` với 12 buổi (Check point 1, 2, 3; bỏ Session A/B; Session 14 thành buổi 12) | Xong 2026-10-22. Còn hai chỗ đánh dấu "cần chia lại": Lesson 1 (gộp 1 buổi) và phân bổ giờ Lesson 2 + 3 |
-| 2 | **Buổi 1** (`design-process-with-ai`): đã gộp lesson và slide outline thành 1 buổi (2026-10-22). Còn lại: xác nhận số liệu Figma 36/35/29 trong báo cáo đầy đủ trước khi dạy, và dựng lại deck | Files xong; deck chưa dựng lại |
-| 3 | **Buổi 2 và 3** (`discover-the-problem`, `research-you-can-trust`): viết lesson và slide outline | Chưa bắt đầu |
-| 4 | Viết hướng dẫn facilitation một trang cho 3 Check point (buổi 5, 9, 12) | Chưa bắt đầu |
-| 5 | Buổi 4, 6, 7, 8, 9, 11, từng buổi theo thứ tự | Chưa bắt đầu |
-| 6 | Lớp chạy thử: kiểm tra 3,5 đến 4 giờ mỗi tuần, và hai cặp buổi dạy liên tiếp (buổi 3 và 4, 7 và 8) có quá tải không | Sau lớp đầu |
+| 1 | **Lesson 1:** xác nhận số liệu Figma 36/35/29 trong báo cáo đầy đủ trước khi dạy; dựng lại deck | File xong; deck chưa dựng |
+| 2 | **Lesson 2:** lesson và slide outline đã viết lại (2026-10-26); xem lại các ví dụ `bản nháp`; **thêm synthesis** (chuyển từ lesson 3, 2026-10-30) và phỏng vấn user thật; dựng deck | File cần viết lại phần synthesis; chờ Winnie xem lại |
+| 3 | **Lesson 3:** sửa lesson và slide (competitor đầy đủ đã chuyển sang lesson 2; thêm persona, journey map, opportunity, insight hub; synthesis rút gọn thành phần ôn) | Đã có desk research và đề xuất cấu trúc 90 phút (`reference/ai-in-insights.md` mục 6, 2026-10-27); đã viết lại 2026-10-30 (synthesis sang lesson 2, thêm package); cần soạn persona mẫu cho activity |
+| 4 | **Lesson 4, 5, 6** (mỗi lesson gộp hai lesson cũ), theo thứ tự | Chưa bắt đầu |
+| 5 | Hướng dẫn facilitation một trang cho practice P1 đến P5 và buổi wrap-up | Chưa bắt đầu |
+| 6 | Lớp chạy thử: kiểm tra khoảng 4 giờ làm ở nhà mỗi tuần (mục tiêu 2026-10-30), nhất là tuần 2 và 6; theory lesson 2 (56 phút, nay thêm synthesis), lesson 3 và 6 có quá tải không | Sau lớp đầu |
 
 ---
 
 ## 2. The course at a glance
 
-**Who:** UI/UX và product designer mức mid và senior.
-**What they get:** một workflow thiết kế có AI lặp lại được, từ business question đến prototype đã test và sẵn sàng handoff. Output của mỗi bước là input của bước sau, và một **Knowledge Hub** gom tất cả.
-**Format:** 6 tuần, 2 buổi mỗi tuần, 90 phút mỗi buổi, lớp 7 đến 8 người. 12 buổi gồm **9 buổi học nội dung** và **3 buổi Check point** (buổi 5, 9, 12). Buổi học nội dung dạy khái niệm và activity ngắn; Check point là buổi làm việc trên case của từng người, có coaching theo nhóm nhỏ và review chéo. Bài tập về nhà chỉ nối tiếp phần đã làm trên lớp.
-**Theo dõi tiến bộ:** KNOW (giải thích khái niệm bằng lời của mình, trao đổi theo cặp, 9 buổi nội dung), DO (một file trong case folder, bài tập về nhà sau mỗi buổi), SHOW (trình bày và review chéo, 3 Check point).
+**Ai học:** UI/UX và product designer mức mid và senior, lớp 7 đến 8 người.
+**Học xong được gì:** một workflow thiết kế có AI dùng lại được, từ business question đến prototype đã test. Output mỗi bước là input của bước sau, và gom vào một Knowledge Hub.
 
-| Tuần | Buổi | Giai đoạn | Loại | Nội dung chính | Output |
-|---|---|---|---|---|---|
-| 1 | 1 | Nền tảng | Nội dung | Tương lai của nghề và ba hướng đi, AI hỗ trợ từng stage của Double Diamond, bốn khái niệm AI cốt lõi, data safety, dựng case folder | Quy trình thiết kế cùng AI, case folder, Knowledge Hub đầu tiên |
-| 1 | 2 | Discover | Nội dung | Business question, chuẩn bị trao đổi với PO và business, success metric và baseline, scope chung, đánh giá trải nghiệm hiện tại theo usability heuristic | Kế hoạch nghiên cứu, scope chung |
-| 2 | 3 | Discover | Nội dung | Ghép điều người khác làm (đối thủ, desk research) với điều user nói và làm, user-voice synthesis trên quote đã ẩn danh, kiểm từng theme về quote gốc | Insight có bằng chứng, evidence pack |
-| 2 | 4 | Define | Nội dung | Opportunity xếp theo user need, principle check từ 10 heuristic của Nielsen, hypothesis kiểm chứng được, Goals, Signals, Metrics | Opportunity, principle check, hypothesis |
-| 3 | 5 | Define | **Check point 1** | Chạy từ Discover đến Define trên case của từng người, dùng bài tập buổi 1 đến 4 làm đầu vào | Problem brief đã viết |
-| 3 | 6 | Develop | Nội dung | Ba hướng thật sự khác nhau từ problem brief, chọn hướng bằng principle check và opportunity, user flow và nội dung | Hướng đã chọn, flow, nội dung |
-| 4 | 7 | Develop | Nội dung | Design system notes ở dạng AI coding tool đọc được, rules file, prototype đầu tiên theo pattern-first | Prototype đầu tiên |
-| 4 | 8 | Develop | Nội dung | State và edge case, responsive, nội dung thật, kiểm tra đầu tiên bằng AI với design system và accessibility rules | Prototype đã mở rộng, finding đã xác nhận |
-| 5 | 9 | Develop | **Check point 2** | Build AI Prototype: dựng prototype của main flow trên case của từng người bằng design system notes và rules file, có coaching theo nhóm nhỏ và review chéo | Prototype main flow chạy được, sẵn sàng đem đi test |
-| 5 | 10 | Develop | Nội dung | Test plan và script từ hypothesis, vì sao user do AI mô phỏng không thay user thật, usability test và peer test, task success, time on task, errors, SUS so với baseline, sửa finding | Prototype đã test, finding đã sửa |
-| 6 | 11 | Deliver | Nội dung | Handoff pack (prototype làm bản tham chiếu, decision log), measurement plan sau launch, mô tả kết quả workflow AI bằng số đếm | Handoff pack, measurement plan |
-| 6 | 12 | Deliver | **Check point 3** | Trình bày case cùng evidence, decision, trade-off; nêu phần workflow giữ, chỉnh hay bỏ; hoàn thiện Knowledge Hub | Knowledge Hub, case folder đầy đủ, một sản phẩm cho portfolio |
+**Nhịp học (2026-10-30):** 6 tuần, mỗi tuần hai buổi 90 phút. Một buổi **theory** (khái niệm, activity ngắn). Sau đó học viên làm **practice ở nhà**: một chuỗi việc trên case của mình, khoảng 4 giờ mỗi tuần, mỗi bước cho ra một file và đầu ra của bước trước là đầu vào của bước sau. Buổi **practice trên lớp** (90 phút): học viên làm tiếp phần còn dang dở nếu còn thời gian, rồi Winnie chấm kết quả. Cách chấm chưa quyết (mục 4). Không có Check point.
 
-**Tuần nặng nhất:** tuần 2 (buổi 3 và 4) và tuần 4 (buổi 7 và 8): hai buổi dạy liên tiếp, không có Check point xen giữa. Nếu quá giờ ở buổi 3: cắt demo competitor trước, rồi rút desk research thành một lượt quét ngắn. Nếu quá giờ ở buổi 8: chạy alignment check trên ba decision quan trọng nhất.
-**Lesson và buổi:** mỗi buổi nội dung là một lesson (buổi 1 đến 4, 6 đến 8, 10, 11); 3 Check point (buổi 5, 9, 12) không có lesson hay deck riêng. Chi tiết từng lesson ở `lesson-details.md`.
+| Tuần | Theory | Practice | Output |
+|---|---|---|---|
+| 1 | **Your Design Process, with AI**: nghề đang đi đâu, AI trong Double Diamond, data safety | Dựng case folder, data rules, hub | Case folder, hub |
+| 2 | **Discover the Problem**: principles, break the brief, hiểu người dùng, phỏng vấn và **synthesis** (chuyển từ lesson 3) | Ở nhà: `principles.md`, research plan (gồm scope, UX observation, assumption, research questions, competitor), phỏng vấn user thật, ẩn danh transcript, synthesis, đưa insight lên hub và nối về business question | `research-questions` (scope và câu hỏi), `ux-audit`, `assumption`, `competitor-analysis`, synthesis, insight trên hub |
+| 3 | **Insights You Can Trust**: persona, journey map, opportunity (mỗi dòng dẫn về quote có ID); synthesis chỉ ôn lại vì đã học ở tuần 2 | Trên insight của chính học viên (từ tuần 2): `personas.md`, `journey-map.md`, `frame-opportunity.md`, một trang cho lead, entry insight hub; nội dung có trên hub và mỗi dòng nối về quote ID | Evidence pack, **problem brief** |
+| 4 | **Explore Ideas**: hypothesis, How might we, Solution Tree, sketch giấy rồi AI, chọn hướng | Hypothesis, Solution Tree, danh sách giải pháp có ưu tiên, concept sketch, chọn hướng bằng principle check, **user flow** `[to confirm]` (bản draft của Winnie chưa có hypothesis, How might we và flow) | Hướng đã chọn, user flow |
+| 5 | **AI Prototyping**: design system, pattern, template, rules file | Build prototype main flow | Prototype sẵn sàng test, có thể là final design |
+| 6 | **Test with Real Users**: metrics, test plan, phân tích kết quả | Test với peer trong **một ngày**, rồi buổi 12 **reflection và wrap-up** | Prototype đã test, hub đầy đủ |
+
+**Cần nhớ:**
+- Sơ đồ sáu tuần trên hub dựng từ `assets/diagrams/ai-design-workflow-six-weeks.swimlane.json` (không đọc từ file này): đổi kế hoạch thì sửa cả bảng ở đây và file JSON đó.
+- Tuần 4, 5, 6 mỗi buổi theory gộp hai lesson cũ; chỉ giữ khái niệm lõi, phần còn lại thành cheat sheet và được coaching ở practice. Tuần 2, 3 và 6 nặng nhất; tuần 2 nặng thêm vì có cả synthesis.
+- Mỗi practice kết thúc bằng hai bước cố định (từ bản draft 2026-10-30): nội dung đã có trên hub, và mỗi dòng nối về nguồn (quote, requirement, business question). Practice 6 còn thiếu bước "linked" ở bản draft.
+- Transcript thô phải ẩn danh và có consent trước khi đưa cho AI; bản draft practice 2 chưa có bước này.
+- Practice 1 có thêm hai bước tuỳ chọn: push lên Git và bật trang live. Output "ready-folder với context" không phụ thuộc vào hai bước này.
+- Define rải theo mạch: problem brief ở cuối tuần 3, hypothesis đầu tuần 4, metrics ở tuần 6. Không còn lesson handoff và measurement plan (bỏ 2026-10-26).
+- Tên gọi: buổi theory là "lesson" (T1 đến T6), buổi practice là "practice" (P1 đến P6). File lesson hiện còn ghi "buổi N" theo số lesson; đổi khi sửa lần tới.
+- Chi tiết từng lesson nằm trong file lesson, practice và `lesson-N-details.md` (Lesson 1, 2, 3, 5); bản cũ cho Lesson 4 và 6 đến 9 ở `_archive/lesson-details-pre-split-2026-10-30.md` cho đến khi viết lại.
+
+**Theo dõi tiến bộ:** KNOW (giải thích khái niệm bằng lời của mình), DO (một file trong case folder), SHOW (trình bày và review chéo ở practice và buổi wrap-up). Thêm **learning log** (`_personal/learning-log.md`, riêng tư): mỗi practice kết thúc bằng ba phút ghi ba dòng và một câu reflection; buổi wrap-up đọc lại để tìm điều lặp lại. Đã áp dụng cho P1 đến P3; P4 đến P6 chưa viết nên chưa có bước này. Khung: skill `learning-loop`.
 
 ---
 
 ## 3. Key decisions
 
-| Topic | Decision |
+| Chủ đề | Quyết định |
 |---|---|
-| Positioning | Design is a **partner** that defines the requirement with product and business, starting from the business question. A brief from product is a good starting point, not something to fix. |
-| Lesson format | Mỗi lesson có **ice breaker** (5 đến 7 phút), theory, **một activity ngắn trên lớp** và hỏi đáp. Phần luyện tập dài nằm ở **bài tập về nhà** (một bài, khoảng 45 phút) và **Check point**. Lệch có chủ ý khỏi Rule LP-3 (practice tối thiểu 30 phút liên tục) cho chương trình này. Quyết định 2026-10-22. |
-| Check point rule | Check point (buổi 5, 9, 12) không có nội dung mới. Học viên làm việc trên case của mình, có coaching theo nhóm nhỏ và review chéo. Thay cho quy tắc Session A/B của bản 14 session, 2026-10-22. |
-| Language | Never cast PO, PM or BA as an obstacle or the side that "hands down" requirements. Say "product and business". Having little access to product is a situation, not a fault. |
-| Main outcome | Run a repeatable AI workflow. Not prompt tips, not tools. |
-| Career orientation | Buổi 1 dành 18 phút on where UI/UX and product design are heading and three paths (strategic designer, design builder, AI product designer). Every figure is shown with source, year and sample; evidence is in `research.md` Part 5. The course does not teach designing AI products, and says so. Học viên trao đổi về hướng của mình ở buổi 1 và viết `my-direction.md` (vị trí cuối cùng: xem mục 4); xem lại ở buổi 12. |
-| Case | The **student's own case** by default; the course case card is the fallback. Confidential material is anonymised first. |
-| Quality gates | Four stage gates with 20 lettered checks (1a to 4d), defined once in `method.md` Part 3. |
-| Discover | Two real methods, no role-play: a **written stakeholder check** and **peer user interviews**. AI never plays the PO or a user. Added 2026-10-11: a heuristic evaluation of the current experience and an assumption map, both AI-drafted and student-verified (principles first, then AI). |
-| Access to product | Three levels (full, limited, none). Unconfirmed outcomes are recorded as **assumed**. |
-| Data safety | Dạy ở buổi 1: three kinds of material (safe, ask first, never in a public tool), four habits, student writes their own data rules. |
-| Tools | Một **AI chat tool từ buổi 1**, một **AI coding tool từ buổi 7**. Lessons and slides stay generic; named examples live only in `assets/templates/tools-to-bring.md`. |
-| Hub | **Private by default**, kept in the student's case folder. Publishing on GitHub is optional and the student hosts it. |
-| Measurement | Pre-launch usability metrics are the core (Goals, Signals, Metrics). Business metrics: ask product, record as assumed. |
-| Principles | Nielsen's 10 are the baseline; add the organisation's own where they exist. |
-| Prototype | No code written by the student; the AI coding tool does it. |
-| Naming | One name per idea, defined in the vocabulary table in `lesson-details.md`. No AI tool brand names in lesson text. |
+| Vai trò của design | **Partner** của product và business, bắt đầu từ business question. Brief có sẵn là điểm xuất phát, không phải thứ cần sửa. Không gọi PO, PM, BA là rào cản; nói "product and business". |
+| Kết quả chính | Một workflow AI dùng lại được. Không dạy prompt tips hay tool. |
+| Nhịp học | Theory rồi practice mỗi tuần (xem mục 2). Mỗi lesson: ice breaker, theory, activity khoảng 5 phút, hỏi đáp. Luyện tập là chuỗi việc **ở nhà** (khoảng 4 giờ mỗi tuần, quyết định 2026-10-30); buổi practice trên lớp làm tiếp phần dang dở và chấm. Lesson 1 có theory dài hơn (44 phút). Không có Check point. |
+| Chấm điểm | Winnie chấm. Benchmark và cách chấm chưa quyết; brainstorm sau (mục 4). |
+| Case | Mỗi người một case của chính mình; case mẫu của chương trình là phương án dự phòng. Tài liệu bảo mật được ẩn danh trước. |
+| Data safety | Dạy ở buổi 1: ba loại tài liệu (an toàn, hỏi trước, không đưa vào tool công khai), bốn thói quen, học viên tự viết data rules. |
+| Discover | Không role-play: AI không bao giờ đóng PO hay user. Dùng câu hỏi gửi business bằng văn bản và phỏng vấn **user thật** của case (đổi từ peer, 2026-10-30; học viên phỏng vấn ở nhà trước buổi practice 2). Synthesis dạy ở lesson 2, không phải lesson 3. Transcript thô ẩn danh và có consent trước khi đưa cho AI. Principles đặt trước, AI chạy sau. |
+| Access | Ba mức (full, limited, none). Outcome chưa xác nhận ghi là **assumed**. |
+| Principles | Nielsen 10 làm nền, thêm nguyên tắc của tổ chức nếu có. |
+| Gates | Bốn gate, 20 check (1a đến 4d), định nghĩa một lần ở `method.md` Part 3. |
+| Đo lường | Lõi là usability metrics trước launch (Goals, Signals, Metrics). Business metrics hỏi product, ghi assumed. |
+| Tool | Một AI chat tool từ lesson 1, một AI coding tool từ lesson 5. Lesson và slide dùng tên chung; tên cụ thể chỉ nằm ở `assets/templates/tools-to-bring.md`. |
+| Toolkit | `workspace-template/toolkit/` là nguồn gốc duy nhất (quyết định 2026-10-28). Mỗi skill là một folder `toolkit/skills/<tên>/` (`SKILL.md`, `templates/`, `examples/`), script ở `toolkit/tools/`. Không còn đồng bộ từ skill `product-workspace`. Kế hoạch và kết quả: `_system/toolkit-refactor/toolkit-refactor-plan.md`. |
+| Prototype | Học viên không viết code; AI coding tool làm. Mục tiêu lesson 5: prototype sẵn sàng test, có thể là final design. |
+| Hub | Private mặc định, nằm trong case folder. Đưa lên GitHub là tuỳ chọn. |
+| Định hướng nghề | Lesson 1 dành 18 phút cho hướng đi của nghề và ba con đường; số liệu có nguồn, năm, cỡ mẫu (`reference/research.md` Part 5). Học viên viết `my-direction.md` và xem lại ở buổi wrap-up. Chương trình không dạy thiết kế sản phẩm AI. |
+| Đã bỏ | Lesson handoff và measurement plan; workflow lab (tài liệu cũ ở `assets/templates/workflow-kit/` giữ nguyên, không dùng trong lớp). Quyết định 2026-10-26. |
+| Tên gọi | Mỗi ý một tên, định nghĩa ở `vocabulary.md`. Không dùng tên tool AI trong lesson. |
 
 ---
 
 ## 4. Still open
 
-1. **Buổi 2 content:** objectives còn ghi "agree the scope"; viết lại cho "discover the problem" khi soạn buổi 2.
-   - **Phỏng vấn peer (mới, 2026-10-22):** Notion không có buổi nào dành cho phỏng vấn user theo cặp (bản cũ để ở session 4). Mặc định tạm: làm như bài tập về nhà giữa buổi 2 và 3, để quote nuôi user-voice synthesis ở buổi 3. Cần Winnie xác nhận.
-   - **Buổi 1 gộp (2026-10-22):** đã gộp theo mặc định: giữ Activity 1 và 2 trên lớp, dựng case folder và `my-direction.md` thành bài tập về nhà, giữ Appendix. Winnie xem lại và điều chỉnh nếu muốn khác.
-2. **Capstone format:** individual case presentations (assumed) or a shared case.
-3. **Vietnam validation:** interview 5 to 8 local designers or hiring managers (see `research.md` Part 3).
-4. **Retired files to tidy:** `assets/templates/po-case-pack-template.md` and `assets/starter-files/course-case/po-case-pack.md` are no longer used in class. Archive or delete.
-5. **Workflow lab (optional):** decide where it goes (mở rộng buổi 8, buổi riêng, hoặc take-home; 12 buổi không còn chỗ trống). Material is ready in `assets/templates/workflow-kit/`; the facilitation note is not written.
-6. **Flows still to draw:** shape the brief, problem brief, ideation and flow, prototype build, alignment check, measurement, handoff (competitor analysis and user-voice synthesis are done).
-7. **Facilitator page template (Lesson 2):** làm một HTML template cho trang hỗ trợ phỏng vấn (câu hỏi, nhánh follow-up, ghi chú, timer) và một prompt mẫu, rồi quyết định cách publish file HTML trên hub. Làm khi chuẩn bị Lesson 2. Chi tiết: `ai-in-discover.md`, mục Decisions and To-do.
+**Cần Winnie quyết:**
+1. Nội dung practice P1 đến P6 và bài tập về nhà còn việc nào.
+2. Capstone: mỗi người một case (nghiêng về hướng này, chưa chốt hẳn).
+3. **Cách chấm điểm:** benchmark, tiêu chí, đạt hay chưa đạt hay điểm số. Winnie chấm; brainstorm sau.
+4. **Buổi practice trên lớp** với 7 đến 8 học viên: mỗi người trình bày rồi bị chấm, hay chấm trước bằng file và buổi lớp chỉ sửa chỗ chưa đạt.
+5. **Practice 4:** giữ hypothesis và How might we cùng Solution Tree, hay thay bằng bản draft; thêm user flow là chắc chắn.
+6. **Practice 6:** người được test (peer hay user thật), metrics (Goals, Signals, Metrics) đặt ở bước nào, và bước sửa prototype sau finding.
+7. **Lesson 2 có quá tải không** khi thêm synthesis vào theory (hiện 56 phút).
+
+**Việc cần làm:**
+- **Đồng bộ theo cách hiểu mới (2026-10-30), chưa làm:** `introduction.md` (Lộ trình), `README.md` (bảng Lessons), `assets/diagrams/ai-design-workflow-six-weeks.swimlane.json` (đang ghi practice là buổi làm trên lớp), bảng "Connection to the series" của từng lesson, và các practice sheet P1 đến P3 (đang chia theo phút trong buổi 90 phút, cần viết lại thành chuỗi việc ở nhà cộng phần làm tiếp và chấm trên lớp).
+- **Đã làm (2026-10-30):** synthesis chuyển từ lesson 3 sang lesson 2 (lesson và slide outline của cả hai đã viết lại; Lesson 2 có 33 slide, theory khoảng 61 phút; Lesson 3 có 22 slide, thêm activity "persona có quote hay không" và slide package thành agent chuyển từ Lesson 2). Còn lại: soạn `assets/starter-files/course-case/persona-ai-draft.md` cho activity mới của Lesson 3, viết lại practice sheet P2 và P3, và thử thời lượng Lesson 2 với lớp thật.
+- Thêm vào practice: bước ẩn danh transcript (P2), user flow (P4), hai bước "Hub" và "linked" ở cuối mỗi practice (P6 còn thiếu "linked").
+- Dựng lại năm hình draft practice của Winnie (2026-10-30) theo style của khoá, nhãn thống nhất một ngôn ngữ, sau khi chốt các mục ở trên.
+- Viết practice P3 đến P6 và thư mục `07-wrap-up` (chỉ có file practice) khi chốt nội dung; P1 và P2 đã có bản nháp. Hub hiện Lesson và Practice trong nhóm `Lessons` của `SUMMARY.md`, không hiện outline.
+- Đổi nhãn "buổi N" thành "lesson N" trong các file lesson và slide outline; viết lại lesson 4 đến 11 cũ (bản cũ ở `_archive/lesson-details-pre-split-2026-10-30.md`).
+- Sửa các trang còn nhắc Check point, handoff hoặc 9+3 buổi: `README.md`, `introduction.md`, lesson 1.
+- Kiểm chứng ở Việt Nam: phỏng vấn 5 đến 8 designer hoặc hiring manager (`reference/research.md` Part 3).
+- Dọn file cũ: `assets/templates/po-case-pack-template.md`, `assets/starter-files/course-case/po-case-pack.md`.
+- Vẽ các flow còn thiếu: problem brief, ideation, prototype build, alignment check.
+- Ba mẫu workflow từ designer khác (2026-10-30, chưa có nguồn công khai, nói rõ khi dạy): **Link** (requirement gắn vào element) đã vào Lesson 5 mục 3.5 và P5, sơ đồ `lessons/05-ai-prototyping/assets/ai-pattern-link.html`. Còn lại: **Render** (một file `.md` ra nhiều bản flow) vào Lesson 4 phần flow; **Route** (feedback thành implement ticket, có người duyệt và data rules) vào Lesson 6. Sơ đồ đã vẽ ở `assets/diagrams/ai-pattern-render.html` và `ai-pattern-route.html`; chuyển vào `assets/` của lesson khi viết Lesson 4 và 6. Thêm một slide tổng hợp ba mẫu ở buổi wrap-up.
+- Làm template facilitator page cho phỏng vấn (câu hỏi, follow-up, ghi chú, timer) trước practice P2 và P3; chi tiết ở `reference/ai-in-discover.md`.
 
 ---
 
 ## 5. Where things are
 
-Thư mục `learning/` (riêng tư, không lên site trừ các file có trong `SUMMARY.md`) giữ kế hoạch, research và method. Cập nhật 2026-10-22: đã dọn trùng lặp và chuyển file ngoài khoá ra khỏi thư mục này.
+Thư mục `learning/` (riêng tư, không lên site trừ các file có trong `SUMMARY.md`) giữ kế hoạch, research và method.
 
-**Kế hoạch và nền của khoá**
-
-| File | Nội dung |
-|---|---|
-| `plan.md` | Trang này |
-| `lesson-details.md` | Vocabulary, objectives, activity và output của từng lesson và 3 Check point (theo 12 buổi) |
-| `method.md` | Activity flow standard, step card, stage method và 20 gate check |
-| `quality-and-measurement.md` | Traceability, alignment check, đo thành công |
-| `workflow-design-log.md` | Quyết định thiết kế và sự cố của workspace phía sau khoá (cho giảng viên và pitch) |
-| `voice-sample-vi.md` | Mẫu giọng tiếng Việt; quy tắc chính nằm ở `_system/rules/vi-voice.md` |
-
-**Research bằng chứng**
-
-| File | Nội dung |
-|---|---|
-| `research.md` | Thị trường, failure case và rủi ro, thị trường Việt Nam, dạy designer đi làm, tương lai nghề và data safety (Part 5, 6, tiếng Việt) |
-| `ai-strengths-and-limits.md` | AI làm tốt và còn yếu ở đâu, không automate workflow xấu, checklist trước khi automate, danh mục 100 task |
-| `ai-in-discover.md` | Bằng chứng và cách làm cho stage Discover (phỏng vấn, desk research, competitor, consent, tiếng Việt) |
-| `desk-research-competitor-practice.md` | Cách làm, template và prompt cho desk research và competitor analysis (tách từ `ai-in-discover.md` mục 4) |
-| `ai-mental-model-desk-research.md` | Report AI mental model: người dùng hình dung AI thế nào |
-| `ai-mental-model-harness.md` | Bổ sung cho report trên: harness và agent ở góc mental model và thiết kế quyền hạn |
-| `agentic-ai-concepts.md` | Khái niệm kỹ thuật: agent, tool use, MCP, skills, harness, workflow pattern (KNOW / DO / SHOW) |
+Danh mục từng file trong `learning/` (nguồn chính của việc gì, file nào đã cũ) nằm ở [`INDEX.md`](INDEX.md); không liệt kê lại ở đây.
 
 **Ở nơi khác**
 
 | Vị trí | Nội dung |
 |---|---|
-| `assets/templates/synthesis-hunt/` | Bộ activity "Săn lỗi" cho buổi 3: quote "Ăn Ngay", bản synthesis có lỗi cài sẵn, bảng lỗi cho giảng viên (không gửi học viên trước khi activity kết thúc) |
-| `assets/templates/handout-ai-design-workflow-buoc-1.md` | Giáo án một buổi thực hành (workflow audit, role card, baseline run). Chưa dùng trong 12 buổi; role card hợp với buổi 7 |
+| `assets/templates/synthesis-hunt/` | Bộ activity "Săn lỗi" cho lesson 3: quote "Ăn Ngay", bản synthesis có lỗi cài sẵn, bảng lỗi cho giảng viên (không gửi học viên trước khi activity kết thúc) |
+| `assets/templates/rule-break-hunt/` | Activity "Rule-break hunt" cho T5 (5 phút): màn hình `screen.html` có ba lỗi cài sẵn và đáp án giảng viên. Bản nháp, chưa thử. Kế hoạch: `learning/reference/lesson-5-activity-rule-break-hunt.md` |
+| `assets/templates/handout-ai-design-workflow-buoc-1.md` | Giáo án một buổi thực hành (workflow audit, role card, baseline run). Chưa dùng trong 12 buổi; role card hợp với lesson 5 |
 | `assets/references/claude-code-16-lessons-nhat-anh.md` | Ghi chú từ một video về cách dùng AI coding tool; tài liệu tham khảo, không thuộc khoá |
 | `assets/templates/workflow-kit/` | Bộ mẫu cho học viên: step card, luật cho AI tool, propose first, prompt vocabulary, checklist, failure case |
 | `workspace-template/` | Repo mẫu cho học viên (GitHub: `ai-product-workflow`) |

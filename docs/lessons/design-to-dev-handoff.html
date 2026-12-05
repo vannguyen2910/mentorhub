@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex"/>
+<meta name="description" content="Gói handoff để người khác dựng được mà không phải đoán"/>
+<title>Design-to-Dev Handoff — Training Hub</title>
+<link rel="stylesheet" href="../assets/css/tokens.css"/>
+<link rel="stylesheet" href="../assets/css/components.css"/>
+<link rel="stylesheet" href="../assets/css/site.css"/>
+<link rel="stylesheet" href="../assets/css/card-list.css"/>
+<link rel="stylesheet" href="../assets/css/text-page.css"/>
+<link rel="stylesheet" href="../assets/css/home.css"/>
+<link rel="stylesheet" href="../assets/css/minimal.css"/>
+
+</head>
+<body class="tp-white">
+<nav>
+  <a class="nav-logo" href="../index.html"><img src="../assets/images/logo-nav.svg" alt="Winnie Nguyen — Training Hub"/></a>
+  <div class="nav-links">
+    <a href="../lessons.html" data-text="Lesson Library" class=active>Lesson Library</a>
+    <a href="../private-training.html" data-text="Private Training">Private Training</a>
+    <a href="../programs.html" data-text="Programs">Programs</a>
+  </div>
+</nav>
+<div class="tp">
+  <a class="tp-back" href="../lessons.html">← All lessons</a>
+  <header class="tp-head">
+    <h1 class="page-title">Design-to-Dev Handoff</h1>
+    <p class="page-desc">Gói handoff để người khác dựng được mà không phải đoán</p>
+    <div class="used"><span>Taught in</span><a class="used__chip" href="../programs/ui-ux-fundamentals.html">UI/UX Design Fundamentals · session 11</a></div>
+    <div class="tp-info" data-var-panel data-var-id="0"><div class="draft-banner">Draft: content exists but is not finalised for delivery.</div><dl class="tp-meta" style="--tp-cols: repeat(4, minmax(0, 1fr)) minmax(0, 1.8fr)"><div><dt>Stage</dt><dd>Deliver</dd></div><div><dt>Level</dt><dd>Junior</dd></div><div><dt>Duration</dt><dd>90 min</dd></div><div><dt>Date</dt><dd>25 Nov 2026</dd></div><div><dt>Source file</dt><dd><code>design-to-dev-handoff-lesson.md</code></dd></div><div class="tp-meta__tags"><dt>Topics</dt><dd><span>handoff</span><span>annotation</span><span>accessibility</span><span>iteration</span><span>ai-workflow</span></dd></div></dl></div>
+  </header>
+  <div class="tabs tabs--pill tp-tabs"><div class="tabs__list" role="tablist"><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="lesson" aria-selected="false">Lesson</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="slides" aria-selected="false">Slides</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="homework" aria-selected="false">Homework</button></div></div>
+  <section class="tp-panel" data-tab-panel data-tab-id="lesson" role="tabpanel" hidden><div data-var-panel data-var-id="0">
+  <div class="tp-layout">
+    <aside class="tp-toc" aria-label="On this page"><p class="tp-toc__label">On this page</p><a href="#v0-overview">Overview</a><a href="#v0-learning-objectives">Learning Objectives</a><a href="#v0-materials-needed">Materials Needed</a><a href="#v0-pre-class-preparation">Pre-Class Preparation</a><a href="#v0-run-of-show">Run-of-Show</a><a href="#v0-ai-in-practice">AI in Practice</a><a href="#v0-assessment">Assessment</a><a href="#v0-further-resources">Further Resources</a></aside>
+    <article class="tp-body"><h2 id="v0-overview">Overview</h2>
+<p>Một màn hình trông xong trên Figma chưa chắc đã dựng được. Khi thiếu breakpoint, spacing hay state, dev sẽ phải đoán, và mỗi lần đoán là một chỗ lệch khỏi thiết kế. Buổi này dạy bạn đóng gói thiết kế để đội kỹ thuật dựng từ đó mà không cần hỏi lại từng chi tiết.</p>
+<p>Handoff không kết thúc khi file được gửi đi. Sau khi dev dựng xong, bạn audit bản build đó theo gói handoff, rồi đưa kết quả audit vào vòng iterate tiếp theo. Cùng logic đó áp dụng cho AI tool: nếu AI được đưa một gói rõ ràng về hệ thống và các quy tắc, nó dựng đúng hơn, và lỗi của nó được ghi lại theo layer để lần sau không lặp lại.</p>
+<p>Buổi học đi theo bốn phần. Phần đầu nói về khoảng cách giữa trông xong và dựng được. Phần hai là cách annotate. Phần ba là kiểm tra accessibility trước và sau khi build. Phần bốn là gói handoff cho AI. Sau đó bạn làm trên prototype của mình.</p>
+<hr />
+<h2 id="v0-learning-objectives">Learning Objectives</h2>
+<p>Sau buổi này, bạn sẽ có thể:</p>
+<ol>
+<li><strong>Giải thích</strong> khoảng cách giữa một thiết kế trông xong và một thiết kế dev dựng được, và chỉ ra ít nhất ba thông tin dev sẽ phải đoán nếu thiếu.</li>
+<li><strong>Annotate</strong> breakpoint, spacing, state và hành vi của một màn hình để không giá trị nào phải đoán.</li>
+<li><strong>Kiểm tra</strong> contrast, vùng chạm và thứ tự focus trên file trước khi handoff, rồi kiểm tra lại trên bản build.</li>
+<li><strong>Đóng gói</strong> một handoff gồm file, spec dạng markdown, checklist và rules mà đội kỹ thuật có thể dựng từ đó.</li>
+<li><strong>Audit</strong> một bản dev đã build theo gói handoff và ghi các lệch thành đầu vào cho vòng iterate.</li>
+<li><strong>Viết</strong> rules file (<code>AGENTS.md</code>) và một mục iteration log cho prototype của mình, ghi lỗi theo layer để AI tool đọc được hệ thống.</li>
+</ol>
+<hr />
+<h2 id="v0-materials-needed">Materials Needed</h2>
+<ul>
+<li>File Figma của prototype từ buổi trước, hoặc bản hand-built prototype bạn đã làm</li>
+<li>Kết quả test từ buổi Solution Validation &amp; User Testing (nếu có)</li>
+<li>Checklist accessibility và cheat sheet (phát trong buổi)</li>
+<li>Bản build mẫu (một trang HTML đơn giản) để audit trong phần thực hành</li>
+<li>Một trình soạn thảo văn bản để viết spec markdown và <code>AGENTS.md</code></li>
+</ul>
+<hr />
+<h2 id="v0-pre-class-preparation">Pre-Class Preparation</h2>
+<ol>
+<li>Mang prototype của bạn: ít nhất hai màn hình có liên kết với nhau và một state khác ngoài default.</li>
+<li>Mang kết quả test gần nhất (nếu có): ba vấn đề bạn đã ghi nhận.</li>
+<li>Đọc trước (không bắt buộc): tài liệu về cách đặt tên breakpoint và mode trong Figma, khoảng mười phút.</li>
+</ol>
+<hr />
+<h2 id="v0-run-of-show">Run-of-Show</h2>
+<h3 id="v0-mở-đầu">Mở đầu</h3>
+<p><strong>Time:</strong> 8 phút</p>
+<p>Hãy nhìn hai bản của cùng một màn hình. Bản một chỉ có hình. Bản hai có chú thích về breakpoint, spacing và state. Dev sẽ phải đoán gì ở bản đầu?</p>
+<p>Không có câu trả lời đúng hay sai. Mục tiêu là thấy được những chỗ bị đoán.</p>
+<hr />
+<h3 id="v0-phần-01-từ-trông-xong-đến-dựng-được">Phần 01: Từ trông xong đến dựng được</h3>
+<p><strong>Time:</strong> 10 phút</p>
+<p><strong>Ví dụ trước.</strong> Một nút "Đặt lịch" trông đẹp trên bản chính. Dev hỏi ba câu: nút đổi màu thế nào khi bấm, khi bị vô hiệu hóa, khi đang gửi yêu cầu? Nếu file không có câu trả lời, dev sẽ tự chọn.</p>
+<p><strong>Khái niệm.</strong> Dev cần ba nhóm thông tin từ một file:</p>
+<ul>
+<li>Kích thước và cách co giãn theo breakpoint</li>
+<li>Spacing và cách các phần tử xếp với nhau</li>
+<li>Mọi state của một thành phần, và hành vi khi nội dung dài hơn dự kiến</li>
+</ul>
+<p><strong>Check (30 giây).</strong> Kể tên một state mà màn hình của bạn chưa vẽ.</p>
+<hr />
+<h3 id="v0-phần-02-annotate-để-không-ai-phải-đoán">Phần 02: Annotate để không ai phải đoán</h3>
+<p><strong>Time:</strong> 10 phút</p>
+<p><strong>Ví dụ trước.</strong> Một danh sách có ba cột ở màn hình rộng. Khi màn hình hẹp lại, cột thứ ba đi đâu? Nếu annotation chỉ ghi "responsive", dev vẫn phải đoán.</p>
+<p><strong>Khái niệm.</strong> Annotate theo thứ tự: breakpoint trước, rồi spacing, state, và hành vi. Hành vi viết dưới dạng "khi X thì Y". Điều chưa chốt ghi thành <code>[to confirm]</code>, để dev biết cần hỏi ai.</p>
+<p><strong>Check (30 giây).</strong> Viết một câu "khi X thì Y" cho màn hình của bạn.</p>
+<hr />
+<h3 id="v0-phần-03-accessibility-trước-khi-handoff">Phần 03: Accessibility trước khi handoff</h3>
+<p><strong>Time:</strong> 8 phút</p>
+<p><strong>Ví dụ trước.</strong> Chữ xám nhạt trên nền trắng trông sạch. Ở ngoài nắng hoặc với người thị lực kém, chữ đó gần như không đọc được.</p>
+<p><strong>Khái niệm.</strong> Kiểm ba mục, hai lần:</p>
+<ul>
+<li><strong>Contrast.</strong> Chữ thường cần tỷ lệ 4.5:1 so với nền. Chữ lớn và thành phần giao diện (viền ô nhập, icon) cần 3:1 (WCAG 2.2, 1.4.3 và 1.4.11).</li>
+<li><strong>Vùng chạm.</strong> Vùng bấm tối thiểu 24 × 24 CSS px ở mức AA (WCAG 2.2, 2.5.8). Nền tảng iOS và Android khuyến nghị lớn hơn, nhưng đó là hướng dẫn, không phải ngưỡng tuân thủ. [to confirm]</li>
+<li><strong>Thứ tự focus.</strong> Bấm Tab, thứ tự đi có theo thứ tự đọc không? Focus có thấy rõ không (WCAG 2.2, 2.4.3 và 2.4.7)?</li>
+</ul>
+<p>Trên file, kiểm trước khi dev build. Trên bản build, kiểm lại bằng bàn phím và trình duyệt, với cùng ba mục.</p>
+<p><strong>Check (30 giây).</strong> Contrast của chữ phụ trên nền của màn hình bạn là bao nhiêu?</p>
+<hr />
+<h3 id="v0-phần-04-gói-handoff-cho-ai">Phần 04: Gói handoff cho AI</h3>
+<p><strong>Time:</strong> 9 phút</p>
+<p><strong>Ví dụ trước.</strong> Một AI tool được yêu cầu dựng một màn hình danh sách. Nó tự chọn màu, khoảng cách và kiểu chữ, vì không ai nói với nó hệ thống có gì. Kết quả trông ổn nhưng không khớp với design system.</p>
+<p><strong>Khái niệm.</strong> Gói cho AI giống gói cho dev, nhưng người đọc là AI tool:</p>
+<ul>
+<li><strong>Rules file (<code>AGENTS.md</code>).</strong> Một file ngắn, chỉ trỏ tới các file chi tiết như <code>preferences.md</code> và các rules dựng màn hình.</li>
+<li><strong>Design system artifacts.</strong> <code>tokens.css</code>, component inventory, interaction pattern.</li>
+<li><strong>PRD cho màn hình đang làm.</strong> Mục tiêu, flow, state, điều kiện đúng.</li>
+<li><strong>Prototype HTML.</strong> Tài liệu tham chiếu hành vi. AI tool đọc được cấu trúc, màu, spacing và state vì HTML là text.</li>
+<li><strong>Iteration log.</strong> Ghi lỗi theo layer: rule, template, token hoặc prompt.</li>
+</ul>
+<p>Prototype chỉ để kiểm chứng hành vi và flow. Code production là việc của dev.</p>
+<p><strong>Handoff prototype.</strong> Prototype cũng nên được gửi kèm, với vai trò tài liệu tham chiếu hành vi. Spec trả lời nó trông thế nào và theo quy tắc gì, còn prototype trả lời dùng thì ra sao.</p>
+<table>
+<thead>
+<tr>
+<th>Loại prototype</th>
+<th>Dev dùng để</th>
+<th>Dev không nên lấy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prototype click trong Figma</td>
+<td>Xem flow, thứ tự màn hình, chuyển cảnh</td>
+<td>Kích thước hay hành vi chưa ghi trong spec</td>
+</tr>
+<tr>
+<td>Prototype bằng code hoặc do AI dựng</td>
+<td>Thử state, bàn phím, nội dung dài, breakpoint</td>
+<td>Cấu trúc code, xử lý dữ liệu, bảo mật</td>
+</tr>
+</tbody>
+</table>
+<p>Khi gửi prototype, ghi kèm:</p>
+<ul>
+<li>Link đúng phiên bản đã chốt, kèm ngày</li>
+<li>Phạm vi: flow và state nào đã dựng</li>
+<li>Phần giả: dữ liệu giả, nút chưa nối, animation chỉ để minh họa</li>
+<li>Kết quả test: đã sửa gì, còn mở gì</li>
+<li>Khi prototype khác spec thì theo spec</li>
+</ul>
+<p>Nếu prototype được dựng trên đúng design system và codebase của team, dev có thể tái dùng một phần. Team cần thống nhất điều này trước khi handoff.</p>
+<p>Với AI tool, file prototype HTML dùng được khi đạt các điều kiện sau:</p>
+<ul>
+<li>Màu và spacing lấy từ <code>tokens.css</code>, không gõ cứng</li>
+<li>Mỗi state mở được riêng, ví dụ thêm <code>?state=error</code> vào địa chỉ</li>
+<li>Ghi rõ phần nào là giả: dữ liệu, nút chưa nối</li>
+<li>Đã tự kiểm contrast, vùng chạm và thứ tự focus, vì AI tool dễ chép nguyên lỗi từ prototype</li>
+<li>Ghi rõ đây là tài liệu tham chiếu. Khi khác spec thì theo spec</li>
+</ul>
+<p><strong>Check (30 giây).</strong> Lỗi nào trong prototype của bạn nên sửa ở rule thay vì sửa từng màn hình?</p>
+<hr />
+<h3 id="v0-bridge">Bridge</h3>
+<p><strong>Time:</strong> 4 phút</p>
+<ol>
+<li>Nghỉ ngắn (1 phút).</li>
+<li>Ba câu hỏi nhanh: kể tên ba thông tin dev sẽ phải đoán nếu thiếu; contrast tối thiểu của chữ thường là bao nhiêu; <code>AGENTS.md</code> trỏ tới đâu.</li>
+<li>Cheat sheet bên dưới và ba phần thực hành tiếp theo.</li>
+</ol>
+<p><strong>Cheat sheet:</strong> gói handoff gồm file, spec markdown, checklist accessibility, rules, UX audit khi có bản build, và gói cho AI (<code>AGENTS.md</code>, design system artifacts, prototype HTML, PRD, iteration log).</p>
+<hr />
+<h3 id="v0-practice">Practice</h3>
+<p><strong>Time:</strong> 37 phút</p>
+<p>Ba phần chạy liền nhau. Phần (a) và (b) làm trên prototype của bạn, phần (c) làm trên bản build mẫu.</p>
+<p><strong>(a) 17 phút: Annotate và kiểm tra.</strong> Annotate breakpoint, spacing, state và hành vi của màn hình chính. Chạy checklist accessibility trên file. Viết spec markdown cho màn hình đó.</p>
+<p><strong>(b) 10 phút: Rules file và iteration log.</strong> Viết <code>AGENTS.md</code> ngắn, trỏ tới ít nhất hai file trong gói. Ghi một mục đầu tiên trong iteration log, với lỗi (nếu có) và layer.</p>
+<p><strong>(c) 10 phút: Audit bản build mẫu.</strong> Mở <a href="../assets/lesson-assets/design-to-dev-handoff/sample-build.html" target="_blank" rel="noopener">bản build mẫu</a> và audit trang theo spec bên dưới cùng checklist accessibility. Mỗi lệch ghi thành một dòng trong iteration log, kèm layer cần sửa.</p>
+<p><strong>Spec của bản build mẫu: màn hình "Lịch hẹn của tôi"</strong></p>
+<ul>
+<li><strong>Breakpoint.</strong> Dưới 600 px: một cột, padding trang 16 px. Từ 600 px: hai cột, padding trang 24 px. Nội dung rộng tối đa 800 px.</li>
+<li><strong>Spacing.</strong> Giữa các thẻ 12 px, trong thẻ 16 px.</li>
+<li><strong>Màu.</strong> Chữ chính <code>#1F2328</code>, chữ phụ <code>#57606A</code>, nền <code>#FFFFFF</code>, nút chính <code>#1D4ED8</code> với chữ trắng, chữ báo lỗi <code>#B42318</code>.</li>
+<li><strong>Thành phần.</strong> Nút "Đặt lịch mới" nằm bên phải tiêu đề. Mỗi thẻ có tên dịch vụ, thời gian, địa điểm, nút Sửa và nút Hủy.</li>
+<li><strong>Hành vi.</strong> Khi tên dịch vụ dài hơn một dòng thì rút gọn bằng dấu "…". Các nút chưa nối chức năng.</li>
+<li><strong>State.</strong> Xem từng state bằng cách thêm <code>?state=loading</code>, <code>?state=empty</code> hoặc <code>?state=error</code> vào cuối địa chỉ trang.<ul>
+<li>Default: danh sách lịch hẹn.</li>
+<li>Loading: dòng "Đang tải lịch hẹn…" và ba thẻ giữ chỗ.</li>
+<li>Empty: dòng "Bạn chưa có lịch hẹn nào."</li>
+<li>Error: dòng "Không tải được lịch hẹn." và nút "Thử lại".</li>
+</ul>
+</li>
+<li><strong>Vùng chạm.</strong> Mọi nút tối thiểu 44 × 44 px.</li>
+<li><strong>Focus.</strong> Thứ tự Tab: "Đặt lịch mới", rồi từng thẻ từ trái sang phải và từ trên xuống, trong mỗi thẻ Sửa trước Hủy. Focus có viền 3 px màu <code>#1D4ED8</code>.</li>
+</ul>
+<hr />
+<h3 id="v0-kết">Kết</h3>
+<p><strong>Time:</strong> 4 phút</p>
+<p>Rà lại success check của buổi. Phần còn dở trở thành homework. Một câu để nghĩ về vòng iterate: sau bản audit, bạn sẽ sửa rule nào trước?</p>
+<hr />
+<h2 id="v0-ai-in-practice">AI in Practice</h2>
+<h3 id="v0-try-this-with-ai">🤖 Try this with AI</h3>
+<blockquote>
+<p>Dán vào AI chat tool:
+<em>"Đây là các annotation tôi đã viết cho một màn hình (dán annotation). Soạn một bảng spec gồm: breakpoint, spacing, state, hành vi. Chỉ dùng thông tin tôi đã viết. Với mỗi chỗ thiếu, ghi là <code>[to confirm]</code>, không tự điền."</em></p>
+</blockquote>
+<h3 id="v0-critical-thinking-prompt">🧠 Critical thinking prompt</h3>
+<ul>
+<li>Bảng spec AI soạn có dòng nào không có trong annotation của bạn không?</li>
+<li>AI có điền giá trị vào chỗ thiếu thay vì ghi <code>[to confirm]</code> không?</li>
+<li>Dev đọc bảng spec đó có cần hỏi lại không? Hỏi về điều gì?</li>
+</ul>
+<h3 id="v0-prompt-engineering-tip">✍️ Prompt engineering tip</h3>
+<p>Đưa AI tool annotation bạn đã viết trước, rồi mới yêu cầu nó soạn bảng. Nếu bạn yêu cầu bảng ngay từ đầu, bạn sẽ không biết phần nào là của bạn và phần nào là AI tự thêm.</p>
+<h3 id="v0-ethics-consideration">⚖️ Ethics consideration</h3>
+<p>Khi đưa thiết kế của công ty cho AI tool, bạn cần biết công cụ đó lưu hay dùng dữ liệu của bạn để làm gì. Kiểm tra chính sách trước khi đưa file thật vào.</p>
+<hr />
+<h2 id="v0-assessment">Assessment</h2>
+<h3 id="v0-quick-knowledge-check">Quick knowledge check</h3>
+<ol>
+<li>Kể tên ba thông tin dev sẽ phải đoán nếu một màn hình thiếu chúng.</li>
+<li>Contrast tối thiểu cho chữ thường và chữ lớn là bao nhiêu?</li>
+<li>Vì sao iteration log phải ghi lỗi theo layer?</li>
+</ol>
+<h3 id="v0-reflection-prompt-homework">Reflection prompt (homework)</h3>
+<blockquote>
+<p><em>"Trong gói handoff của bạn, phần nào bạn đoán nhiều nhất khi làm? Bạn sẽ đưa thông tin đó vào rule nào để lần sau không phải đoán nữa?"</em></p>
+</blockquote>
+<hr />
+<h2 id="v0-further-resources">Further Resources</h2>
+<ul>
+<li>W3C, <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>: 1.4.3, 1.4.11, 2.4.3, 2.4.7, 2.5.8</li>
+<li>Tài liệu về design tokens và variables trong Figma (Help Center)</li>
+<li>Lesson AI Prototype Development (Lesson 1 và 3 trong <code>03-develop/</code>): rules file và iteration</li>
+</ul>
+<hr />
+<p><em>Winnie Nguyen · UX Class · Last updated November 2026</em></p></article>
+  </div>
+</div></section><section class="tp-panel" data-tab-panel data-tab-id="slides" role="tabpanel" hidden><div class="tp-slides tp-slides--empty"><strong>No slides yet</strong><span>Add a deck (.html) or .pdf to this lesson's <code>slides/</code> folder, or a <code>slides:</code> link in the lesson front matter.</span></div></section><section class="tp-panel" data-tab-panel data-tab-id="homework" role="tabpanel" hidden><div class="tp-slides tp-slides--empty"><strong>No mentee homework yet</strong><span>Drop files in <code>mentees/&lt;name&gt;/homework/design-to-dev-handoff/</code> and they show up here.</span></div></section>
+  <section class="tp-related"><h2>Related lessons</h2><div class="tp-related__grid"><div class="tp-related__card"><span>Previous lesson</span><strong>Solution Validation &amp; User Testing (kết quả test và vòng iterate đầu tiên)</strong></div><div class="tp-related__card"><span>Next lesson</span><strong>Reflection &amp; Next Steps</strong></div></div></section>
+</div>
+<script>
+(function () {
+  function group(btnSel, panelSel, attr, onShow) {
+    var btns = [].slice.call(document.querySelectorAll(btnSel)), panels = [].slice.call(document.querySelectorAll(panelSel));
+    function show(id) {
+      btns.forEach(function (b) { var on = b.getAttribute(attr) === id; b.setAttribute('aria-selected', on); b.classList.toggle('tabs__tab--active', on && b.classList.contains('tabs__tab')); });
+      panels.forEach(function (p) { p.hidden = p.getAttribute(attr) !== id; });
+      if (onShow) onShow(id);
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { show(b.getAttribute(attr)); }); });
+    return show;
+  }
+  var firstTab = (document.querySelector('[data-tab-btn]') || {getAttribute: function () {}}).getAttribute('data-tab-id');
+  var showTab = group('[data-tab-btn]', '[data-tab-panel]', 'data-tab-id', function (id) { history.replaceState(null, '', id === firstTab ? location.pathname : '#' + id); });
+  var showVar = group('[data-var-btn]', '[data-var-panel]', 'data-var-id');
+  var h = (location.hash || '').replace('#', '');
+  showTab(h && document.querySelector('[data-tab-btn][data-tab-id="' + h + '"]') ? h : firstTab);
+  if (document.querySelector('[data-var-btn]')) showVar('0');
+  var decks = [].slice.call(document.querySelectorAll('[data-deck-btn]'));
+  decks.forEach(function (b) { b.addEventListener('click', function () {
+    var f = document.getElementById('deck-frame'); f.src = b.dataset.src; document.getElementById('deck-open').href = b.dataset.src;
+    decks.forEach(function (x) { x.classList.toggle('deck-item--active', x === b); x.setAttribute('aria-pressed', x === b); });
+  }); });
+})();
+</script>
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 Winnie Nguyen · Senior Product Designer</p>
+    <div class="footer-links">
+      <a href="mailto:nguyenphuctuongvan@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/winnienguyen2910" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+<script>(function(){if(location.protocol.indexOf('http')!==0)return;var u='../assets/build-stamp.txt',last=null;function c(){fetch(u,{cache:'no-store'}).then(function(r){return r.ok?r.text():null}).then(function(t){if(t===null)return;if(last!==null&&t!==last)location.reload();last=t}).catch(function(){})}c();setInterval(c,1500)})();</script>
+</body>
+</html>

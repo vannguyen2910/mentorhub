@@ -1,5 +1,6 @@
 ---
 title: "Design System"
+summary: "Hiểu design system gồm gì, dựng trên Figma ra sao, khác gì bản trong code, và chuẩn bị để AI đọc được ở buổi prototype."
 subtitle: "Từ màn hình đã có đến một hệ thống AI đọc được"
 type: lesson
 program: ux-class
@@ -14,6 +15,8 @@ previous-session: "Concept validation (user/stakeholder feedback)"
 next-session: "AI Prototype"
 programs: [ui-ux-fundamentals:07, mid-to-senior:06]
 ---
+
+> Bản trên main trước khi gộp (deck 40 slide, 2026-12-01): `_archive/design-system-lesson-pre-merge-main-2026-12-05.md`; research ở `../learning/research.md`.
 
 > Đồng bộ ngày 2026-12-05 từ deck 56 slide (trong đó 3 slide đang ẩn). Bản cũ (tiếng Anh, 45 phút): `_archive/design-system-lesson-pre-deck-sync-2026-12-05.md`. Phần giảng chi tiết nằm trong speaker notes của slide outline.
 

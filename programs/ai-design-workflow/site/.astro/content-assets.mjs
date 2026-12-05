@@ -1,5 +1,0 @@
-
-import __ASTRO_IMAGE_IMPORT_0 from "../assets/designer-agents-double-diamond.png?astroContentImageFlag=&importer=..%2Flessons%2F01-design-process-with-ai%2Fmaterials%2Fdesign-process-with-ai-lesson.md";
-import __ASTRO_IMAGE_IMPORT_1 from "../assets/software-before-after-ai.webp?astroContentImageFlag=&importer=..%2Flessons%2F01-design-process-with-ai%2Fmaterials%2Fdesign-process-with-ai-lesson.md";
-export default new Map([["../assets/designer-agents-double-diamond.png?astroContentImageFlag=&importer=..%2Flessons%2F01-design-process-with-ai%2Fmaterials%2Fdesign-process-with-ai-lesson.md", __ASTRO_IMAGE_IMPORT_0], ["../assets/software-before-after-ai.webp?astroContentImageFlag=&importer=..%2Flessons%2F01-design-process-with-ai%2Fmaterials%2Fdesign-process-with-ai-lesson.md", __ASTRO_IMAGE_IMPORT_1]]);
-		

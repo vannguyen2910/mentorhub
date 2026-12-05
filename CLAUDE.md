@@ -1,5 +1,44 @@
 # Mentoring Program — Claude Rules
 
+## Commands
+
+Run all of these from the repo root.
+
+| Command | Use |
+|---|---|
+| `python3 _system/scripts/build-home.py` | Rebuild the website in `docs/`. Add `--watch` to rebuild on every change |
+| `python3 _system/scripts/notes-audit.py <outline.md>` | Audit speaker notes of a slide outline (report only) |
+| `python3 _system/scripts/sync-deck.py <lesson folder> [--write]` | Sync an outline from its built deck. Dry run unless `--write` |
+| `python3 _system/scripts/mentee.py new\|log\|check\|migrate` | Set up mentees and log sessions without hand-editing the site |
+| `_system/scripts/new-lesson.sh lesson\|framework\|guide\|slides <name>` | Scaffold a new lesson, framework, guide or slides folder |
+
+To view the site locally, use the `docs` entry in `.claude/launch.json` (port 3002). `.claude/commands` is a symlink to `_system/commands`, so edit slash commands there.
+
+## Repo boundaries
+
+- `docs/` is generated. Never edit it by hand: `build-home.py` rewrites it.
+- Private by `.gitignore`, so never expect these on the site or in git: `source/`, `mentees/`, `business/`, `showcase/private/`, `showcase/testimonials.md`, `programs/assessment-tool/`.
+- Lessons shared across programs live in `library/lessons/`. Lessons that belong to one program live in `programs/<program>/lessons/<NN-slug>/` (`materials/`, `slides/`, `assets/`, `_archive/`); `build-home.py` scans both.
+
+## AI Design Workflow (`programs/ai-design-workflow/`)
+
+- `learning/plan.md` is the source of truth for the programme structure (weeks, which sessions are theory or practice, key decisions, open questions). Change it before changing a lesson that depends on it. There are no Check points: weeks 1 to 5 pair a theory lesson with a practice session, and week 6 ends with a one-day practice and a reflection and wrap-up session.
+- `learning/` is private working material (research, method, lesson details). Only pages listed in `SUMMARY.md` reach the site.
+- Lesson files say "buổi N" meaning lesson N, not the session number in the 12-session sequence. Keep that in mind when linking lessons to the plan until the labels are renamed.
+- Before restructuring a lesson, copy the old lesson and outline to `materials/_archive/` with a `-pre-<reason>-YYYY-MM-DD` suffix.
+- The six-week diagram (`assets/diagrams/ai-design-workflow-six-weeks.html`) is generated: edit `ai-design-workflow-six-weeks.swimlane.json` next to it and run `build-home.py` (it regenerates the page, only when the content changed). Never edit the generated HTML by hand. Keep the data file and `learning/plan.md` section 2 in step; they are separate sources.
+- **One change, every place it is mentioned.** The same facts live in many files, so use this map and then run the check:
+
+  | If you change | Also check |
+  |---|---|
+  | Week structure, lesson or practice titles, which session is theory or practice | `learning/plan.md` section 2, `introduction.md` (Lộ trình), `README.md` (Lessons table), the `*.swimlane.json` diagram data, the "Connection to the series" table of every lesson, `learning/lesson-N-details.md`, the week-map artifact |
+  | Activities or output file names of a lesson | its `*-lesson.md`, `*-slide-outline.md`, `*-practice.md`, the `*.swimlane.json` details and files, `learning/plan.md`, `introduction.md` |
+  | A file name in the student folder (`context/…`, `_personal/…`) | `workspace-template/my-project`, Practice 1 and 2, Lesson 1 |
+  | A name or a number that is renamed or retired | add a rule to `learning/consistency.json` (`terms` for what must disappear, `mentions` for what every dependent file must contain) |
+
+  `build-home.py` prints one consistency line per program after each build. Run `python3 _system/scripts/consistency.py` for the full list and fix it before saying a change is done. It only reports, it never edits.
+- Each lesson folder has three files in `materials/`: `*-lesson.md`, `*-practice.md` (student-facing worksheet for the practice session, from `_system/learning templates/_template-practice.md`) and `*-slide-outline.md`. The hub shows lesson and practice only: list them in the `## Lessons` group of `programs/ai-design-workflow/SUMMARY.md` and never list an outline. When a lesson's activities or output file names change, check its practice sheet too. The wrap-up session has its own folder, `07-wrap-up`, with a practice file only.
+
 ## Lesson file sync rule
 
 Every lesson in `library/lessons/` (and in `programs/<program>/lessons/`, for example AI Design Workflow) has two paired files:
@@ -8,7 +47,9 @@ Every lesson in `library/lessons/` (and in `programs/<program>/lessons/`, for ex
 
 **When either file is updated, always check and update the other.**
 
-New `*-slide-outline.md` files start from `_system/learning templates/_template-slide-outline.md`, not a blank page — it fixes the session metadata table, the standard slide-entry fields, and the speaker-notes-as-bullets rule. Layout types come from the catalogue in `_system/rules/slide-deck-rules.md` (canonical — other paths to a rules file are pointers to it).
+New `*-slide-outline.md` files start from `_system/learning templates/_template-slide-outline.md`, not a blank page — it fixes the session metadata table, the standard slide-entry fields, and the speaker-notes rule (verbatim `>` lines plus bullets, with `Ví dụ` and `Câu hỏi hay gặp` fields). Layout types come from the catalogue in `_system/rules/slide-deck-rules.md` (canonical — other paths to a rules file are pointers to it).
+
+**Before editing any `*-slide-outline.md`, read `_system/rules/slide-deck-rules.md` → Speaker notes rule; after editing, run `python3 _system/scripts/notes-audit.py <outline.md>` and report the result in the same response.** This applies to existing outlines too, not only new ones.
 
 Specifically:
 
@@ -18,7 +59,7 @@ Specifically:
 | Phase added or removed | Add/remove the corresponding slide section; update total slide count in the structure note |
 | New checkpoint or transition inserted | Add a STATEMENT or MILESTONE slide at the matching position in the outline |
 | Section reordered (e.g. concept extension moved) | Reorder the corresponding slides in the outline |
-| Slide count changes for any reason | Update the `## Slide structure` header line (e.g. "17 slides" → "18 slides") |
+| Slide count changes for any reason | Update `slide_count` in the front matter (e.g. 17 → 18) |
 
 | What changed in slide-outline.md | What to update in lesson.md |
 |---|---|
@@ -52,6 +93,8 @@ The built deck (`slides/*.html`) is the version that gets taught, so it drifts f
 | Reverse-sync changes the structure | Copy the old lesson and outline to `materials/_archive/` first, named with `-pre-<reason>-YYYY-MM-DD`, and add a short sync note at the top of the lesson |
 | A lesson has more than one deck (for example EN and VI) | Every variant keeps the same slide order. Language may differ, structure may not. Fix the odd one out, not the outline |
 | A deck is new or has been taught | It is committed to git. An untracked deck has no history to recover from |
+
+To sync an outline from its deck, run `/sync-deck <lesson folder>` (script: `_system/scripts/sync-deck.py`; dry run by default). To audit speaker notes, run `/notes-audit`.
 
 This rule sits beside the lesson file sync rule above. That rule keeps lesson and outline together. This one keeps both together with the deck.
 
@@ -99,7 +142,8 @@ For any user flow, process map, journey, flowchart, swimlane, sequence or archit
 
 - All specific AI tool names (Claude, Cursor, ChatGPT, Copilot, etc.) should be replaced with generic labels: "AI chat tool", "AI coding tool", "your AI tool". Do not introduce tool names when editing lesson content.
 - Lesson and slide-outline content must never reference a specific mentee or student by name — every lesson is built to be taught to any mentee, not just the one it was drafted for. Do not introduce a mentee's name, cohort, or identifying detail when drafting or editing `*-lesson.md` or `*-slide-outline.md`; if an example needs a person, use a role label ("the mentee", "a junior designer") instead. This is separate from the private-session attribution rule in `workflow-rules.md`, which governs crediting a mentee when their session is the *source* of a class example — that rule is about consent to reuse, this one is about the lesson content itself staying generic regardless of where an idea came from.
+- Slide `Title` is a short topic label (6 words or fewer, "Process Map là gì?"), and `Kicker` names the slide's role (Định nghĩa, Cách làm, Ví dụ) with no "Phần N" or "Buổi N" prefix. Full rule: `_system/rules/slide-deck-rules.md` → Title and kicker copy. `/notes-audit` flags breaches.
 - The `*-slide-outline.md` file contains only slide-specific concerns (layout, visual hints, kickers). Do not add full lesson prose to it.
 - The `*-lesson.md` file is the source of truth. If content in the two files conflicts, the lesson file wins.
-- **Any Vietnamese content** (lessons, slide outlines, teleprompter scripts, method cards, session recaps, material sent to mentees or students): read `_system/rules/vi-voice.md` first. It sets the voice (natural, professional, no spoken filler such as "thì á", "cho nên là", "tại vì"), the English-titles/Vietnamese-body convention, the terms kept in English, and a list of translated-sounding phrases to avoid. Where it conflicts with `writing-style-guide.md` below, `vi-voice.md` wins. When Winnie corrects a Vietnamese line, add the before/after to `vi-voice.md` so the fix applies next time. Chat with Winnie in Vietnamese.
+- **Any Vietnamese content** (lessons, slide outlines, teleprompter scripts, method cards, session recaps, material sent to mentees or students): read `_system/rules/vi-voice.md` first. It sets the voice (natural, professional, no spoken filler such as "thì á", "cho nên là", "tại vì"), the language convention (slide Title and Kicker in Vietnamese with trade terms kept in English, field labels in English), the terms kept in English, and a list of translated-sounding phrases to avoid. Where it conflicts with `writing-style-guide.md` below, `vi-voice.md` wins. When Winnie corrects a Vietnamese line, add the before/after to `vi-voice.md` so the fix applies next time. Chat with Winnie in Vietnamese.
 - For detailed voice/tone rules (tone, English code-switching, punctuation, teleprompter script format, Practice/Bài Tập script structure), see `programs/online-course/AI Prototype Development/writing-style-guide.md`. Read this before drafting or revising any `*-lesson.md`, `*-slide-outline.md`, or teleprompter script. It remains the source for that course's own structural formats; `_system/rules/vi-voice.md` takes precedence on tone, vocabulary and language conventions.

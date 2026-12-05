@@ -41,10 +41,18 @@ Use the **alias names** from `tokens.css`, not raw hex values:
 | `--font-body` (Inter) | Body copy, bullet text, labels |
 | `--font-mono` (JetBrains Mono) | Kickers, step numbers, AI prompts, metadata |
 
+### Title and kicker copy
+
+- **Title is a topic label, 6 words or fewer**, in the slide's own terms. A definition slide is "X là gì?", a how-to slide is "Cách dựng X". The audience should know what the slide is about from the title alone.
+- **A claim or punchline does not go in the Title.** "Nhiều actor, một kết quả" belongs in On-slide or speaker notes. Exception: STATEMENT slides, whose job is one sentence.
+- **Kicker names the slide's role** (Định nghĩa, Cách làm, Ví dụ, So sánh). It never carries a part or session number ("Phần 5", "Buổi 5"), because the number lives on the SECTION DIVIDER, and it never repeats the Title.
+
 ---
 
 ## 4. Layout catalogue — use these classes exactly
 
+> **Outline tags are fixed:** `COVER`, `AGENDA`, `SECTION DIVIDER`, `STATEMENT`, `NUMBERED`, `COMPARE`, `PROCESS`, `QUOTE`, `MILESTONE`, `PRACTICE`, `END`, `DIAGRAM`, `FORMULA`, `IMAGE`, `Q&A`. Never write `DESIGN METHOD`, `ACTIVITY`, `COMPARISON` or `SECTION`. The `notes-audit` skill checks this list.
+>
 > **Naming is fixed below — outlines have drifted from these before.** Use `SECTION DIVIDER`, not `SECTION`. Use `COMPARE`, not `COMPARISON`. Use `MILESTONE` for any activity or timed-break slide — there is no separate `ACTIVITY` layout, on screen or in an outline.
 
 ### 01 · Cover — `.cover`
@@ -57,6 +65,7 @@ Use the **alias names** from `tokens.css`, not raw hex values:
 - Background: `--paper-deeper` (light lavender — **not** dark ink)
 - Contains: `section-divider__inner` → `section-divider__kicker` (with large `.num` at 120px) + `section-divider__title` (144px) + `section-divider__sub`
 - Title `em` spans get `color: var(--sienna)` inline
+- Every part of a lesson opens with one. Outline fields: Num (`0N`), Kicker (a role word such as `Chuyển phần`, no part number), Title (`<ink>\n*<accent>*`), Sub (one line)
 
 ### 03 · Statement — `.statement`
 - `justify-content: center` (vertically centred)
@@ -94,6 +103,7 @@ Use the **alias names** from `tokens.css`, not raw hex values:
 - Grid: `.practice__grid` (2-col)
 - Cards: `.practice__card` with `border: 2px solid var(--ink)`, `practice__card-kicker`, h3 (52px), ul with `→` arrow bullets in `--sienna`
 - **Use this for assignment / homework slides**
+- **Always the same shape (fixed 2026-11-01):** Kicker `Practice`; Title in two parts, ink then purple italic (e.g. `Your folder, *your first hub*`); exactly **two cards**, each with an outline icon, a h3 title and **exactly four short bullets**. Card 1 = what to build, Card 2 = where the result goes (push, publish, hand in, review). Hours, inputs, outputs and grading go in speaker notes and the practice sheet, never on the slide. Outline tag is `PRACTICE`; Visual hint starts `TWO CARDS`
 
 ### 12 · End — `.end`
 - Background: `--paper-deeper` (light)
@@ -103,19 +113,19 @@ Use the **alias names** from `tokens.css`, not raw hex values:
 ### 13 · Diagram — `.diagram`
 - Header: `.slide-kicker` + `.slide-title`, or a two-line `Title` field
 - Body: a schematic explanatory graphic — a mechanism, a 2×2 matrix, a stack, a measurement scale — never a photo. Visual hint is written starting `SCHEMATIC` so it's never confused with `.image`
-- Outline fields: Kicker, Title, On-slide (short on-screen text, not prose), Speaker notes (bullets), 🎨 Visual hint
+- Outline fields: Kicker, Title, On-slide (short on-screen text, not prose), Speaker notes (`>` lines and bullets), Ví dụ, 🎨 Visual hint
 - Use for: concept diagrams, matrices, process/stack breakdowns, scales — this was the most common undocumented layout before being promoted here
 
 ### 14 · Formula — `.formula`
 - Body: an escalating build of 2–4 rows or clauses, each longer and heavier than the last, ending on the one that's actionable
 - Visual weight increases per row — `--ink` → `--ochre` → `--sienna` is the established progression
-- Outline fields: Kicker, Title, On-slide (the rows themselves), Speaker notes (bullets), 🎨 Visual hint
+- Outline fields: Kicker, Title, On-slide (the rows themselves), Speaker notes (`>` lines and bullets), Ví dụ, 🎨 Visual hint
 - Use for: insight formulas, statement formulas, any "here's how the pieces stack" moment
 
 ### 15 · Image — `.image`
 - Body: one real photo or screenshot, full bleed or near it, minimal to no annotation
 - Visual hint is written starting `REAL` (not `SCHEMATIC`) so it's never confused with `.diagram`
-- Outline fields: Kicker, Title, On-slide (what the image shows, one line), Speaker notes (bullets), 🎨 Visual hint
+- Outline fields: Kicker, Title, On-slide (what the image shows, one line), Speaker notes (`>` lines and bullets), Ví dụ, 🎨 Visual hint
 - Use for: before/after reveals, real UI screenshots, stimulus sets — the visual itself is the point, not a supporting graphic
 
 ---
@@ -167,14 +177,26 @@ Use the **alias names** from `tokens.css`, not raw hex values:
 
 ### Speaker notes rule
 
-- Speaker notes are **always bullet points**, one point per line. Never a prose paragraph.
-- Applies to every layout, in outlines and in the deck's notes (4–8 bullets per slide is the norm; section dividers and pure transition slides may stay shorter).
+Speaker notes are written so Winnie can teach from them without remembering the lesson. They mix two kinds of line:
+
+- **Verbatim lines** start with `>`. They are the exact words to say. Use them only where the exact wording decides the outcome: the opening line of the example, the line that must not be missed (in **bold**), the question put to the class, and the transition to the next slide. Usually 3 to 6 per slide.
+- **Bullets** carry everything between the verbatim lines: the ideas to explain, in Winnie's own words, one point per line. 4 to 8 per slide is the norm; section dividers and pure transition slides may stay shorter.
+- **No prose paragraphs, and no bracketed stage directions** such as `[Dừng một nhịp.]` or `[Hỏi lớp, 30 giây]` inside the notes. Anything that is not something to say or explain goes in its own field (below).
+- **No instructions or hints to the presenter.** Notes state the content in general terms (the idea, the example, the number, the source), not what to do: no "Ghi nhanh…", "Nối sang…", "Nhắc…", "Chia lớp…", "Nói thẳng…", "Không đọc hết…". Rewrite a hint as a statement ("Nối từ demo: demo là một lượt hỏi đáp" becomes "Demo là một lượt hỏi đáp"). Verbatim `>` lines and questions put to the class stay. Applies to every `*-slide-outline.md` (rule set 2026-10-31).
 - **Written in Vietnamese** (follow `vi-voice.md`: natural, professional, no spoken filler; terms kept in English stay in English).
-- **Detailed enough to teach from, not just to glance at.** Each content slide's notes cover: what to say to explain the idea, why it matters, and what to ask or check with the mentee before moving on.
-- **Every concept slide carries at least one real example** the mentee can picture in their own work: a concrete situation from a designer's day (a handoff to dev, a stakeholder review, a messy research folder, a Figma file with 40 frames), with realistic numbers, names of artifacts or moments, and the outcome. Not an abstract illustration.
-- Make the transfer explicit: end the example with a bullet that links it to the mentee's work (e.g. "Ví dụ: ... Trong dự án của bạn, thử áp dụng ở bước ...") or a question they answer from their own project.
+- **Example first, concept after** (concreteness fading, and `vi-voice.md`: "Ví dụ cụ thể trước, khái niệm sau"). Open a concept slide with the situation, then name the concept.
+- **Every concept slide carries at least one real example** the mentee can picture in their own work: a concrete situation from a designer's day, with realistic numbers, names of artifacts or moments, and the outcome. Not an abstract illustration.
+- Make the transfer explicit: end with a verbatim question or bullet that links the example to the mentee's own project.
 - Examples stay generic: no mentee, company or cohort names (see `CLAUDE.md` General lesson conventions). Use role labels such as "một designer ở team product".
 - The example originates in `*-lesson.md`; the outline's notes must stay in sync with it, per the lesson sync rule.
+- An example written by Claude rather than taken from Winnie's teaching is marked `bản nháp` in the `Ví dụ:` field until Winnie confirms or replaces it. Never present an invented case or number as real data.
+
+**Fields outside the notes** (every slide, write `None.` rather than omitting):
+
+| Field | Content |
+|---|---|
+| `Ví dụ:` | `có (<tên ví dụ>)`, `bản nháp (<tên ví dụ>)`, `cần ví dụ: <loại ví dụ cần>`, or `Không cần.` with the reason |
+| `Câu hỏi hay gặp:` | Optional. Questions learners tend to ask here, each with a short answer |
 
 ---
 
@@ -214,3 +236,27 @@ These are okay to add on top of the base template CSS when the content requires 
 - **HMW word cards** — 3-col grid using sienna / paper-deeper / ink backgrounds
 
 These use the same token vocabulary and type scale as the base layouts.
+
+### 16 · Agenda — `.agenda`
+- Placed right after COVER, before the ice breaker. Kicker `Agenda`, Title `Nội dung\n*buổi học*`
+- Body: one large numbered line per part (`01 · <part name>`), number in purple italic, name in ink; English part names
+- **Each Agenda line is one SECTION DIVIDER, same name, same order.** Q&A and Practice are not parts, so they are not listed. Rename, add or drop a part in both places together
+- Outline tag `AGENDA`; Visual hint starts `TYPOGRAPHIC`
+- Agenda lines use exactly the SECTION DIVIDER titles, in the same language and order (the `notes-audit` skill compares them)
+
+### 18 · Definition slide ("X là gì?") — `NUMBERED`, fixed 2026-11-04
+- Outline tag `NUMBERED · What is X`. Kicker `Định nghĩa`. Title `X\n*là gì?*` (ink line, then purple italic `là gì?`). Never a `DESIGN METHOD` layout and never a `Where AI helps` row on the slide
+- Body: three columns **What / Why / When**, each with two short lines, so six On-slide rows in this order: `What`, an extra row (`Gồm`, `Nằm ở` or `Không phải`), `Why`, an extra row (`Nếu thiếu` or `Còn giúp`), `When`, an extra row (`Không cần khi` or `Tìm`)
+- Row text is lowercase after the colon, one sentence, no full stop
+- A small outline icon sits top-right; the middle of the slide stays empty
+- What AI helps with goes in the speaker notes as `AI giúp được ở đâu: ...`
+- Visual hint: `TYPOGRAPHIC. Numbered, sáu hàng ngắn với nhãn What, ..., When, ...; <icon> nhỏ góc phải.`
+- Example: `NUMBERED · What is an insight hub` in Lesson 3 and the Lesson 4 outline (`What is a user flow`)
+
+### 17 · Q&A — `.qa` (identical in every lesson)
+- Split layout: left panel solid yellow with `Q&A` at display size; right panel white with kicker `Bạn muốn hỏi về` and three stacked cards, ink 2px border, outline icon + one line each
+- Cards, fixed: `Nội dung hôm nay` (book-open), `Hướng đi nghề nghiệp của design` (compass), `Khoá học` (graduation-cap). No descriptions
+- Placed after the last part and before PRACTICE. Only the speaker notes change per lesson
+- Outline tag `Q&A`; Visual hint starts `SPLIT`
+
+> Outline-ready blocks for Agenda, Section divider, Q&A and Practice: `learning/slide-outline-standard-slides.md` in the ai-design-workflow repo.

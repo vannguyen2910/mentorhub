@@ -1,6 +1,6 @@
 # 📚 Complete Mentoring Rules System
 
-**Last Updated:** 2026-10-22 (folder and template paths corrected, rules unchanged)  
+**Last Updated:** 2026-11-27 (Rule LP-3: quick check quiz added)  
 **Author:** Winnie Nguyen  
 **Purpose:** Central rulebook for efficient mentoring content preparation, lesson planning, and session management
 
@@ -210,6 +210,7 @@ Always include a **minute-by-minute breakdown**, and use the **theory first, the
 - **Design backwards from practice.** Write the Practice block first, then keep only the theory an activity uses. A concept no activity uses moves to further reading.
 - **Every theory concept is used by an activity.** If it is not, cut it or give it one.
 - **The worked example (demo) belongs to the Theory block**, not to Practice.
+- **Quick check quiz (decided 2026-11-27).** Each lesson has 2 to 3 ungraded knowledge questions: one mid-session after the part it tests, one before Q&A. It is a check, not an activity, so it is allowed inside the Theory block and can stand in for that part's 30-second question. Count its 2 to 3 minutes in the block it sits in. Full rules: skill `teaching:teaching-slide-deck`, `references/quick-check.md`.
 - **Bridge, always.** The cheat sheet (one screen with what the activities need) stays visible during Practice, so students do not rely on remembering 40 minutes of ideas.
 - **Practice is at least 30 minutes and unbroken.** Do not return to teaching between activities unless several students share the same gap.
 - **Scope:** class lessons. 1:1 private training may interleave when coaching needs it.
@@ -454,7 +455,7 @@ Before marking a lesson `draft: false`:
 - [ ] All required sections filled in (see Rule LP-1)
 - [ ] Learning objectives use Bloom's verbs
 - [ ] Run-of-show timing matches total duration
-- [ ] Theory block is 40 minutes or less, ends each part with a quick check, and has no activity inside it (Rule LP-3)
+- [ ] Theory block is 40 minutes or less, ends each part with a quick check, and has no activity inside it (the quick check quiz does not count as one) (Rule LP-3)
 - [ ] Every theory concept is used by an activity in the Practice block; Bridge and cheat sheet present
 - [ ] Activities have clear setup + task + watch-fors
 - [ ] "AI in Practice" section included & complete
