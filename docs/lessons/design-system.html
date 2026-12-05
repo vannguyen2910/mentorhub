@@ -30,267 +30,175 @@
     <h1 class="page-title">Design System</h1>
     <p class="page-desc">Từ màn hình đã có đến một hệ thống AI đọc được</p>
     <div class="used"><span>Taught in</span><a class="used__chip" href="../programs/ui-ux-fundamentals.html">UI/UX Design Fundamentals · session 07</a><a class="used__chip" href="../programs/mid-to-senior.html">Product Design Roadmap to Senior · session 06</a></div>
-    <div class="tp-info" data-var-panel data-var-id="0"><div class="draft-banner">Draft: content exists but is not finalised for delivery.</div><dl class="tp-meta" style="--tp-cols: repeat(4, minmax(0, 1fr)) minmax(0, 1.8fr)"><div><dt>Stage</dt><dd>Develop</dd></div><div><dt>Level</dt><dd>Intermediate</dd></div><div><dt>Duration</dt><dd>50 min</dd></div><div><dt>Date</dt><dd>1 Dec 2026</dd></div><div><dt>Source file</dt><dd><code>design-system-lesson.md</code></dd></div><div class="tp-meta__tags"><dt>Topics</dt><dd><span>design-system</span><span>atomic-design</span><span>components</span><span>design-tokens</span><span>figma</span><span>ai-prototype</span></dd></div></dl></div>
+    <div class="tp-info" data-var-panel data-var-id="0"><div class="draft-banner">Draft: content exists but is not finalised for delivery.</div><dl class="tp-meta" style="--tp-cols: repeat(4, minmax(0, 1fr)) minmax(0, 1.8fr)"><div><dt>Stage</dt><dd>Develop</dd></div><div><dt>Level</dt><dd>Intermediate</dd></div><div><dt>Duration</dt><dd>60+ min</dd></div><div><dt>Date</dt><dd>5 Dec 2026</dd></div><div><dt>Source file</dt><dd><code>design-system-lesson.md</code></dd></div><div class="tp-meta__tags"><dt>Topics</dt><dd><span>design-system</span><span>atomic-design</span><span>components</span><span>system-thinking</span><span>intermediate</span><span>figma</span></dd></div></dl></div>
   </header>
-  <div class="tabs tabs--pill tp-tabs"><div class="tabs__list" role="tablist"><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="lesson" aria-selected="false">Lesson</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="slides" aria-selected="false">Slides (2)</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="homework" aria-selected="false">Homework (1)</button></div></div>
+  <div class="tabs tabs--pill tp-tabs"><div class="tabs__list" role="tablist"><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="lesson" aria-selected="false">Lesson</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="slides" aria-selected="false">Slides (1)</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="homework" aria-selected="false">Homework (5)</button></div></div>
   <section class="tp-panel" data-tab-panel data-tab-id="lesson" role="tabpanel" hidden><div data-var-panel data-var-id="0">
   <div class="tp-layout">
-    <aside class="tp-toc" aria-label="On this page"><p class="tp-toc__label">On this page</p><a href="#v0-overview">Overview</a><a href="#v0-learning-objectives">Learning Objectives</a><a href="#v0-success-check">Success Check</a><a href="#v0-materials-needed">Materials Needed</a><a href="#v0-pre-class-preparation">Pre-Class Preparation</a><a href="#v0-session-plan">Session Plan</a><a href="#v0-core-content">Core Content</a><a href="#v0-homework">Homework</a><a href="#v0-ai-in-practice">AI in Practice</a><a href="#v0-assessment">Assessment</a><a href="#v0-limitations">Limitations</a><a href="#v0-references">References</a><a href="#v0-further-resources">Further Resources</a></aside>
+    <aside class="tp-toc" aria-label="On this page"><p class="tp-toc__label">On this page</p><a href="#v0-abstract">Abstract</a><a href="#v0-learning-objectives">Learning Objectives</a><a href="#v0-materials-needed">Materials Needed</a><a href="#v0-session-plan">Session Plan</a><a href="#v0-1-why-a-system">1. Why a system</a><a href="#v0-2-atomic-design">2. Atomic Design</a><a href="#v0-3-screens-first">3. Screens first</a><a href="#v0-4-setup-in-figma">4. Setup in Figma</a><a href="#v0-5-figma-and-code">5. Figma and code</a><a href="#v0-6-system-for-ai">6. System for AI</a><a href="#v0-assessment">Assessment</a><a href="#v0-limitations">Limitations</a><a href="#v0-connection-to-the-series">Connection to the series</a><a href="#v0-references">References</a></aside>
     <article class="tp-body"><blockquote>
-<p><strong>Ghi chú đồng bộ (2026-12-01).</strong> Lesson viết lại hoàn toàn bằng tiếng Việt sau một vòng research (<code>../learning/research.md</code>). Bản tiếng Anh cũ và outline cũ nằm ở <code>_archive/*-pre-vi-rewrite-2026-12-01.md</code>. Deck <code>slides/Design System.html</code> vẫn theo cấu trúc cũ, cần dựng lại theo outline mới.</p>
-<p><strong>Đồng bộ ngược từ deck (2026-12-01).</strong> Deck bỏ khối activity, nên lesson bỏ thực hành trong lớp: buổi còn 50 phút, homework còn hai file chữ. Bản trước: <code>_archive/*-pre-remove-activity-2026-12-01.md</code>.</p>
+<p>Bản trên main trước khi gộp (deck 40 slide, 2026-12-01): <code>_archive/design-system-lesson-pre-merge-main-2026-12-05.md</code>; research ở <code>../learning/research.md</code>.</p>
+<p>Đồng bộ ngày 2026-12-05 từ deck 56 slide (trong đó 3 slide đang ẩn). Bản cũ (tiếng Anh, 45 phút): <code>_archive/design-system-lesson-pre-deck-sync-2026-12-05.md</code>. Phần giảng chi tiết nằm trong speaker notes của slide outline.</p>
 </blockquote>
-<h2 id="v0-overview">Overview</h2>
-<p>Một designer mở ba màn hình của cùng một app và thấy nút "Tiếp tục" có ba kiểu: bo góc 8, bo góc 12 và một nút xanh đậm hơn hẳn. Không ai cố ý làm vậy. Mỗi màn hình được vẽ vào một ngày khác nhau, và mỗi lần người vẽ lại chọn giá trị "trông ổn". Design system giải quyết đúng chuyện này: một bộ giá trị và phần tử dùng chung, đặt tên rõ ràng, để màn hình thứ mười vẫn khớp với màn hình đầu tiên.</p>
-<p>Buổi này có bốn câu hỏi:</p>
-<ol>
-<li><strong>Tách giao diện thế nào cho có hệ thống?</strong> Atomic Design của Brad Frost cho một cách nghĩ: phần tử nhỏ lắp thành phần lớn hơn, và tokens nằm dưới cùng.</li>
-<li><strong>Dựng nó trên Figma ra sao?</strong> Cấu trúc file, hai collection variables, property của component và những gì gói Starter làm được.</li>
-<li><strong>Design system trên Figma có phải là design system developer dùng không?</strong> Không hẳn. Hai bên là hai bản riêng, cần giữ khớp nhau, và designer có thể làm vài việc để chúng ít lệch.</li>
-<li><strong>Design system giúp gì cho buổi AI prototype?</strong> AI đọc file Figma theo tên variable, tên component và property. File càng có hệ thống thì AI càng ít tự chế giá trị.</li>
-</ol>
-<p><strong>Hình dạng buổi.</strong> Mở đầu 5 phút, bốn phần lý thuyết (Atomic Design 11 phút, setup trên Figma 8 phút, Figma và code 9 phút, design system cho AI 7 phút) xen hai quick check 5 phút, hỏi đáp 3 phút, giao homework 2 phút. Buổi không có thực hành trong lớp.</p>
+<h2 id="v0-abstract">Abstract</h2>
+<p>Tài liệu này mô tả buổi Design System dành cho designer đã có màn hình hoặc concept được kiểm chứng. Buổi học đi từ một lỗi quen thuộc (cùng một nút nhưng mỗi màn hình một kiểu) đến một design system nhỏ đặt trong Figma, đủ rõ để developer và công cụ AI đọc được.</p>
+<p>Nội dung gồm sáu phần: lý do cần một hệ thống, Atomic Design, vẽ màn hình trước khi dựng hệ thống, set up trên Figma, đối chiếu Figma với code, và design system cho AI.</p>
 <hr />
 <h2 id="v0-learning-objectives">Learning Objectives</h2>
-<p>Sau buổi này, học viên có thể:</p>
+<p>Sau buổi học, học viên có thể:</p>
 <ol>
-<li><strong>Tách</strong> một màn hình thành tokens, atoms, molecules, organisms và template, và giải thích vì sao Atomic Design là cách nghĩ chứ không phải quy trình làm tuần tự.</li>
-<li><strong>Mô tả</strong> cách tổ chức một file Figma thành design system nhỏ: page Foundations, Components, Templates; variables chia primitive và semantic; component đặt tên có cấu trúc và có đủ trạng thái.</li>
-<li><strong>Đối chiếu</strong> các khái niệm trên Figma với khái niệm trong code (variant với prop, variable với token, mode với theme) và chỉ ra năm chỗ hai bên thường không khớp.</li>
-<li><strong>Nêu</strong> tám mục của checklist "file AI đọc được".</li>
-<li><strong>Viết</strong> bản chữ tối thiểu của design system (danh sách token, component inventory) để mang sang buổi AI prototype.</li>
+<li><strong>Phân biệt</strong> design system, token và UI kit</li>
+<li><strong>Tách</strong> một màn hình thành tokens, atoms, molecules, organisms, templates và pages</li>
+<li><strong>Chọn</strong> phần nên thành component từ interface inventory của 5 đến 7 màn hình luồng chính</li>
+<li><strong>Set up</strong> variables (primitive và semantic), component property, cách đặt tên và cấu trúc file trên Figma</li>
+<li><strong>Nhận ra</strong> các chỗ Figma và code thường lệch nhau, và các việc designer làm được để bớt lệch</li>
+<li><strong>Rà</strong> một file Figma theo checklist tám mục trước khi đưa cho công cụ AI</li>
 </ol>
-<hr />
-<h2 id="v0-success-check">Success Check</h2>
-<p>Học viên trả lời được hai câu quick check, và nộp <code>tokens.md</code> cùng <code>component-inventory.md</code> của dự án mình.</p>
 <hr />
 <h2 id="v0-materials-needed">Materials Needed</h2>
 <ul>
-<li>Deck 40 slide (link ở front matter). Sơ đồ được dựng trực tiếp trong deck; ảnh bìa và ảnh chụp Carbon nằm trong <code>../assets/</code> (nguồn ở <code>SOURCES.md</code>).</li>
-<li>Trang Button của Carbon mở sẵn ba tab: trang thư viện Figma (carbondesignsystem.com/designing/kits/figma), trang usage và tab Code của Button.</li>
-<li>Tài khoản Figma Pro của người hướng dẫn để demo publish library, Dev Mode và Code Connect. Xem mục Limitations.</li>
+<li>File Figma của dự án đang làm</li>
+<li>Ba màn hình ví dụ của app đặt lịch hẹn: Chọn dịch vụ, Chọn giờ, Xác nhận (có sẵn trên slide)</li>
+<li>Gói Figma Starter đủ cho bài thực hành; publish library và Dev Mode được demo trên gói Pro</li>
 </ul>
 <hr />
-<h2 id="v0-pre-class-preparation">Pre-Class Preparation</h2>
-<p>Gửi trước buổi: học viên mở file Figma của dự án mình để đối chiếu trong lúc học, và kiểm tra gói Figma của tài khoản đang dùng.</p>
-<hr />
 <h2 id="v0-session-plan">Session Plan</h2>
+<p>Thời lượng cả buổi là hơn một giờ. Thời lượng từng phần: <strong>[to confirm]</strong>.</p>
 <table>
 <thead>
 <tr>
-<th>Thời gian</th>
-<th>Block</th>
+<th>#</th>
+<th>Phần</th>
+<th>Slide</th>
 <th>Nội dung</th>
+<th>Tương tác</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>0:00 đến 0:05</td>
-<td>Mở đầu, 5 phút</td>
-<td>Ví dụ một nút ba kiểu, design system là gì và khác UI kit thế nào</td>
+<td>0</td>
+<td>Mở đầu</td>
+<td>1 đến 3</td>
+<td>Cover, agenda</td>
+<td>Ice breaker: công ty đang dùng design system thế nào</td>
 </tr>
 <tr>
-<td>0:05 đến 0:16</td>
-<td>Atomic Design, 11 phút</td>
-<td>Atomic Design là gì, năm cấp, tokens nằm dưới atoms, cách nghĩ chứ không phải quy trình, hai chiều đọc, molecule hay organism, các hệ thống lớn đặt tên thế nào, lỗi hay gặp</td>
+<td>1</td>
+<td>Why a system</td>
+<td>4 đến 8</td>
+<td>Một nút ba kiểu, design system (slide UI kit đang ẩn)</td>
+<td>Thảo luận "UI kit là đủ?" (đang ẩn)</td>
 </tr>
 <tr>
-<td>0:16 đến 0:24</td>
-<td>Setup trên Figma, 8 phút</td>
-<td>Cấu trúc file, primitive và semantic, năm loại property, đặt tên và mô tả component, Starter và Pro</td>
+<td>2</td>
+<td>Atomic Design</td>
+<td>9 đến 22</td>
+<td>Năm cấp, tokens, lỗi hay gặp, tách và dựng</td>
+<td>Thảo luận: component hay màn hình trước?</td>
 </tr>
 <tr>
-<td>0:24 đến 0:27</td>
-<td>Quick check 1, 3 phút</td>
-<td>Một câu về Atomic Design và setup trên Figma</td>
+<td>3</td>
+<td>Screens first</td>
+<td>23 đến 33</td>
+<td>Vẽ màn hình, tìm phần lặp, interface inventory</td>
+<td></td>
 </tr>
 <tr>
-<td>0:27 đến 0:36</td>
-<td>Figma và code, 9 phút</td>
-<td>Carbon Button ở ba nơi, bảng đối chiếu, năm chỗ không khớp, trạng thái của nút, các cầu nối, việc designer làm. Demo Dev Mode</td>
+<td>4</td>
+<td>Setup in Figma</td>
+<td>34 đến 41</td>
+<td>Variables, property, tên, cấu trúc file</td>
+<td></td>
 </tr>
 <tr>
-<td>0:36 đến 0:43</td>
-<td>Design system cho AI, 7 phút</td>
-<td>Vì sao AI ra kết quả lệch, AI đọc gì từ file Figma, file lộn xộn và file đọc được, checklist, bản chữ tối thiểu</td>
+<td>5</td>
+<td>Figma and code</td>
+<td>42 đến 49</td>
+<td>Đối chiếu, trạng thái, cầu nối</td>
+<td>Kể chuyện handoff; thảo luận: dọn hay đưa luôn?</td>
 </tr>
 <tr>
-<td>0:43 đến 0:45</td>
-<td>Quick check 2, 2 phút</td>
-<td>Một câu về file cho AI</td>
+<td>6</td>
+<td>System for AI</td>
+<td>50 đến 55</td>
+<td>AI đọc gì, checklist</td>
+<td>Q&amp;A</td>
 </tr>
 <tr>
-<td>0:45 đến 0:48</td>
-<td>Hỏi đáp, 3 phút</td>
-<td>Câu hỏi về phần lý thuyết</td>
-</tr>
-<tr>
-<td>0:48 đến 0:50</td>
-<td>Homework, 2 phút</td>
-<td>Giao homework</td>
+<td>7</td>
+<td>Practice</td>
+<td>56</td>
+<td>Giao bài tập về nhà</td>
+<td></td>
 </tr>
 </tbody>
 </table>
-<p>Tổng 50 phút.</p>
 <hr />
-<h2 id="v0-core-content">Core Content</h2>
-<h3 id="v0-1-mở-đầu-vì-sao-cần-một-hệ-thống">1. Mở đầu: vì sao cần một hệ thống</h3>
-<p><strong>Ví dụ trước</strong> (bản nháp). Một app đặt lịch hẹn có ba màn hình: Chọn dịch vụ, Chọn giờ, Xác nhận. Nút "Tiếp tục" trên ba màn hình có bo góc 8, 12 và 8, màu <code>#2F6FED</code>, <code>#2F6FED</code> và <code>#2563EB</code>. Khoảng cách giữa các thẻ lúc 16, lúc 20. Không có lỗi nào lớn, nhưng người dùng thấy app "hơi lệch", và developer phải hỏi lại cả ba chỗ.</p>
-<p>Chuyện này xảy ra vì mỗi lần vẽ, designer chọn lại giá trị từ đầu. Khi màn hình tăng lên hai mươi, ba mươi, những chỗ lệch nhỏ cộng lại thành một sản phẩm không nhất quán.</p>
-<p><strong>Design system là gì.</strong></p>
+<h2 id="v0-1-why-a-system">1. Why a system</h2>
+<p>Ba màn hình đặt lịch dùng cùng nút "Tiếp tục" nhưng lệch bo góc (8 và 12), khoảng cách (16 và 20) và màu (#2F6FED và #2563EB). Mỗi lần vẽ lại, designer chọn một giá trị trông ổn.</p>
 <ul>
-<li><strong>What:</strong> một bộ giá trị (tokens), phần tử dùng chung (components) và quy tắc dùng chúng, có tên rõ ràng.</li>
-<li><strong>Gồm:</strong> tokens, components, patterns hoặc templates, và tài liệu hướng dẫn.</li>
-<li><strong>Why:</strong> màn hình mới vẫn khớp với màn hình cũ mà không phải đo lại.</li>
-<li><strong>Nếu thiếu:</strong> mỗi người, mỗi màn hình, và cả AI, tự chọn giá trị.</li>
-<li><strong>When:</strong> khi sản phẩm có từ vài màn hình trở lên, hoặc có hơn một người cùng làm.</li>
-<li><strong>Không cần khi:</strong> chỉ phác ý tưởng một lần rồi bỏ. Lúc đó dựng hệ thống là làm thừa.</li>
+<li><strong>Design system</strong> là bộ quy ước chung được viết ra để dùng lại, và cần người chăm sóc. Hệ thống đáng làm khi sản phẩm còn phát triển lâu dài hoặc có hơn một người cùng làm. Bản thử nghiệm sắp bỏ thì chưa cần.</li>
+<li><strong>Token</strong> là một cặp tên và giá trị ghi lại một quyết định thiết kế nhỏ, ví dụ <code>color/action/primary = #2F6FED</code>.</li>
+<li><strong>UI kit</strong> là bộ sưu tập phần tử. Design system có thêm tokens và quy tắc dùng.</li>
 </ul>
-<p>Một design system không phải một file UI kit đẹp. UI kit là bộ sưu tập phần tử. Design system có thêm quy tắc: dùng phần tử nào, khi nào, và giá trị nào là đúng.</p>
-<hr />
-<h3 id="v0-2-atomic-design">2. Atomic Design</h3>
-<p><strong>Atomic Design là gì.</strong></p>
-<ul>
-<li><strong>What:</strong> phương pháp của Brad Frost để xây design system theo thứ bậc.</li>
-<li><strong>Gồm:</strong> năm giai đoạn atoms, molecules, organisms, templates, pages.</li>
-<li><strong>Why:</strong> nhìn cùng lúc cả màn hình và từng phần tạo nên nó.</li>
-<li><strong>Còn giúp:</strong> tách cấu trúc nội dung (template) khỏi nội dung thật (page).</li>
-<li><strong>When:</strong> áp dụng được cho mọi giao diện, cả web lẫn app.</li>
-<li><strong>Không phải:</strong> quy trình tuyến tính, làm lần lượt từ atoms đến pages.</li>
-</ul>
-<p>Nguồn: Brad Frost, <em>Atomic Design</em>, chương 2 (đối chiếu ngày 2026-12-01).</p>
-<p><strong>Năm cấp.</strong> Brad Frost mượn hình ảnh từ hoá học để chia giao diện thành năm cấp (Frost, "Atomic Web Design", bradfrost.com):</p>
+<h2 id="v0-2-atomic-design">2. Atomic Design</h2>
+<p>Atomic Design là phương pháp của Brad Frost để xây design system theo thứ bậc [1]. Frost mô tả đây là mental model chứ không phải quy trình tuyến tính [1].</p>
 <table>
 <thead>
 <tr>
 <th>Cấp</th>
-<th>Là gì</th>
-<th>Ví dụ trong app đặt lịch</th>
+<th>Định nghĩa ngắn</th>
+<th>Ví dụ trên app đặt lịch</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Atoms</td>
-<td>Phần tử nhỏ nhất, không tách được nữa mà vẫn có nghĩa</td>
-<td>Nút, label, ô nhập, icon, avatar</td>
+<td>Phần tử nhỏ nhất, tách nữa là mất chức năng</td>
+<td>Nút, label, ô nhập, icon</td>
 </tr>
 <tr>
 <td>Molecules</td>
-<td>Vài atom ghép lại làm một việc</td>
-<td>Ô tìm kiếm (ô nhập và nút), một dòng giờ trống (giờ và nút chọn)</td>
+<td>Vài atom ghép lại để làm một việc</td>
+<td>Một dòng giờ trống</td>
 </tr>
 <tr>
 <td>Organisms</td>
-<td>Một khu vực độc lập của giao diện, ghép từ molecules, atoms, hoặc organisms khác</td>
+<td>Khu vực riêng, phức tạp hơn</td>
 <td>Header, danh sách giờ trống</td>
 </tr>
 <tr>
 <td>Templates</td>
-<td>Bố cục màn hình, đặt các organism vào chỗ, chưa có nội dung thật</td>
-<td>Khung màn hình Chọn giờ với chỗ cho header, lịch, danh sách giờ, nút</td>
+<td>Bố cục đặt component vào chỗ, chưa có nội dung thật</td>
+<td>Khung màn hình Chọn giờ</td>
 </tr>
 <tr>
 <td>Pages</td>
-<td>Template có nội dung thật</td>
-<td>Màn hình Chọn giờ của ngày 12/12, có tên dịch vụ và sáu giờ trống thật</td>
+<td>Template có nội dung thật, dùng để kiểm tra hệ thống</td>
+<td>Màn hình Chọn giờ ngày 12/12 với sáu giờ thật</td>
 </tr>
 </tbody>
 </table>
-<p><strong>Tokens nằm dưới atoms.</strong> Frost gọi design tokens là "subatomic particles": những giá trị như màu, cỡ chữ, khoảng cách. Một token như <code>color-brand-blue</code> chỉ có ý nghĩa khi được gắn vào một atom, ví dụ màu nền của nút (Frost, "Design Tokens + Atomic Design", bradfrost.com). Trong Figma, tokens chính là variables.</p>
-<p>Vì vậy nếu chỉ dựng atoms mà bỏ qua tokens, nút vẫn có thể có ba màu khác nhau. Atom chỉ nhất quán khi giá trị bên trong nó lấy từ cùng một nơi.</p>
-<p><strong>Cách nghĩ, không phải quy trình.</strong> Trong sách Atomic Design, chương 2, Frost viết rõ đây là một mental model, không phải quy trình tuyến tính. Năm cấp không phải là "bước 1 làm atoms, bước 2 làm molecules". Khi đặt các phần tử vào page thật, mình sẽ thấy chỗ chưa ổn và quay lại sửa molecules, organisms, templates. Page là bài test của cả hệ thống: page trông không ổn nghĩa là hệ thống còn vấn đề.</p>
-<p>Trong buổi này, học viên đọc theo hai chiều:</p>
+<p>Tokens nằm dưới atoms. Ví dụ ảnh của từng cấp lấy từ GOV.UK Design System [2].</p>
+<p>Bốn lỗi hay gặp: dựng hệ thống trước khi có màn hình, làm năm cấp như checklist tuần tự, không thử trên các màn hình thật, và có atoms mà không có tokens. Khi làm, designer tách từ page xuống tokens, dựng ngược lại từ tokens lên, rồi đặt vào page để kiểm tra.</p>
+<h2 id="v0-3-screens-first">3. Screens first</h2>
+<ol>
+<li>Chọn 5 đến 7 màn hình của luồng chính.</li>
+<li>Vẽ từng màn hình trên Figma.</li>
+<li>Đặt các màn hình cạnh nhau.</li>
+<li>Khoanh những phần lặp lại.</li>
+</ol>
+<p>Ví dụ trên slide: các main screens của một app mua nông sản, và một bài brainstorm đi từ bản phác luồng đặt ghế ở bãi biển đến vùng màn hình, interaction pattern, component theo từng pattern và danh sách gộp (ảnh trong <code>../assets/</code>).</p>
+<p><strong>Interface inventory</strong> là bảng gom giao diện đang có, mỗi kiểu phần tử một ảnh chụp. Frost ước lượt đầu mất khoảng 30 đến 90 phút [1]. Phần tử lặp từ hai, ba lần trở lên đáng cân nhắc thành component. Mốc này là kinh nghiệm làm nghề, không phải quy tắc.</p>
+<h2 id="v0-4-setup-in-figma">4. Setup in Figma</h2>
 <ul>
-<li><strong>Đọc từ trên xuống</strong> khi tách màn hình đã có: màn hình, rồi template, rồi organisms, molecules, atoms, tokens.</li>
-<li><strong>Dựng từ dưới lên</strong> khi làm hệ thống: tokens, rồi atoms, molecules, organisms, rồi template.</li>
+<li><strong>Variables:</strong> primitive giữ giá trị thô (<code>blue/500</code>), semantic đặt theo vai trò (<code>color/action/primary</code>) và alias tới primitive. Component chỉ dùng semantic.</li>
+<li><strong>Property:</strong> Variant, Boolean, Text, Instance swap, Slot.</li>
+<li><strong>Tên:</strong> nhóm bằng dấu <code>/</code>, biến thể nằm trong property, mô tả ghi khi nào dùng và khi nào không.</li>
+<li><strong>Cấu trúc file:</strong> Cover, Foundations, Components, Templates, Pages.</li>
 </ul>
-<p><strong>Các hệ thống lớn đặt tên thế nào.</strong> Rất ít hệ thống dùng chữ atoms, molecules làm tên thư mục. Trong sách (chương 2), Frost viết rằng các tên này hiệu quả với những team ông làm cùng, nhưng team khác đặt tên khác vẫn ổn; ví dụ team design của GE đổi sang Principles, Basics, Components, Templates, Features và Applications. Điều ông giữ là thứ bậc: cái nào chứa cái nào.</p>
-<table>
-<thead>
-<tr>
-<th>Hệ thống</th>
-<th>Cách chia</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Atlassian</td>
-<td>Foundations, Components (nhóm theo chức năng), Primitives</td>
-</tr>
-<tr>
-<td>GOV.UK</td>
-<td>Styles, Components, Patterns. Pattern ở đây là cả một luồng tác vụ, ví dụ hỏi địa chỉ</td>
-</tr>
-<tr>
-<td>IBM Carbon (Carbon Core)</td>
-<td>Foundations, Components, Patterns, Code</td>
-</tr>
-</tbody>
-</table>
-<p>Rút ra: cấu trúc phổ biến là <strong>foundations (tokens), components, patterns hoặc templates</strong>. Trong Figma của học viên, tên page sẽ là Foundations, Components, Templates. Atomic Design là cách nghĩ để tách và lắp, không bắt buộc phải là tên page.</p>
-<p><strong>Lỗi hay gặp.</strong></p>
-<ul>
-<li>Dựng taxonomy trước khi có màn hình. Nên tách từ màn hình thật đã có, vì lúc đó mình biết phần tử nào thật sự lặp lại.</li>
-<li>Làm năm cấp như checklist tuần tự, xong atoms mới được làm molecules.</li>
-<li>Dựng phần tử tách rời, không thử trên page thật. Frost cho rằng vẽ nút và các phần tử riêng lẻ rồi hy vọng chúng ghép lại ổn là cách làm dại dột (chương 2).</li>
-<li>Tranh luận mãi một thứ là molecule hay organism. Frost phân theo độ phức tạp: molecule là component tương đối đơn giản (một dòng giờ trống), organism phức tạp hơn và tạo thành một khu vực riêng (danh sách giờ trống). Thẻ tóm tắt lịch hẹn ba dòng chữ thường xếp là molecule. Với phần tử nằm giữa hai cấp, cả team đặt tên nhất quán thì chọn bên nào cũng được.</li>
-<li>Dừng ở atoms, không có tokens.</li>
-</ul>
-<p><strong>Ví von LEGO và chỗ nó dừng lại.</strong> LEGO giúp hình dung "mảnh nhỏ lắp thành khối lớn". Nhưng LEGO không có tokens (màu của mảnh không đổi theo theme) và không có trạng thái (một mảnh không có hover hay disabled). Hai thứ đó là phần design system có mà LEGO không có.</p>
-<hr />
-<h3 id="v0-3-dựng-design-system-trên-figma">3. Dựng design system trên Figma</h3>
-<p>Phần này cũng là hướng dẫn để học viên dùng lại khi dựng file của mình.</p>
-<p><strong>Cấu trúc file đích.</strong> Một file, không tách library riêng (vì gói Starter chưa chắc publish được library):</p>
-<table>
-<thead>
-<tr>
-<th>Page</th>
-<th>Chứa gì</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cover</td>
-<td>Tên dự án, ngày cập nhật, ghi chú gói Figma đang dùng</td>
-</tr>
-<tr>
-<td>Foundations</td>
-<td>Bảng variables (hiện màu và khoảng cách thành mẫu nhìn được), text styles</td>
-</tr>
-<tr>
-<td>Components</td>
-<td>Mỗi component set một section, có mô tả bên cạnh</td>
-</tr>
-<tr>
-<td>Templates</td>
-<td>Template của luồng đã chọn, dựng từ components</td>
-</tr>
-<tr>
-<td>Pages</td>
-<td>Màn hình có nội dung thật, dựng từ template</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Variables, hai collection.</strong></p>
-<ul>
-<li><strong>Primitive:</strong> giá trị thô, đặt tên theo giá trị. <code>blue/500</code>, <code>space/4</code>, <code>space/8</code>, <code>space/16</code>.</li>
-<li><strong>Semantic:</strong> đặt tên theo vai trò, alias về primitive. <code>color/action/primary</code> alias tới <code>blue/500</code>; <code>space/card/padding</code> alias tới <code>space/16</code>.</li>
-<li>Component chỉ dùng variable semantic. Khi đổi màu thương hiệu, chỉ cần đổi chỗ primitive trỏ tới.</li>
-</ul>
-<p>Gói Professional cho tối đa 10 mode mỗi collection, Organization 20. Bảng gói của Figma không ghi rõ số mode cho Starter <code>[to confirm]</code>, nên buổi này không bắt buộc dùng mode.</p>
-<p><strong>Component.</strong></p>
-<ul>
-<li>Đặt tên có <code>/</code> để nhóm: <code>Button</code>, <code>Input/Text</code>, <code>Card/Booking</code>. Variant đặt bằng property: <code>type=primary</code>, <code>size=md</code>, <code>state=hover</code>.</li>
-<li>Dùng đúng loại property: variant cho kiểu và trạng thái, boolean cho bật tắt icon, text cho nhãn, instance swap cho icon, slot cho vùng nội dung linh hoạt.</li>
-<li>Thêm mô tả trong ô Description của component: một dòng dùng khi nào, một dòng không dùng khi nào.</li>
-<li>Component nền chỉ dùng để dựng component khác thì chọn Hide when publishing, để nó không xuất hiện ở file khác. Publish library cần gói trả phí.</li>
-</ul>
-<p><strong>Kiểm tra.</strong> Tính năng Check designs của Figma (tìm giá trị gõ tay, component bị detach) chỉ có ở gói Organization và Enterprise. Trên Starter và Professional, học viên dùng plugin FigmaLint hoặc kiểm tra bằng tay: chọn một frame, xem panel bên phải có giá trị nào không gắn variable.</p>
-<p><strong>Phần chỉ demo</strong> (tài khoản Pro của người hướng dẫn): publish library và dùng ở file khác, Dev Mode hiện code syntax của variable.</p>
-<hr />
-<h3 id="v0-4-design-system-trên-figma-và-trong-code">4. Design system trên Figma và trong code</h3>
-<p><strong>Ví dụ trước.</strong> Mở ba tab của Carbon Button: Figma kit, trang usage và package React. Cùng một nút, nhưng ở ba nơi. Trên Figma, nút là một component set có variants. Trong code, nút là một component nhận props. Trang usage giải thích khi nào dùng nút nào. Ba nơi này do các nhóm khác nhau giữ, và chúng phải khớp nhau.</p>
-<p><strong>Mỗi bên có gì.</strong></p>
+<p>Atlassian, GOV.UK và Carbon chia theo Foundations, Components, Patterns hoặc tên gần giống, thay vì atoms và molecules [2][3][4].</p>
+<h2 id="v0-5-figma-and-code">5. Figma and code</h2>
 <table>
 <thead>
 <tr>
@@ -300,153 +208,92 @@
 </thead>
 <tbody>
 <tr>
-<td>Component, component set</td>
-<td>Component trong thư viện (React, web components)</td>
-</tr>
-<tr>
-<td>Variant, component property</td>
+<td>Variant, property</td>
 <td>Prop</td>
 </tr>
 <tr>
 <td>Variable</td>
-<td>Design token, CSS custom property</td>
+<td>Token, CSS variable</td>
 </tr>
 <tr>
 <td>Mode</td>
-<td>Theme (light, dark, compact)</td>
+<td>Theme</td>
 </tr>
 <tr>
 <td>Auto layout</td>
 <td>Flexbox</td>
 </tr>
+</tbody>
+</table>
+<p>Năm chỗ hay lệch: trạng thái, co giãn, accessibility, logic và nội dung thật. Các cầu nối gồm design tokens dạng JSON theo DTCG 2025.10 [5], code syntax của variable, Dev Mode và Code Connect.</p>
+<p>Designer bớt được độ lệch bằng bốn việc: đặt tên property giống prop, vẽ đủ trạng thái, dùng variable thay vì gõ tay, và ghi một dòng mô tả cạnh component.</p>
+<h2 id="v0-6-system-for-ai">6. System for AI</h2>
+<p>Hardik Pandya (Atlassian) mô tả trường hợp AI chọn hai mã màu link khác nhau trong cùng một giao diện [6]. Đây là chia sẻ của người làm nghề, chưa phải nghiên cứu đo lường.</p>
+<p>Công cụ AI đọc variables và code syntax, tên component và property, annotation, và code thật nếu có Code Connect [7].</p>
+<p><strong>Checklist file AI đọc được:</strong></p>
+<ol>
+<li>Màu và khoảng cách lấy từ variables</li>
+<li>Variable đặt tên theo vai trò</li>
+<li>Instance không bị detach</li>
+<li>Tên component và property có nghĩa</li>
+<li>Đủ trạng thái và một dòng mô tả</li>
+<li>Layer có tên theo vai trò</li>
+<li>Frame dùng auto layout</li>
+<li>Một template dựng từ components</li>
+</ol>
+<p><strong>Bản chữ của design system</strong> là file Markdown gồm danh sách token, component inventory, vài quy tắc dùng và quy tắc accessibility. File này là đầu vào cho buổi AI Prototype.</p>
+<hr />
+<h2 id="v0-assessment">Assessment</h2>
+<h3 id="v0-homework-vẽ-màn-hình-phân-tích-rồi-dựng-design-system">Homework: vẽ màn hình, phân tích, rồi dựng design system</h3>
+<table>
+<thead>
 <tr>
-<td>Text style</td>
-<td>Class hoặc token typography</td>
+<th>Bước</th>
+<th>Việc cần làm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vẽ màn hình</td>
+<td>Chọn một dự án, vẽ hoặc chọn lại 5 đến 7 main screens trên Figma</td>
 </tr>
 <tr>
-<td>Library được publish</td>
-<td>Package có số phiên bản, trang tài liệu như Storybook</td>
+<td>Phân tích</td>
+<td>Dựa trên các main screens, chỉ ra token, atom, molecule, organism, template và page</td>
+</tr>
+<tr>
+<td>Dựng design system</td>
+<td>Dựng master component trên Figma, gắn token vào component, dùng instance trên màn hình, gửi link có quyền xem</td>
 </tr>
 </tbody>
 </table>
-<p>Bảng này là kiến thức chung để dạy khái niệm, không phải ánh xạ chính xác một đổi một.</p>
-<p><strong>Cái nào là bản chuẩn?</strong> Nhiều team xem code là sản phẩm thật, vì người dùng chạm vào code chứ không chạm vào Figma. Figma là bản mô hình để bàn và quyết định. Nathan Curtis (EightShapes) đề xuất hai bên thống nhất cùng một "API" cho component: cùng tên, cùng props, cùng giá trị mặc định <code>[to confirm]</code>. Với designer, điều quan trọng là biết hai bên là hai bản riêng, và sửa bên này không tự sửa bên kia.</p>
-<p><strong>Năm chỗ hai bên thường không khớp.</strong></p>
-<ol>
-<li><strong>Trạng thái.</strong> Trên Figma, hover, focus, disabled thường chỉ là variant để xem. Trong code, chúng là trạng thái thật, và developer cần biết từng trạng thái trông thế nào. Ví dụ màn hình Chọn giờ cần nút Đặt lịch disabled khi chưa chọn giờ, và loading khi hệ thống đang xử lý.</li>
-<li><strong>Co giãn.</strong> Frame Figma có kích thước cố định. Code co giãn theo màn hình, nên cần biết phần tử giãn ra, xuống dòng hay bị cắt.</li>
-<li><strong>Accessibility.</strong> Thứ tự focus, vai trò của phần tử, phím tắt không nhìn thấy trên frame.</li>
-<li><strong>Logic.</strong> Bấm xong thì sao, đang tải thì hiện gì, nhập sai thì báo thế nào.</li>
-<li><strong>Nội dung thật.</strong> Tên dịch vụ dài 40 ký tự, chữ tiếng Việt có dấu cao hơn, bản dịch dài hơn bản gốc.</li>
-</ol>
-<p><strong>Các cầu nối</strong> (giới thiệu một câu mỗi cái, không hướng dẫn cài đặt).</p>
-<ul>
-<li><strong>Design tokens theo chuẩn DTCG.</strong> Nhóm cộng đồng Design Tokens của W3C ra bản đặc tả ổn định đầu tiên ngày 28/10/2025. Đây là báo cáo của nhóm cộng đồng, chưa phải chuẩn chính thức của W3C. Nó định nghĩa cách ghi tokens bằng JSON để công cụ nào cũng đọc được.</li>
-<li><strong>Code syntax của variable.</strong> Mỗi variable trong Figma có thể đặt thêm tên dùng trong code, để Dev Mode hiện <code>--color-action-primary</code> thay vì tên trong Figma.</li>
-<li><strong>Dev Mode.</strong> Chế độ xem cho developer trong Figma, hiện thông số và đoạn code. Có ở gói Professional trở lên.</li>
-<li><strong>Code Connect.</strong> Nối component trong Figma với component thật trong code, để Dev Mode và công cụ AI thấy đúng đoạn code của team. Gói dùng được còn mâu thuẫn giữa các trang của Figma <code>[to confirm]</code>.</li>
-<li><strong>Tokens Studio và Style Dictionary.</strong> Plugin và công cụ chuyển tokens thành file cho từng nền tảng (CSS, iOS, Android).</li>
-</ul>
-<p><strong>Designer làm gì để hai bên ít lệch.</strong></p>
-<ul>
-<li>Đặt tên variant và property giống tên prop: <code>size</code> với lựa chọn <code>sm</code>, <code>md</code>, <code>lg</code>, không phải <code>Size</code> với <code>Small</code>, <code>Medium</code>, <code>Big</code>. Nếu team đã có code thì hỏi developer tên prop trước khi đặt.</li>
-<li>Vẽ đủ trạng thái: default, hover, focus, disabled, và error, loading nếu có.</li>
-<li>Dùng variable, không gõ tay mã màu hay khoảng cách.</li>
-<li>Ghi một dòng mô tả cạnh component: dùng khi nào, không dùng khi nào, hành vi đặc biệt.</li>
-</ul>
-<hr />
-<h3 id="v0-5-design-system-giúp-gì-cho-ai-prototype">5. Design system giúp gì cho AI prototype</h3>
-<p><strong>Ví dụ trước.</strong> Hardik Pandya, làm ở Atlassian, kể lại một lỗi khi dựng giao diện cùng AI: màu link là <code>#2563EB</code> ở thanh nav nhưng <code>#1D4ED8</code> ở phần nội dung. AI không nhớ quyết định của phiên trước, nên mỗi lần lại chọn một giá trị trông đúng. Cách ông xử lý gồm ba phần: spec file ghi sẵn quyết định, bộ token để AI tra như <code>var(--color-link)</code>, và một script quét mọi giá trị gõ tay (Pandya, "Expose Your Design System to LLMs", 3/2026). Đây chính là chuyện nút "Tiếp tục" ba kiểu ở đầu buổi, chỉ nhanh hơn.</p>
-<p><strong>Vì sao AI ra kết quả lệch.</strong> Mỗi prompt mới bắt đầu lại từ đầu. Nếu file có một bộ variables đặt tên rõ, AI chọn trong danh sách đó thay vì tự chế (Smashing Magazine, "How to make your design system AI-ready", 6/2026). Giới hạn của bằng chứng: đây là chia sẻ của người làm nghề, chưa có nghiên cứu đo lường.</p>
-<p><strong>AI đọc gì từ file Figma.</strong> Khi công cụ AI kết nối với Figma qua MCP (giống một cái USB cắm giữa file design và công cụ AI), Figma gửi cho AI những thứ sau (Figma blog, "Design systems and AI: MCP"):</p>
-<ul>
-<li>Variables và styles đang dùng trong frame, kể cả code syntax của variable.</li>
-<li>Tên component và property của các instance.</li>
-<li>Annotation về accessibility, tương tác và nội dung.</li>
-<li>Nếu có Code Connect: đoạn code thật của component. Không có thì AI chỉ biết style và tự viết code.</li>
-</ul>
-<p>Tài liệu cho developer của Figma khuyên chuẩn bị file có component, variables, tên layer rõ nghĩa, auto layout và annotation để AI hiểu thiết kế. Mô tả component không được nhắc trong trang hướng dẫn này (developers.figma.com, "Structure your Figma file for better code").</p>
-<p>Công cụ AI dựng giao diện ngay trong Figma nhận design system qua Make kit: component đến từ package code, library đã publish góp variables và styles, kèm guidelines. Tạo kit cần gói trả phí. Trang "Get started with Make kits" ghi Professional, Education (không gồm K-12), Organization, Government và Enterprise.</p>
-<p><strong>Checklist file AI đọc được.</strong> Học viên dùng nó để kiểm tra file của mình.</p>
-<ol>
-<li>Màu, khoảng cách, cỡ chữ lấy từ variables. Không còn giá trị gõ tay.</li>
-<li>Variables semantic đặt tên theo vai trò (<code>color/action/primary</code>), không theo giá trị (<code>blue-500</code>).</li>
-<li>Phần tử lặp lại là instance của component, không bị detach.</li>
-<li>Tên component và property có nghĩa, giống tên sẽ dùng trong code.</li>
-<li>Mỗi component có đủ trạng thái và một dòng mô tả.</li>
-<li>Layer có tên theo vai trò, không phải <code>Frame 123</code>.</li>
-<li>Frame dùng auto layout.</li>
-<li>Có một template dựng hoàn toàn từ components.</li>
-</ol>
-<p>Hai file trông giống nhau trên màn hình có thể cho AI hai thứ rất khác: <code>Frame 12</code> so với <code>card</code>, mã <code>#2F6FED</code> gõ tay so với <code>color/action/primary</code>, <code>Size=Big</code> so với <code>size=lg</code>. File lộn xộn thì AI chép lại y nguyên: instance bị detach, mã màu gõ tay, layer không tên đều đi thẳng vào prototype.</p>
-<p><strong>Bản chữ tối thiểu của design system.</strong> Công cụ AI coding đọc chữ tốt hơn đoán từ hình. Smashing khuyên viết spec bằng Markdown. Bản tối thiểu cho buổi sau gồm:</p>
-<ol>
-<li><strong>Danh sách token:</strong> tên, giá trị, vai trò. Ví dụ <code>color/action/primary</code> = <code>#2F6FED</code>, dùng cho nút chính và link.</li>
-<li><strong>Component inventory:</strong> mỗi component một dòng gồm variants, trạng thái, dùng khi nào, không dùng khi nào.</li>
-<li><strong>Vài quy tắc dùng:</strong> ví dụ "mỗi màn hình chỉ một nút primary".</li>
-<li><strong>Quy tắc accessibility:</strong> cặp màu đạt tương phản, focus state, kích thước vùng chạm tối thiểu.</li>
-</ol>
-<p>Đây là homework của buổi này, và là đầu vào cho thư mục <code>design-system/</code> của buổi AI Prototype.</p>
-<hr />
-<h2 id="v0-homework">Homework</h2>
-<p>Viết bản chữ của design system, mang sang buổi AI Prototype. Đặt trong thư mục <code>design-system/</code> của project (thư mục này được tạo ở buổi AI Prototype; nếu chưa có, tạo trước).</p>
-<ol>
-<li><code>tokens.md</code>: danh sách variables semantic, mỗi dòng gồm tên, giá trị, vai trò. File chưa có variables thì liệt kê màu và khoảng cách đang dùng.</li>
-<li><code>component-inventory.md</code>: mỗi component một dòng gồm tên, variants, trạng thái, dùng khi nào, không dùng khi nào. Cuối file ghi ba đến năm quy tắc dùng và quy tắc accessibility.</li>
-</ol>
-<p><code>[to confirm]</code> Buổi AI Prototype lesson 1 yêu cầu học viên có sẵn file Figma với tokens, component và template. Buổi này không còn dựng chúng trong lớp, nên cần quyết định học viên chuẩn bị file đó ở đâu.</p>
-<p><code>[to confirm]</code> Buổi AI Prototype lesson 1 và lesson 2 hiện ghi <code>component-inventory.md</code> được tạo ở lesson 2, trong thư mục <code>learning/</code>. Cần thống nhất tên và vị trí file giữa hai buổi.</p>
-<hr />
-<h2 id="v0-ai-in-practice">AI in Practice</h2>
-<p>Buổi này không có thực hành với AI. AI chỉ là lý do để làm file có hệ thống. Nếu còn thời gian, học viên có thể đưa <code>component-inventory.md</code> cho AI chat tool và hỏi: "Còn component nào trong màn hình này chưa có trong inventory?", rồi tự kiểm tra lại câu trả lời.</p>
-<hr />
-<h2 id="v0-assessment">Assessment</h2>
-<h3 id="v0-quick-knowledge-check">Quick knowledge check</h3>
-<ol>
-<li>Design tokens nằm ở đâu trong năm cấp của Atomic Design? (Dưới atoms. Atom chỉ nhất quán khi giá trị bên trong lấy từ tokens.)</li>
-<li>Vì sao Frost nói Atomic Design không phải quy trình tuyến tính? (Đặt vào page thật sẽ thấy chỗ cần sửa ở các cấp dưới, nên mình đi lại nhiều lần.)</li>
-<li>Variant trên Figma tương ứng với gì trong code? (Prop.)</li>
-<li>Kể hai chỗ design system trên Figma và trong code thường không khớp. (Trạng thái, co giãn, accessibility, logic, nội dung thật.)</li>
-<li>Vì sao <code>color/action/primary</code> tốt hơn <code>blue-500</code> cho component? (Tên theo vai trò vẫn đúng khi màu đổi, và AI biết dùng nó cho việc gì.)</li>
-</ol>
 <hr />
 <h2 id="v0-limitations">Limitations</h2>
 <ul>
-<li><strong>Gói Figma.</strong> Thông tin gói lấy từ figma.com/pricing và bảng so sánh gói ở help.figma.com (12/2026). Những điểm chưa xác nhận: Starter có publish và dùng library được không, số mode của Starter, Starter có trường code syntax của variable không, Code Connect dùng được từ gói nào. Thử trong app trước buổi.</li>
-<li><strong>Tính năng mới.</strong> Slots (Schema 2025 ghi early access, một nguồn nói GA từ 6/2026), extended collections, import và export variables chưa xác nhận trạng thái.</li>
-<li><strong>AI đọc gì.</strong> Danh sách lấy từ blog và tài liệu developer của Figma, đối chiếu ngày 2026-12-01. Hai trang trợ giúp của Figma ghi khác nhau về việc gói Starter dùng được package trong Make kit hay không.</li>
-<li><strong>Bằng chứng về AI và design system</strong> chỉ là chia sẻ của người làm nghề, chưa có nghiên cứu đo lường.</li>
-<li><strong>Ví dụ app đặt lịch hẹn</strong> là bản nháp, chưa lấy từ buổi dạy thật.</li>
+<li>Thời lượng từng phần chưa được đo. <strong>[to confirm]</strong></li>
+<li>Deck đã bỏ hai quick check, slide năm chỗ lệch giữa Figma và code, và slide bản chữ của design system. Phần chữ về năm chỗ lệch (mục 5) và bản chữ (mục 6) còn giữ trong tài liệu: <strong>[to confirm]</strong>.</li>
+<li>Deck đã bỏ slide cách các hệ thống lớn đặt tên (Atlassian, GOV.UK, Carbon); có giữ đoạn này ở mục 4 không: <strong>[to confirm]</strong>.</li>
+<li>Deck đã bỏ slide về gói Figma và slide sơ đồ primitive và semantic; có đưa lại không: <strong>[to confirm]</strong>.</li>
+<li>Gói và tính năng của Figma thay đổi theo thời gian, nên cần đối chiếu trang giá trước khi dạy.</li>
+<li>Phần AI dựa trên tài liệu của nhà cung cấp và chia sẻ của người làm nghề.</li>
+<li>Bản cũ có 5 activity, các case study (Airbnb, Shopify, IBM, Atlassian, Spotify), mục AI in Practice và hai homework. Deck không dùng các phần này; việc giữ lại phần nào: <strong>[to confirm]</strong>.</li>
 </ul>
-<hr />
+<h2 id="v0-connection-to-the-series">Connection to the series</h2>
+<p>Buổi trước kiểm chứng concept. Buổi này biến màn hình của concept đó thành một hệ thống nhỏ. Buổi AI Prototype dùng thẳng file Figma và bản chữ của design system.</p>
 <h2 id="v0-references">References</h2>
-<ul>
-<li>Brad Frost, "Atomic Web Design": bradfrost.com/blog/post/atomic-web-design</li>
-<li>Brad Frost, <em>Atomic Design</em>, chương 2: atomicdesign.bradfrost.com/chapter-2</li>
-<li>Brad Frost, "Design Tokens + Atomic Design" và "Extending Atomic Design": bradfrost.com/blog</li>
-<li>Atlassian Design System: atlassian.design/components</li>
-<li>GOV.UK Design System: design-system.service.gov.uk</li>
-<li>Carbon Design System, Figma kit và Button: carbondesignsystem.com</li>
-<li>W3C Design Tokens Community Group, bản ổn định 2025.10: w3.org/community/design-tokens, designtokens.org/tr/2025.10</li>
-<li>Figma Code Connect: developers.figma.com/docs/code-connect</li>
-<li>Figma blog, "Design systems and AI: MCP": figma.com/blog/design-systems-ai-mcp</li>
-<li>Hardik Pandya, "Expose Your Design System to LLMs" (3/2026): hardik.substack.com/p/expose-your-design-system-to-llms</li>
-<li>Figma, "Structure your Figma file for better code": developers.figma.com/docs/figma-mcp-server/structure-figma-file</li>
-<li>Figma Learn, "Get started with Make kits" và "Explore component properties"</li>
-<li>Smashing Magazine, "How to make your design system AI-ready" (6/2026): smashingmagazine.com/2026/06/how-make-design-system-ai-ready</li>
-<li>Figma pricing và bảng so sánh gói: figma.com/pricing, help.figma.com/hc/en-us/articles/360040328273</li>
-<li>Research đầy đủ, kèm mức chắc chắn của từng nguồn: <code>../learning/research.md</code></li>
-</ul>
-<h2 id="v0-further-resources">Further Resources</h2>
-<ul>
-<li>Nathan Curtis, EightShapes, các bài về component API giữa design và code: medium.com/eightshapes-llc</li>
-<li>Polaris Button: polaris.shopify.com/components/actions/button</li>
-<li>Tokens Studio: docs.tokens.studio</li>
-</ul></article>
+<p>Link và ngày truy cập của [3], [4], [6], [7] chưa được ghi lại trong deck: <strong>[to confirm]</strong>.</p>
+<ol>
+<li>Brad Frost, <em>Atomic Design</em>. https://atomicdesign.bradfrost.com/</li>
+<li>GOV.UK Design System (Open Government Licence v3.0).</li>
+<li>IBM, Carbon Design System.</li>
+<li>Atlassian Design System.</li>
+<li>W3C Design Tokens Community Group, bản ổn định 2025.10 (công bố 28/10/2025; chưa phải chuẩn chính thức của W3C).</li>
+<li>Hardik Pandya, bài chia sẻ về dựng giao diện cùng AI.</li>
+<li>Figma, blog và tài liệu cho developer về MCP.</li>
+</ol></article>
   </div>
-</div></section><section class="tp-panel" data-tab-panel data-tab-id="slides" role="tabpanel" hidden><div class="tp-slides"><iframe id="deck-frame" src="../assets/lessons/design-system/slides/Design%20System.html" title="Lesson slides" allowfullscreen loading="lazy"></iframe></div>
-<p class="tp-slides__link"><a id="deck-open" href="../assets/lessons/design-system/slides/Design%20System.html" target="_blank" rel="noopener">Open slides full screen ↗</a></p><h3 class="tp-hw__group" style="margin-top:var(--space-10)">Other formats</h3><div class="file-grid"><a class="file-card" href="https://claude.ai/artifact/NKyhZFYpLiJNdA9jDBDvbi" target="_blank" rel="noopener"><span class="file-card__ext">LINK</span><strong>Open slides</strong><span>claude.ai/artifact/NKyhZFYpLiJNdA9jDBDvbi ↗</span></a></div></section><section class="tp-panel" data-tab-panel data-tab-id="homework" role="tabpanel" hidden><div class="tp-hw"><div class="tp-hw__grid"><div class="tp-hw__card tp-hw__card--link"><a class="tp-hw__thumb" href="../assets/homework/design-system/huy-truong/Build%20DS%20with%20Claude.png" target="_blank" rel="noopener"><img src="../assets/homework/design-system/huy-truong/Build%20DS%20with%20Claude.png" alt="Build Ds With Claude" loading="lazy"></a><div class="tp-hw__info"><strong>Build Ds With Claude</strong><span>by <a class="tp-meta__link" href="../mentees/huy-truong.html#homework">Huy</a></span></div></div></div></div></section>
-  <section class="tp-related"><h2>Related lessons</h2><div class="tp-related__grid"><div class="tp-related__card"><span>Previous lesson</span><strong>UI Foundations: Building in Figma (không bắt buộc: học viên mạnh UI có thể vào thẳng buổi này)</strong></div><div class="tp-related__card"><span>Next lesson</span><strong>AI Prototype Development. Mang file Figma có tokens, component và template, cùng bản chữ của design system.</strong></div></div></section>
+</div></section><section class="tp-panel" data-tab-panel data-tab-id="slides" role="tabpanel" hidden><h3 class="tp-hw__group" style="margin-top:var(--space-10)">Other formats</h3><div class="file-grid"><a class="file-card" href="https://claude.ai/artifact/2XttocTrWFmJaygtuRUnFM" target="_blank" rel="noopener"><span class="file-card__ext">LINK</span><strong>Open slides</strong><span>claude.ai/artifact/2XttocTrWFmJaygtuRUnFM ↗</span></a></div></section><section class="tp-panel" data-tab-panel data-tab-id="homework" role="tabpanel" hidden><div class="tp-hw"><div class="tp-hw__grid"><div class="tp-hw__card tp-hw__card--link"><a class="tp-hw__thumb" href="../assets/homework/design-system/anh-truong/AnhTruong-InteractionPatterns.webp" target="_blank" rel="noopener"><img src="../assets/homework/design-system/anh-truong/AnhTruong-InteractionPatterns.webp" alt="Anhtruong Interactionpatterns" loading="lazy"></a><div class="tp-hw__info"><strong>Anhtruong Interactionpatterns</strong><span>by <a class="tp-meta__link" href="../mentees/anh-truong.html#homework">Anh</a></span></div></div><div class="tp-hw__card tp-hw__card--link"><a class="tp-hw__thumb" href="../assets/homework/design-system/anh-truong/AnhTruong-MainScreens-Zones.webp" target="_blank" rel="noopener"><img src="../assets/homework/design-system/anh-truong/AnhTruong-MainScreens-Zones.webp" alt="Anhtruong Mainscreens Zones" loading="lazy"></a><div class="tp-hw__info"><strong>Anhtruong Mainscreens Zones</strong><span>by <a class="tp-meta__link" href="../mentees/anh-truong.html#homework">Anh</a></span></div></div><div class="tp-hw__card tp-hw__card--link"><a class="tp-hw__thumb" href="../assets/homework/design-system/anh-truong/AnhTruong-PatternComponents.webp" target="_blank" rel="noopener"><img src="../assets/homework/design-system/anh-truong/AnhTruong-PatternComponents.webp" alt="Anhtruong Patterncomponents" loading="lazy"></a><div class="tp-hw__info"><strong>Anhtruong Patterncomponents</strong><span>by <a class="tp-meta__link" href="../mentees/anh-truong.html#homework">Anh</a></span></div></div><div class="tp-hw__card tp-hw__card--link"><a class="tp-hw__thumb" href="../assets/homework/design-system/anh-truong/AnhTruong-PatternInventory.webp" target="_blank" rel="noopener"><img src="../assets/homework/design-system/anh-truong/AnhTruong-PatternInventory.webp" alt="Anhtruong Patterninventory" loading="lazy"></a><div class="tp-hw__info"><strong>Anhtruong Patterninventory</strong><span>by <a class="tp-meta__link" href="../mentees/anh-truong.html#homework">Anh</a></span></div></div><div class="tp-hw__card tp-hw__card--link"><a class="tp-hw__thumb" href="../assets/homework/design-system/huy-truong/Build%20DS%20with%20Claude.png" target="_blank" rel="noopener"><img src="../assets/homework/design-system/huy-truong/Build%20DS%20with%20Claude.png" alt="Build Ds With Claude" loading="lazy"></a><div class="tp-hw__info"><strong>Build Ds With Claude</strong><span>by <a class="tp-meta__link" href="../mentees/huy-truong.html#homework">Huy</a></span></div></div></div></div></section>
+  <section class="tp-related"><h2>Related lessons</h2><div class="tp-related__grid"><div class="tp-related__card"><span>Previous lesson</span><strong>Concept validation (user/stakeholder feedback)</strong></div><div class="tp-related__card"><span>Next lesson</span><strong>AI Prototype</strong></div></div></section>
 </div>
 <script>
 (function () {
