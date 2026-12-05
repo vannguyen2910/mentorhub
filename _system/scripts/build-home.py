@@ -1326,7 +1326,7 @@ def mentee_slides_panel(m, lessons):
     for r in mentee_rows(m):
         lesson = lesson_for(r, m, lessons)
         files = "".join(mentee_file_card(f) for f in r["decks"])
-        if not files and lesson and (lesson["decks"] or lesson["pdfs"]):
+        if not files and lesson and (lesson["decks"] or lesson["pdfs"] or lesson["links"]):
             files = f'<a class="card card--z1 card--interactive mentee-file" href="../lessons/{lesson["slug"]}.html#slides">{chip("Lesson deck", "primary")}<strong>{esc(lesson["title"])}</strong></a>'
         if not files:
             continue
@@ -1968,7 +1968,7 @@ def mentee_health(mentees, lessons):
                 orphan.append(r["n"])
             if not lesson:
                 no_lesson.append(r["n"])
-            if not r["decks"] and not (lesson and (lesson["decks"] or lesson["pdfs"])):
+            if not r["decks"] and not (lesson and (lesson["decks"] or lesson["pdfs"] or lesson["links"])):
                 no_slides.append(r["n"])
             if not m["playback"].get(r["n"]):
                 no_play.append(r["n"])
