@@ -13,6 +13,8 @@
 
 <!-- **Sync note 2026-11-30:** Winnie xoá Phần 1 (Inherited vs Evidence-Based) khỏi deck, còn 44 slide, rồi thêm hai slide mở bài trước agenda (slide định nghĩa IA và slide ba lý do) (46 slide). Mục Inherited IA vs Evidence-Based IA cũng bỏ khỏi lesson; "What is IA?" giữ làm nền, deck định nghĩa IA ở slide `sitemap-vs-ia`. -->
 
+<!-- **Sync note 2026-12-06:** deck thêm bốn slide sitemap (`sitemap-read`, `sitemap-rules`, `sitemap-good-bad`, `sitemap-how`) và xoá `sitemap-inventory`, `sitemap-vs-ia`. Mục "Sitemap, IA và navigation" (kèm số 7% của NN/g) và bảng kiểm kê (ID, cấp, Owner) đã bỏ khỏi lesson; bản cũ ở `materials/_archive/information-architecture-lesson-pre-sitemap-sync-2026-12-06.md`. Thuật ngữ Anh (level, number, label, line, tree, item, group, user) theo deck. Các phần Card Sorting, User Flows, Process Map còn dùng "thẻ", "nhóm", "khách" `[to confirm]` có đổi sang card, group, user không. -->
+
 ## Why this lesson
 
 Sau buổi Develop Solutions & Ideate, học viên có một solution. Buổi này không vào design ngay: học viên đặt solution vào cấu trúc, đo cái giá của cấu trúc, rồi bảo vệ quyết định. Giá trị được nói trước phương pháp, gói thành ba lý do (slide `value-themes`). Số liệu nằm ở speaker notes; nguồn và giới hạn ở `_review/value-of-ia-research-2026-11-30.md`.
@@ -41,44 +43,42 @@ Người làm IA thường là UX hoặc Product designer, hoặc IA specialist,
 ### Sitemap
 
 **What it is**
-Sitemap là sơ đồ mọi màn hình và mục mà user đang chạm vào hôm nay, xếp lồng nhau từ cha đến con, đúng như sản phẩm thật. Sitemap không phải wireframe: nó cho thấy *cái gì tồn tại và nối với nhau thế nào*, không cho thấy trông ra sao.
+Sitemap là sơ đồ phân cấp các màn hình và mục của sản phẩm, từ cha đến con. Nhìn vào là biết cái gì nằm ở đâu. Sitemap không phải wireframe: nó cho thấy *cái gì tồn tại và nằm trong cái gì*, không cho thấy trông ra sao. NN/g xem sitemap là công cụ lập kế hoạch và tham chiếu, cho thấy các trang và mục khớp với navigation thế nào.
 
 **Why use it**
-- Chưa kiểm kê nội dung thì không viết được bộ thẻ cho card sort.
+- Cả team nhìn toàn bộ sản phẩm trên một trang, nên dễ thấy chỗ trùng và chỗ thiếu. Designer, PM và dev cùng nói chuyện trên một bản đồ.
 - Sitemap phơi ra dấu hiệu “sơ đồ tổ chức” (org-chart tell): menu chia theo team trong công ty thay vì theo việc của khách. Thấy nó trên bảng thì bạn có chỗ để hỏi lại.
 
 **When to use it**
-- Làm trước card sorting, khi bạn chưa có ý kiến về cách sửa. Nếu đã có ý kiến, bạn sẽ vẽ sitemap thiên lệch.
+- Trước khi vẽ wireframe, hoặc khi rà một sản phẩm đã chạy. Làm khi bạn chưa có ý kiến về cách sửa, vì nếu đã có ý kiến thì bạn sẽ vẽ sitemap thiên lệch.
 - Khi bắt đầu một đợt redesign, hoặc khi vào một sản phẩm mới và cần cùng team nhìn một bức tranh hiện trạng.
 
 **How to use it**
-Vẽ từ sản phẩm đang chạy, không vẽ từ trí nhớ. Chụp màn hình, đi qua từng màn hình và ghi màn hình cha của nó. Cuối cùng ghi owner cho từng mục cấp 1. Mục nào chỉ giải thích được bằng tên team là dấu hiệu sơ đồ tổ chức.
+Vẽ từ sản phẩm đang chạy, không vẽ từ trí nhớ. Mở từng tab và menu, ghi màn hình cha của mỗi màn hình, rồi gom và đặt tên. Mục nào chỉ giải thích được bằng tên team là dấu hiệu sơ đồ tổ chức.
 
-Các thẻ của card sort lấy thẳng từ sitemap này. Sau card sort, bạn dựng thêm sitemap thứ hai quanh việc của user, dựa trên cách khách hàng nhóm và việc họ muốn làm.
+Sitemap này cũng là nguồn của các card ở phần Card Sorting. Sau card sort, bạn dựng thêm sitemap thứ hai quanh việc của user, dựa trên cách user group và việc họ muốn làm.
 
-**Ví dụ: Food delivery**
-Sitemap của một app giao đồ ăn có năm mục cấp 1: Home, Search, Offers (Growth), Orders (Operations) và Account (Customer Service). Orders có Current, Order detail và Track. Account có Help Centre và Order issues.
+**Đọc một sitemap**
+Một tree nhỏ cho app du lịch, ba level. Box trên cùng là cả sản phẩm (level 0), hàng thứ hai là level 1 (những item user thấy đầu tiên), hàng dưới là level 2. Bốn thành phần cần phân biệt:
+- Level: box nằm ở tầng nào của tree.
+- Number: mỗi box một số (1.0, 1.1…). Đặt từ đầu, vì wireframe và prototype dùng lại đúng những số này.
+- Label: tên của box, đặt theo việc user muốn làm, không theo tên team.
+- Line: chỉ cho biết box nào nằm trong box nào, không cho biết thứ tự user bấm. Thứ tự bấm là việc của user flow.
 
-Một khách lo vì đơn trễ có hai chỗ để tìm: Track trong Orders, hoặc Order issues trong Account. Hai chỗ đó do hai team giữ. Khách đang lo, còn cấu trúc lại đẩy việc tìm câu trả lời sang nhiều team khác nhau. Đây là bước kiểm kê, không phải phán xét, nên không đổ lỗi cho team nào.
+**Ba quy tắc nhỏ** (kinh nghiệm thực hành, chưa phải luật)
+1. Label theo việc của user: user tìm “hoàn tiền”, không tìm “Customer Service”.
+2. Giữ khoảng ba đến bốn level. NN/g cho thấy tree càng sâu thì user càng dễ lạc, nhưng các bài thực hành nêu số level khác nhau (từ hai đến năm), nên đây là điểm xuất phát.
+3. App: level 1 có ba đến năm item, vì tab bar chứa được chừng đó. Nhiều hơn thì gom lại hoặc đưa vào More.
 
-**Sitemap, IA và navigation**
-Ba thứ này hay bị gọi nhầm là một. IA là hệ thống tổ chức, đặt tên và sắp xếp nội dung. Sitemap chỉ là một bản vẽ của hệ thống đó, một cái cây các màn hình và mục. Navigation là phần user thấy và bấm, như menu và tab. Theo Nielsen Norman Group (NN/g), navigation giống phần nổi của tảng băng nằm trên IA, nên một menu đẹp chưa chứng minh IA đúng. NN/g từng đo trang sitemap trên website: ở lần thứ hai chỉ 7% người dùng tìm đến nó khi cần hiểu cấu trúc site, giảm từ 27% ở lần thứ nhất. Đây là trang sitemap cho khách truy cập, không phải sitemap làm công cụ nội bộ. Sitemap trong bài này là công cụ cho team.
+**Tree tốt và tree xấu**
+Hai tree cho cùng một app giao đồ ăn. Tree xấu có ba lỗi đánh dấu: label theo team (Growth, Ops), hai item trùng ý (Support và Help), và sâu năm level mới tới Track. Lỗi thứ tư hay gặp là quá phẳng, cả trăm item nằm hết ở level 1. Tree tốt có năm item ở level 1 theo việc của user và sâu tối đa ba level. Các lỗi này là kinh nghiệm dạy, không phải kết quả nghiên cứu về tần suất lỗi của junior. Tree tốt vẫn chỉ là giả thuyết, card sort và tree test mới kiểm được.
 
-**Kiểm kê trước khi vẽ**
-Trước khi vẽ cây, bạn kiểm kê: mở sản phẩm thật, đi qua từng màn hình hoặc mục, và ghi mỗi mục một dòng gồm ID, cấp trong cây, tên màn hình, owner và loại nội dung. Nhiều hướng dẫn còn thêm URL, từ khoá và mô tả. Về độ sâu, một hướng dẫn nói hầu hết website nằm gọn trong hai cấp và chỉ thêm cấp ba khi còn quá nhiều trang con; một hướng dẫn khác nhắc rằng trang càng xa trang chủ thì càng khó tìm. Cột Owner là cột các hướng dẫn thường không có, nhưng ở bài này nó quan trọng nhất: khi cả một nhánh thuộc về một team, đó là dấu hiệu sơ đồ tổ chức.
+**Vẽ từ đâu**
+1. List: liệt kê màn hình và item có thật từ sản phẩm đang chạy.
+2. Group: gom những thứ cùng loại, không gom theo team. Tự hỏi user có coi hai thứ này là một group không.
+3. Label và number: đặt label theo việc của user, rồi đánh number theo level.
 
-| ID | Cấp | Màn hình | Owner | Loại |
-|---|---|---|---|---|
-| S01 | 1 | Orders | Operations | Danh sách |
-| S02 | 2 | Current | Operations | Danh sách |
-| S03 | 2 | Order detail | Operations | Chi tiết |
-| S04 | 3 | Track | Operations | Theo dõi |
-| S05 | 2 | Help Centre | Customer Service | Hỗ trợ |
-
-(Bảng trên là ví dụ minh họa cho một app giao đồ ăn.)
-
-**Ví dụ: Travel Buddy**
-Một sitemap do AI dựng từ kết quả card sort: bảy nhóm dưới một app (Onboarding, Dashboard, Discover, Plan / Trip, Connect, Journal / Memories, Profile & Settings). Hai nhóm đầu là lối vào và điểm quay về. Năm nhóm sau là content pillar. Giả thuyết rủi ro nhất là user có thể gộp Discover và Plan / Trip thành một nhóm (trên hình gốc được đánh dấu bằng đường cam).
+Sản phẩm mới chưa có màn hình thì lấy danh sách solution thay cho màn hình, rồi card sort trước, sau đó mới dựng sitemap.
 
 ---
 
@@ -109,7 +109,7 @@ Hãy chọn định dạng theo câu hỏi bạn cần trả lời: bạn đang 
 Card sort chỉ tốt khi bộ thẻ tốt. Thẻ lấy từ chính sitemap bạn vừa vẽ, mỗi thẻ là một nội dung hoặc màn hình có thật. Nhiều hướng dẫn nêu khoảng 30 đến 60 thẻ, và sort quá dài thì nhóm ở cuối phiên thường kém chất lượng hơn (đây là mức nhiều hướng dẫn thực hành nêu, không phải quy tắc cứng). Nhãn phải trung tính: người tham gia hay nhóm theo chữ trùng chứ không theo ý nghĩa, nên tránh các thẻ chứa cùng một cụm từ và tránh ngôn ngữ nội bộ của team. Ví dụ, hai thẻ “Hoàn tiền” và “Hoàn tiền đơn trễ” dễ bị gom chỉ vì cùng chữ “Hoàn tiền”. Giữ mọi thẻ cùng một định dạng, và nhờ một đồng nghiệp sort thử trước khi gửi cho người tham gia.
 
 **Đọc kết quả: agreement và divergence**
-Giả sử 15 người sort thẻ “đồ ăn của tôi bị trễ”: chín người xếp vào nhóm “Nó đang ở đâu”, bốn người vào “Hỗ trợ”, hai người vào “Đơn hàng”. Đây là số minh họa.
+Giả sử 15 người sort thẻ “đồ ăn của tôi bị trễ”: chín người xếp vào nhóm “Track order”, bốn người vào “Hỗ trợ”, hai người vào “Đơn hàng”. Đây là số minh họa.
 
 - **Agreement** là chỗ nhiều người cùng xếp một nhóm. Chín người đồng ý cho bạn một nhóm rõ, kèm tên nhóm họ đặt.
 - **Divergence** là chỗ một thẻ bị rải ra nhiều nhóm. Đây cũng là dữ liệu: khách muốn tìm thẻ đó từ nhiều chỗ, không phải khách sort sai.
@@ -122,7 +122,10 @@ Khi báo kết quả, hãy nói cỡ mẫu ngay câu đầu. Năm người là m
 Card sort cho một cấu trúc nháp, chưa phải cấu trúc cuối. Bạn chuẩn hoá tên nhóm (gộp các tên cùng nghĩa), đọc ma trận tương đồng (ô càng đậm thì càng nhiều người xếp hai thẻ chung nhóm), đặt tên các nhóm chính rồi vẽ cây nháp. Sau đó kiểm tra cây nháp với một nhóm người mới bằng tree test, đo tỉ lệ người tìm đúng chỗ; không dùng lại những người đã sort vì họ đã biết cấu trúc. Một case công khai (từ bài viết của một designer, không phải nghiên cứu có kiểm soát): ở Guggenheim, closed sort cho thấy người tham gia chỉ xếp khớp danh mục hiện có khoảng một nửa (52%); team viết lại nhãn, nhưng tree test sau đó không cải thiện, và tác giả cho là do nhóm người tham gia khác. Vì vậy kết quả card sort là một câu hỏi mới chứ chưa phải câu trả lời cuối.
 
 **Ví dụ: Travel Buddy**
-Một card sort do AI dựng từ Solution Pool, gồm năm nhóm: Discover (6 thẻ), Plan / Trip (7), Connect (5), Journal / Memories (5) và Settings / Account (3). Mỗi thẻ là một solution mang ID (D1, P3, C2…) nên truy ngược được nguồn. Giả thuyết cần test là user có gộp Discover và Plan / Trip thành một nhóm không (trên hình gốc được đánh dấu bằng đường cam). Đây là bản nháp của team, chưa phải kết quả của user. Open sort với user thật mới cho biết họ nhóm thế nào.
+Một card sort do AI dựng từ Solution Pool, gồm năm nhóm: Discover (6 thẻ), Plan / Trip (7), Connect (5), Journal / Memories (5) và Settings / Account (3). Mỗi thẻ là một solution mang ID (D1, P3, C2…) nên truy ngược được nguồn. Sản phẩm mới chưa có sitemap thì thẻ lấy từ danh sách solution, như ví dụ này. Khi đó bạn card sort trước, rồi mới dựng sitemap. Giả thuyết cần test là user có gộp Discover và Plan / Trip thành một nhóm không (trên hình gốc được đánh dấu bằng đường cam). Đây là bản nháp của team, chưa phải kết quả của user. Open sort với user thật mới cho biết họ nhóm thế nào.
+
+**Ví dụ: Sitemap template**
+Một sitemap template trên Figma (Product Design Template, nguồn: https://www.figma.com/board/5ohfPUORiHCC1dlXbJGvdy/Product-Design-Template?node-id=124-2519 `[to confirm giấy phép dùng lại]`). Box đen là Landing / Homepage (level 0), hàng vàng đậm là level 1, nhánh Account dài nhất. Template dùng màu và viền để phân loại box (Main Page, Sub Page, Authenticated Page, Functional Page, Decision), bảng Keys ghi rõ từng loại. Học viên nhìn hình dạng của tree, không cần đọc từng chữ.
 
 **Ví dụ: ReferPlus 2019**
 Một bài card sort làm trực tiếp trên whiteboard cho một sản phẩm có hai nhóm user là recruiter và headhunter. Đầu ra là cấu trúc navigation và sitemap. Phương pháp tốt, nhưng người tham gia là team nội bộ nên kết quả chỉ phản ánh giả định của team. Để kết quả dựa trên bằng chứng từ người dùng, cần chạy lại cùng bài sort với recruiter và headhunter thật, rồi tree test.
