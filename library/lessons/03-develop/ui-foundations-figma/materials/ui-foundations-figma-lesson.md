@@ -11,7 +11,7 @@ date: 2026-11-24
 draft: true
 slides: "https://claude.ai/artifact/LGLDrbqwhnSiXAHq955s1F"
 source: adapted-from-private-session
-previous-session: "UI Fundamentals. Output: chosen-concept.png, decision sheet và token set."
+previous-session: "UI Fundamentals. Output: chosen-concept.png (concept thô, chưa làm sạch), decision sheet và token set (rút ra từ bài vẽ lại một màn hình tham chiếu với theme của học viên)."
 next-session: "Design System. Dùng lại variables và component của buổi này, thêm quy tắc đặt tên theo atomic."
 programs: [ui-ux-fundamentals:06b]
 ---
@@ -20,7 +20,7 @@ programs: [ui-ux-fundamentals:06b]
 
 Một file Figma chạy được không bắt đầu từ màn hình đẹp. Nó bắt đầu từ ba thứ mà người khác nhìn vào là hiểu: màu và khoảng cách đến từ đâu, layout co giãn theo luật nào, và phần tử lặp lại được dựng một lần hay chép nhiều lần.
 
-Buổi này là buổi dựng. Học viên đã có concept, decision sheet và token set từ buổi UI Fundamentals, nên không dạy lại vì sao chọn giá trị nào. Buổi chỉ chuyển các giá trị đó thành variables, dựng màn hình bằng auto layout, biến phần tử lặp lại thành component, và cho cùng một component chạy ở hai kích thước màn hình bằng mode.
+Buổi này là buổi dựng. Học viên đã có concept thô, decision sheet và token set từ buổi UI Fundamentals, nên không dạy lại vì sao chọn giá trị nào. Việc làm sạch concept là phần làm thêm khi dựng màn hình ở Nhiệm vụ 2: nếu còn thời gian, học viên sửa layer đầu tiên không ổn ghi trong decision sheet. Lịch của buổi giữ nguyên, nên phần này không được ưu tiên hơn việc dựng. Buổi chỉ chuyển các giá trị đó thành variables, dựng màn hình bằng auto layout, biến phần tử lặp lại thành component, và cho cùng một component chạy ở hai kích thước màn hình bằng mode.
 
 Mỗi nhiệm vụ mở bằng 4 đến 5 phút sửa lỗi trên một file mẫu "xấu", rồi học viên làm trên concept của học viên. File mẫu chứa sẵn các lỗi người mới hay gặp, nên lỗi được thấy trước khi được giải thích.
 
@@ -53,7 +53,7 @@ File có pages, tên layer và cấu trúc rõ. Màu và spacing trong file lấ
 
 - Figma gói Pro của học viên (cần cho nhiều mode ở Nhiệm vụ 4, xem mục Limitations).
 - File của học viên, đã dọn theo guide ở mục Pre-Class Preparation.
-- Ba thứ từ buổi UI Fundamentals: `chosen-concept.png`, decision sheet, token set.
+- Ba thứ từ buổi UI Fundamentals: `chosen-concept.png` (thô, chưa làm sạch), decision sheet, token set (từ bài vẽ lại màn hình tham chiếu).
 - File mẫu "xấu" trong Figma, học viên nhân bản về tài khoản của học viên. `[to confirm]` Link và quyền chia sẻ (xem, nhân bản); file hiện nằm ở bản nháp của người hướng dẫn.
 - Sáu sơ đồ trong `assets/diagrams/`, ảnh `assets/bad-file-sample-screen.png` và tám ảnh chụp giao diện Figma của người hướng dẫn trong `assets/screens/` (panel Variables, Styles, Text styles, menu thêm style, panel Auto layout, component set Button, Main và Instance, property của TextField).
 
@@ -297,7 +297,7 @@ Học viên làm ngay từ đầu trên file của học viên, không có phầ
 **Task.**
 1. Học viên mở file và tự trả lời ba câu của phép thử: đâu là màn hình đang làm, đâu là nơi chứa component, đâu là bản đã chốt.
 2. Người hướng dẫn quét layers panel và page list, ghi ra các chỗ chưa rõ.
-3. Chốt concept sẽ dựng: mở `chosen-concept.png` cạnh token set.
+3. Chốt concept sẽ dựng: mở `chosen-concept.png` cạnh token set, và ghi layer đầu tiên không ổn của concept (theo decision sheet) để sửa khi dựng, không sửa trước.
 
 **Watch-fors.**
 - Concept là ảnh thô, chưa có chữ thật: dựng với nội dung giữ chỗ và ghi lại.

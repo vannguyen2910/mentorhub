@@ -16,7 +16,7 @@ last_synced: 2026-11-24
 | Program | Private training |
 | Track / session | Buổi dựng trên Figma, 90 phút, một học viên làm trên file của mình |
 | Stage | Develop |
-| Prior session | UI Fundamentals. Output: chosen-concept.png, decision sheet, token set |
+| Prior session | UI Fundamentals. Output: chosen-concept.png (concept thô, chưa làm sạch), decision sheet và token set (rút ra từ bài vẽ lại một màn hình tham chiếu với theme của học viên). |
 | Next session | Design System |
 | Running example | File mẫu "xấu" (màn hình "Lịch hẹn của tôi" với 8 lỗi) ở đầu mỗi nhiệm vụ; concept của học viên ở phần còn lại |
 
@@ -149,7 +149,7 @@ last_synced: 2026-11-24
   > Bạn tìm giúp mình ba thứ trong file của bạn: màn hình đang làm, nơi chứa component và bản đã chốt.
   - Mười phút, trên file bạn đã dọn trước buổi
   - Mình quét layers panel và danh sách page để xem còn tên mặc định hay frame nháp nằm sai chỗ
-  - Concept sẽ dựng là chosen-concept.png đặt cạnh token set của buổi UI Fundamentals
+  - Concept sẽ dựng là chosen-concept.png (thô, chưa làm sạch) đặt cạnh token set của buổi UI Fundamentals. Layer đầu tiên không ổn trong decision sheet được sửa khi dựng màn hình nếu còn thời gian, và không làm lệch lịch buổi
   - Concept còn thô, chưa có chữ thật, thì dựng với nội dung giữ chỗ và ghi lại
   - File chưa dọn xong thì dọn nhanh các lỗi lớn nhất, phần còn lại ghi thành homework
   > Concept nào bạn dựng hôm nay, và token set của nó nằm ở đâu?

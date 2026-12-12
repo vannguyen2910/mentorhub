@@ -33,7 +33,7 @@ Cách dạy: học viên làm ngay từ đầu, không có phần demo trước.
 Success check: file có pages, tên layer và cấu trúc rõ; màu và spacing trong file lấy từ variables; một component set chạy được ở ít nhất hai kích thước màn hình.
 
 ## Key decisions
-- Thứ tự: học sau UI Fundamentals. Màn hình để dựng là concept học viên đã chọn ở buổi đó, kèm decision sheet và token set. Học viên chưa có màn hình sau bài Information Architecture, nên concept này là màn hình đầu tiên của họ.
+- Thứ tự: học sau UI Fundamentals. Màn hình để dựng là concept thô học viên đã chọn ở buổi đó, kèm decision sheet và token set; concept được làm sạch khi dựng. Học viên chưa có màn hình sau bài Information Architecture, nên concept này là màn hình đầu tiên của họ.
 - Ví dụ chạy: concept đã chọn ở UI Fundamentals, không dùng case mẫu.
 - AI: không có trong buổi này (theo coaching plan, đây là buổi thuần kỹ thuật). Mục AI in Practice của lesson vẫn bắt buộc theo LP-4, nên cần quyết định cách viết (xem câu hỏi mở 3).
 - Variables đứng trước auto layout (chốt 2026-11-24): Nhiệm vụ 2 gắn padding và gap vào variables nên cần variables có trước. Thu còn 15 phút và chưa dạy modes. Modes chuyển sang Nhiệm vụ 4 vì chỉ cần cho breakpoint. Phương án không chọn: auto layout và component trước, variables làm bước refactor sau. Chưa thử với học viên thật.
