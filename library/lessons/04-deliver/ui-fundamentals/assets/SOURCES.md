@@ -65,3 +65,57 @@ Chưa có: stimulus set, ảnh bìa, hai mẫu chữ cho slide contrast.
 |---|---|---|---|
 | `cover/pexels-4792351-original.jpg` | Pexels, ảnh 4792351 ("Faceless person demonstrating empty screen on smartphone") | Pexels License (dùng miễn phí, được chỉnh sửa, không cần ghi nguồn) | Ảnh gốc, chưa chỉnh |
 | `cover/cover-phone-in-hand.jpg` | Ghép từ ảnh trên và `tracking-screen/tracking-0-original@2x.png` | Như trên | Màn hình theo dõi đơn hàng được ghép vào màn hình điện thoại, cắt theo khung bìa. Dùng trên slide bìa của deck |
+
+## Ảnh thật, đợt 1 (2026-12-09)
+
+Bậc: `công khai` = giấy phép mở, được commit và lên site. Ảnh chụp từ trang ví dụ của GOV.UK là ảnh render của component thật (HTML của chính design system), chụp bằng Chrome headless ở tỉ lệ 2x.
+
+**Lưu ý GOV.UK:** nội dung site GOV.UK Design System dùng Open Government Licence v3.0 (ghi ở chân trang), nhưng logo vương miện và phông GDS Transport thường nằm ngoài giấy phép. Các ảnh dưới đây chỉ chụp phần component, không có logo. Phông GDS Transport vẫn hiện trong ảnh: **cần xác nhận trước khi đưa lên site công khai**. Hai ảnh pattern thẻ thanh toán lấy từ repo `alphagov/govuk-design-system` (MIT cho code, nội dung chưa kiểm riêng) và có logo các hãng thẻ.
+
+| File | Nguồn | Giấy phép | Bậc | Slide dự kiến, câu hỏi chẩn đoán |
+|---|---|---|---|---|
+| `real-layer-1-space/govuk-radios-default.png` | design-system.service.gov.uk/components/radios/default | OGL v3.0 (xem lưu ý) | công khai, chờ xác nhận | Proximity / Common region: nhóm radio dùng khoảng cách và fieldset, không dùng đường kẻ. "Phần nào báo cho bạn đây là một nhóm?" |
+| `real-layer-1-space/8pt-grid-sizes.png` | Ảnh Winnie gửi, nguồn gốc [to confirm] | [to confirm] | chờ xác nhận | Thang 8pt. Ảnh có hai ô cùng ghi 128 pt, không có 112 pt |
+| `real-layer-1-space/figma-spacing-tokens.png` | Ảnh chụp variable Figma do Winnie gửi | [to confirm] | chờ xác nhận | Spacing token. `spacing-1,75` đang là 12, đúng theo quy tắc là 14 [to confirm] |
+| `real-layer-1-space/figma-radius-tokens.png` | Ảnh chụp variable Figma do Winnie gửi | [to confirm] | chờ xác nhận | Radius token |
+| `real-layer-4-colour/govuk-error-summary-default.png` | .../components/error-summary/default | OGL v3.0 | công khai, chờ xác nhận | Colour: lỗi có tiêu đề, chữ và viền, không chỉ màu. "Bỏ màu đi thì còn nhận ra lỗi không?" |
+| `real-layer-4-colour/govuk-text-input-error.png` | .../components/text-input/error | OGL v3.0 | công khai, chờ xác nhận | Colour (desaturate test): ô lỗi có viền đậm và thông báo chữ |
+| `real-layer-5-components/govuk-button-default.png` | .../components/button/default | OGL v3.0 | công khai, chờ xác nhận | Component: một button thật, hỏi "quyết định nào đã nằm sẵn trong nó" |
+| `real-layer-5-components/govuk-date-input-default.png` | .../components/date-input/default | OGL v3.0 | công khai, chờ xác nhận | Component và Jakob's Law: ba ô riêng, không có bộ chọn lịch. Đối chiếu bài blog GOV.UK về `type="number"` (research mục 7) |
+| `real-layer-5-components/govuk-date-input-error.png` | .../components/date-input/error | OGL v3.0 | công khai, chờ xác nhận | Hierarchy và Colour: thanh đỏ bên trái, nhãn, thông báo lỗi, ô |
+| `real-layer-5-components/govuk-character-count-default.png` | .../components/character-count/default | OGL v3.0 | công khai, chờ xác nhận | Component: trạng thái ngoài default |
+| `real-layer-5-components/govuk-enter-card-details.jpg` | github.com/alphagov/govuk-design-system, `src/patterns/payment-card-details/enter-card-details.jpg` | Repo MIT, nội dung chưa kiểm | công khai, chờ xác nhận | Layer 1: form thanh toán thật, nhóm theo nhãn và khoảng cách. Có logo các hãng thẻ |
+| `real-layer-5-components/govuk-card-security-code.jpg` | cùng repo, `card-security-code.jpg` | như trên | công khai, chờ xác nhận | như trên |
+| `real-context/wm-smartphone-use.jpg` | Wikimedia Commons, "Smartphone Use.jpg", tác giả Océanos y dados | CC0 | công khai | Bàn tay thật trên màn hình thật: dùng cho Frame hoặc Layer 5 (vùng chạm) |
+| `real-context/wm-cellphone-unsplash.jpg` | Wikimedia Commons, "Cellphone (Unsplash).jpg", Rodion Kutsaev | CC0 | công khai | Ảnh người dùng điện thoại, dùng làm nền hoặc ảnh bìa phụ |
+| `real-context/wm-hand-blank-screen.jpg` | Wikimedia Commons, "Hand holding smartphone with blank white screen.jpg", Santeri Viinamäki | CC BY-SA 4.0 (phải ghi nguồn trên slide) | công khai | Khung để ghép màn hình thật vào |
+
+Đã tải rồi bỏ: hai ảnh chụp cả trang type scale và spacing của GOV.UK (dính banner cookie và logo vương miện). Thang chữ và spacing sẽ dựng lại thành diagram riêng từ số liệu trong `research/ui-fundamentals-research.md` mục 2 và 4. Ảnh "người ngồi ngoài nắng" của Commons là app camera, màn hình tối, không minh hoạ được độ chói.
+
+### Còn thiếu sau đợt 1
+- Layer 2 (Hierarchy) và Layer 3 (Type): chưa có ảnh thật. Cần màn hình tracking của app thật (bậc dạy trực tiếp, bạn tự chụp) và thang chữ của GOV.UK hoặc Carbon dựng thành diagram.
+- Carbon, USWDS, Pexels: chưa lấy (cần tìm URL và kiểm giấy phép từng ảnh).
+- Ảnh người dùng ngoài nắng thật sự (độ chói làm mất contrast): chưa có ảnh phù hợp.
+
+## Diagram và system map (2026-12-09)
+
+Dựng bằng skill `diagram-design`, skin mặc định (giống các diagram của bài UI Foundations: Figma). Nhãn tiếng Việt, thuật ngữ giữ tiếng Anh. Mỗi file qua `self_check.py` và `verify_geometry.py` (0 lỗi) và được xem lại bằng ảnh render. Số liệu lấy từ `research/ui-fundamentals-research.md`.
+
+| File | Loại | Dùng cho | Nguồn số liệu |
+|---|---|---|---|
+| `diagrams/decision-stack.html` | Layer stack | Slide The Decision Stack: 5 layer, câu hỏi, nguyên tắc đứng sau (Layer 3 ghi rõ "không có luật, chỉ quy ước") | Lesson, research mục 4 |
+| `diagrams/contrast-flowchart.html` | Flowchart | Layer 4, slide One rule and a tool: cây quyết định 3:1 hay 4,5:1, kèm số WebAIM 83,9% | WCAG 2.2 SC 1.4.3 và 1.4.11, WebAIM Million 2026 (research mục 5) |
+| `diagrams/series-map.html` | Process | Slide Frame hoặc The one thing: vị trí bài trong chuỗi, hai output và đầu vào của task Figma đầu tiên | Lesson (Overview, Where it sits in the series) |
+
+Chưa dựng: Tesler (ví dụ GOV.UK date input), anatomy và 8 trạng thái của một component thật, swimlane practice. Chưa đưa vào outline hay deck.
+
+## Screenshot Grab (2026-12-11)
+
+| File | Nguồn | Giấy phép | Dùng cho |
+|---|---|---|---|
+| `real-grab/delivery-options.png` | Screenshot app Grab do Winnie chụp, 23 Nov 2026, đã cắt | Giao diện của Grab, dùng minh hoạ khi dạy [to confirm] | Slide grab-space, grab-colour |
+| `real-grab/order-confirmed.png` | Screenshot app Grab do Winnie chụp, 23 Nov 2026, đã cắt | Giao diện của Grab, dùng minh hoạ khi dạy [to confirm] | Slide grab-hierarchy |
+| `real-grab/driver-arriving.png` | Screenshot app Grab do Winnie chụp, 23 Nov 2026, đã cắt | Giao diện của Grab, dùng minh hoạ khi dạy [to confirm] | Slide grab-hierarchy |
+| `real-grab/order-summary.png` | Screenshot app Grab do Winnie chụp, 23 Nov 2026, đã cắt | Giao diện của Grab, dùng minh hoạ khi dạy [to confirm] | Slide grab-type |
+| `real-grab/offers.png` | Screenshot app Grab do Winnie chụp, 23 Nov 2026, đã cắt | Giao diện của Grab, dùng minh hoạ khi dạy [to confirm] | Slide grab-colour |
+| `real-grab/item-options.png` | Screenshot app Grab do Winnie chụp, 23 Nov 2026, đã cắt | Giao diện của Grab, dùng minh hoạ khi dạy [to confirm] | Slide grab-component |

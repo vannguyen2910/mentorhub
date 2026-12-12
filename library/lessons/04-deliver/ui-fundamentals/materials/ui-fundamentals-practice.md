@@ -9,7 +9,7 @@ draft: true
 
 ## Goal
 
-Bạn chọn một trong các concept của chính mình cho một bước trong process map, và nói được vì sao bằng một lý do không có chữ "trông". Sau buổi này bạn có một decision sheet ghi lý do từng quyết định và một token set rút ra từ concept đã chọn. Cả hai là đầu vào cho buổi dựng trong Figma.
+Bạn chọn một trong các concept của chính mình cho một bước trong process map, và nói được vì sao bằng một lý do không có chữ "trông". Sau buổi này bạn có một decision sheet ghi lý do từng quyết định, và ở bài tập về nhà bạn vẽ lại một màn hình thật với theme của product để có một token set. Cả hai là đầu vào cho buổi dựng trong Figma.
 
 ## Before you start
 
@@ -63,38 +63,37 @@ Phần này làm trong buổi học, 16 phút.
 
 ## Homework
 
-### Step 5 · Hoàn thiện decision sheet · 20 phút · YOU
+Bài tập về nhà: vẽ lại một màn hình thật với theme của product bạn, để học cách người ta sắp xếp bố cục và áp dụng UI. Bản vẽ lại chỉ để học, không dùng nguyên cho product thật và không đăng công khai, trừ khi nguồn là design system mở có giấy phép và bạn đã ghi nguồn.
 
-- Mỗi trong năm layer có một dòng với lý do chịu được câu hỏi "says who?".
-- **File:** `decision-sheet.md`
+### Step 5 · Chọn màn hình tham chiếu · 20 phút · YOU
 
-### Step 6 · Tinh chỉnh concept đã chọn · 40 phút · YOU
+- Chọn một màn hình thật cùng loại tác vụ với product của bạn, không nhất thiết cùng ngành. Ví dụ product có màn hình theo dõi thì chọn màn hình theo dõi của một app khác.
+- Chụp ảnh, ghi nguồn, rồi viết một câu: màn hình này làm công việc gì cho người dùng.
+- **File:** `reference.png` và `reference-notes.md`
 
-- Làm thành một màn hình sạch, chỉ ở trạng thái default.
-- Sửa layer đầu tiên không ổn, và chỉ sửa đúng chỗ đó.
-- Không thêm màn hình thứ hai và không thêm state khác.
-- **File:** `chosen-concept.png`
+### Step 6 · Đo bản gốc bằng năm layer · 40 phút · YOU
 
-### Step 7 · Viết token set · 30 phút · YOU
+- Chỉ đo, chưa vẽ. Mỗi layer một dòng, có số thật.
+- Space: các gap đo được, và gap nào không nằm trên thang chia. Hierarchy: phần tử primary và cách nó nổi lên. Type: số cỡ chữ và số weight. Colour: mỗi màu làm vai trò gì, contrast của chữ phụ. Component: những component nào là component có sẵn.
+- **File:** `reference-audit.md`
 
-- Liệt kê spacing, cỡ chữ và role màu mà concept thật sự dùng.
+### Step 7 · Vẽ lại với theme của bạn · 60 phút · YOU
+
+- Giữ cấu trúc nhóm và thứ bậc của bản gốc. Thay token bằng token của product bạn: màu theo role, font, thang spacing.
 - Mọi giá trị spacing nằm trên thang 8. Chữ dùng tối đa ba cỡ và hai weight. Mỗi màu có một role.
-- Ghi ít nhất một thứ vẫn chưa được định nghĩa.
-- Dùng `assets/layer-4-colour/token-audit-template.svg` làm bố cục.
-- **File:** `token-set.md`
+- Viết token của theme ra thành một bảng, và ghi ít nhất một thứ vẫn chưa được định nghĩa. Dùng `assets/layer-4-colour/token-audit-template.svg` làm bố cục.
+- **File:** `redrawn-screen.png` và `theme-tokens.md`
 
-### Step 8 · Chạy 5 layer lên một component · 20 phút · YOU
+### Step 8 · Ba chỗ theme buộc bạn đổi quyết định · 20 phút · YOU
 
-- Dùng component bạn mang từ thư viện công khai.
-- Ghi layer nào không resolve, rồi viết một câu hỏi bạn sẽ hỏi team về nó. Câu hỏi để hỏi, không để kết tội: "Mình chạy component này qua năm check và layer X chưa resolve với mình. Anh chị giải thích giúp mình lý do được không?"
-- **File:** `component-question.md`
+- Tìm ba chỗ mà theme của bạn khiến bạn phải làm khác bản gốc. Ví dụ màu brand không đạt contrast ở chỗ bản gốc dùng xám, hoặc font của bạn rộng hơn nên dòng bị ngắt khác đi.
+- Mỗi chỗ ghi: bản gốc làm gì, bạn đổi gì, thuộc layer nào, và vì sao.
+- **File:** `theme-changes.md`
 
-### Step 9 · Nhờ AI đánh giá, rồi kiểm tra · 20 phút · AI soạn nháp, bạn kiểm tra · tuỳ chọn
+### Step 9 · Hai câu nói với developer · 10 phút · YOU
 
-- **AI soạn nháp:** đánh giá concept theo năm layer, theo đúng thứ tự, với mỗi layer nêu quyết định đã đưa ra, nó có đứng vững không và câu nói với developer.
-- **Bạn kiểm tra:** lấy một nhận định về contrast mà AI đưa ra và đo lại bằng một contrast checker. Ghi AI đúng hay sai.
-- AI thường khẳng định một cặp màu đạt AA khi thực tế không đạt, với cùng giọng chắc chắn như mọi câu khác. Phần nào đo được thì đo, phần nào không đo được thì tin chậm hơn giọng của công cụ.
-- **File:** `ai-check.md`
+- Chọn hai layer mà bản gốc làm tốt nhất và viết cho mỗi layer một câu nói với developer. Câu nêu ràng buộc hoặc chi phí, không dùng chữ "trông".
+- **File:** thêm vào cuối `reference-audit.md`
 
 ## Decision sheet
 
@@ -110,20 +109,21 @@ Mỗi dòng ghi một quyết định.
 
 ## Output
 
-- `decision-sheet.md`
-- `chosen-concept.png`
-- `token-set.md`
-- `component-question.md`
-- `ai-check.md` (tuỳ chọn)
+- `decision-sheet.md` (làm trong buổi học)
+- `reference.png` và `reference-notes.md`
+- `reference-audit.md`
+- `redrawn-screen.png` và `theme-tokens.md`
+- `theme-changes.md`
 
 ## Self-check
 
 - [ ] Decision sheet có đủ năm dòng, và mỗi dòng có một lý do không dùng chữ "trông".
 - [ ] Mỗi concept còn lại có một dòng vì sao thua, theo layer.
-- [ ] Mọi giá trị spacing trong token set nằm trên thang 8.
-- [ ] Token set ghi ít nhất một thứ chưa được định nghĩa.
-- [ ] Concept đã chọn qua được bài thử blur: có một thứ vẫn nổi lên khi bị làm mờ.
-- [ ] Câu hỏi về component ở dạng hỏi, không phải kết luận.
+- [ ] Bảng đo bản gốc có số thật ở mỗi layer, không có dòng nào chỉ là nhận xét chung.
+- [ ] Mọi giá trị spacing trong bản vẽ lại nằm trên thang 8.
+- [ ] Token của theme ghi ít nhất một thứ chưa được định nghĩa, và chữ phụ đạt contrast 4,5:1.
+- [ ] Có đủ ba chỗ theme buộc bạn đổi quyết định, mỗi chỗ gắn với một layer.
+- [ ] Hai câu nói với developer không chứa chữ "trông".
 
 ## If you get stuck
 

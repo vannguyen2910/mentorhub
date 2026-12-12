@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài này nằm ở đâu trong chuỗi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;   /* white-smoke */
+      --color-ink:     #2d3142;   /* jet-black */
+      --color-muted:   #4f5d75;   /* blue-slate */
+      --color-accent:  #bf4520;   /* burnt-tangerine */
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1200px; width: 100%; }
+    /* The SVG holds its readable width (min-width == the viewBox width, so the
+       type ramp is never silently scaled down). This wrapper lets a narrow
+       screen scroll the diagram instead of the whole page. */
+    .diagram-container { width: 100%; overflow-x: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; min-width: 960px; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Process · UI Fundamentals · Vị trí trong chuỗi</p>
+    <h1>Từ sitemap đến Figma: bài này chọn và ghi lại quyết định</h1>
+
+    <!-- Replace series-map with a unique slug for this diagram before export. -->
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="series-map-title series-map-desc">
+        <title id="series-map-title">Từ sitemap đến Figma: bài này chọn và ghi lại quyết định</title>
+        <desc id="series-map-desc">Chuỗi từ Information Architecture qua UI Fundamentals đến UI Foundations trong Figma, với hai output của bài này: decision sheet và token set.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+
+          <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
+          <!--
+          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
+          </pattern>
+          -->
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+        <!-- <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/> -->
+
+        <path d="M154 260 H194" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M334 260 H380" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M570 260 H650" fill="none" stroke="#bf4520" stroke-width="1.5" marker-end="url(#arrow-accent)"/>
+<path d="M475 230 V148 Q475 140 483 140 H650" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M745 290 V360" fill="none" stroke="#4f5d75" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="584.0" y="237" width="52" height="16" fill="#f5f5f5"/><text x="610" y="249" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.1em">RÚT RA</text>
+<rect x="538.0" y="117" width="56" height="16" fill="#f5f5f5"/><text x="566" y="129" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.1em">GHI LẠI</text>
+<rect x="755.0" y="309" width="48" height="16" fill="#f5f5f5"/><text x="779" y="321" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.1em">TASK 1</text>
+<rect x="24" y="230" width="130" height="60" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1"/><text x="89.0" y="256" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142" >Information</text><text x="89.0" y="274" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#5a6580" >sitemap, process map</text>
+<rect x="194" y="230" width="140" height="60" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1"/><text x="264.0" y="256" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142" >Concept</text><text x="264.0" y="274" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#5a6580" >2–3 concept, 1 bước</text>
+<rect x="380" y="230" width="190" height="60" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5"/><text x="475.0" y="256" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142" >UI Fundamentals</text><text x="475.0" y="274" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#5a6580" >5 layer, chọn và nói lý do</text>
+<rect x="650" y="110" width="190" height="60" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1"/><text x="745.0" y="136" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142" >Decision sheet</text><text x="745.0" y="154" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#5a6580" >chọn gì, vì sao, theo layer</text>
+<rect x="650" y="230" width="190" height="60" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1"/><text x="745.0" y="256" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142" >Token set</text><text x="745.0" y="274" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#5a6580" >spacing, type, colour role</text>
+<rect x="650" y="360" width="190" height="60" rx="6" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1"/><text x="745.0" y="386" text-anchor="middle" font-family="Geist, sans-serif" font-size="14" font-weight="600" fill="#2d3142" >UI Foundations</text><text x="745.0" y="404" text-anchor="middle" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#5a6580" >Figma: variables, component</text>
+<text x="732" y="322" text-anchor="end" font-family="Instrument Serif, serif" font-size="14" font-weight="400" fill="#4f5d75" font-style="italic">Token set là input của task đầu tiên bên Figma.</text>
+<text x="24" y="214" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#4f5d75" letter-spacing="0.14em">BÀI TRƯỚC</text>
+<text x="194" y="214" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#4f5d75" letter-spacing="0.14em">ĐÃ VẼ SẴN</text>
+<text x="380" y="214" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#bf4520" letter-spacing="0.14em">BÀI NÀY</text>
+<text x="650" y="96" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#4f5d75" letter-spacing="0.14em">HAI OUTPUT RA KHỎI PHÒNG</text>
+<text x="650" y="350" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#4f5d75" letter-spacing="0.14em">BÀI SAU</text>
+<rect x="24" y="450" width="16" height="12" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1.5"/><text x="48" y="459" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#4f5d75" letter-spacing="0.1em">BÀI ĐANG DẠY</text>
+<rect x="200" y="450" width="16" height="12" rx="2" fill="#f5f5f5" stroke="#4f5d75" stroke-width="1"/><text x="224" y="459" text-anchor="start" font-family="Geist Mono, monospace" font-size="10" font-weight="400" fill="#4f5d75" letter-spacing="0.1em">BƯỚC HOẶC OUTPUT</text>
+
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

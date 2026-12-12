@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>UI Fundamentals · Bản mẫu restyle (6 slide)</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Syne:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#e9e6ee;font-family:Inter,Arial,sans-serif;padding:32px}
+.item{margin:0 auto 48px;width:960px}
+.tag{font:500 14px 'JetBrains Mono',monospace;color:#3d3552;margin-bottom:8px}
+.frame{width:960px;height:540px;overflow:hidden;position:relative;box-shadow:0 0 0 1px #00000022}
+.s{width:1920px;height:1080px;position:relative;transform:scale(.5);transform-origin:0 0;overflow:hidden;display:flex;flex-direction:column;padding:96px;background:#fff;color:#1a1325}
+.notes{background:#fff;border:1px solid #00000022;padding:16px 20px;font-size:14px;line-height:1.6;color:#3d3552;white-space:pre-wrap}
+.k{font:500 24px 'JetBrains Mono',monospace;letter-spacing:1px;color:#1a1325;margin-bottom:20px}
+.t{font:600 72px/1.2 'Be Vietnam Pro',sans-serif;letter-spacing:-1.4px}
+.t span{color:#6b3fee}
+.card{position:absolute;top:290px;width:848px;height:560px;display:flex;flex-direction:column;gap:18px;padding:36px 56px;border:2px solid #1a1325;border-radius:22px;background:#fff}
+.row{display:flex;flex-direction:column;gap:4px;padding:14px 0 0;border-top:2px solid #00000026}
+.row b{font:500 28px/1.4 Inter;color:#1a1325}.row i{font:400 24px/1.4 Inter;color:#3d3552;font-style:normal}
+</style></head><body>
+
+<div class="item"><div class="tag">1 · BÌA (khuôn Bìa)</div><div class="frame"><section class="s" style="padding:0;flex-direction:row">
+<div style="flex:1.1;padding:96px;display:flex;flex-direction:column;justify-content:space-between">
+<p style="font:400 24px 'JetBrains Mono';letter-spacing:1px">2026 · Winnie Nguyen</p>
+<div><p style="font:500 28px 'JetBrains Mono';color:#7c7488;margin-bottom:24px">Deliver</p>
+<h1 style="font:700 132px/1.02 'Be Vietnam Pro';letter-spacing:-4px">UI<br><span style="color:#6b3fee">Fundamentals</span></h1>
+<p style="font:400 34px/1.5 Inter;color:#3d3552;margin-top:32px;width:760px">Cách nhìn một màn hình để biết nó đúng hay sai, và nói được vì sao.</p></div></div>
+<div style="flex:1;background:#ddd7e6;display:flex;align-items:center;justify-content:center;font:24px 'JetBrains Mono';color:#3d3552">[ảnh bìa hiện có, giữ nguyên]</div>
+</section></div><div class="notes">- Hôm nay mình không dạy cách làm màn hình đẹp hơn.
+
+- Cái mình muốn các bạn mang về là một thứ tự nhìn cố định. Có thứ tự này, lúc phải chọn giữa hai phương án, bạn nói được lý do thay vì nói “nhìn ổn hơn”.
+
+- Phụ đề của bài sẽ được giải thích ở cuối buổi. Màn hình trên ảnh bìa là màn hình theo dõi đơn hàng. Lát nữa chúng ta sẽ quay lại đúng màn hình này.</div></div>
+
+<div class="item"><div class="tag">2 · DIAGRAM / khung tư duy (Khung viền + hai cột)</div><div class="frame"><section class="s">
+<p class="k">Khung tư duy</p><h2 class="t">Làm ra đã dễ, <span>đánh giá thì sao?</span></h2>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:center"><div style="display:flex;gap:64px">
+<div style="flex:1;display:flex;flex-direction:column;gap:20px"><h3 style="font:600 44px/1.32 'Be Vietnam Pro'">Gulf of Execution</h3><p style="font:400 28px/1.5 Inter;color:#3d3552">Bạn muốn làm một việc, và công cụ cho phép làm được.</p><div style="height:300px;border:2px solid #1a1325;border-radius:22px;display:flex;align-items:center;justify-content:center;font:24px 'JetBrains Mono';color:#3d3552">[sơ đồ khoảng cách ngắn]</div></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px"><h3 style="font:600 44px/1.32 'Be Vietnam Pro'">Gulf of Evaluation</h3><p style="font:400 28px/1.5 Inter;color:#3d3552">Bạn nhìn màn hình, và hiểu nó đang nói gì, đúng hay sai.</p><div style="height:300px;border:2px solid #1a1325;border-radius:22px;display:flex;align-items:center;justify-content:center;font:24px 'JetBrains Mono';color:#3d3552">[sơ đồ khoảng cách dài]</div></div>
+</div></div></section></div><div class="notes">- Lúc đầu buổi, bạn và mình đều chọn concept theo cảm giác. Chuyện này ngày càng dễ xảy ra, và lý do nằm ở hai khoảng cách của Norman.
+
+1. Gulf of Execution
+
+- Là khoảng cách giữa điều bạn muốn làm và việc làm được nó. Ngày trước, muốn ra một màn hình phải biết dùng công cụ, mất thời gian, nên junior khó làm ra sản phẩm như senior.
+
+2. Gulf of Evaluation
+
+- Là khoảng cách giữa điều màn hình hiện ra và việc hiểu nó có đúng không. Khoảng cách này chưa ai thu hẹp giúp mình.
+
+- Bây giờ một câu lệnh cũng đủ ra màn hình trông ổn, spacing đều, màu đẹp. Ví dụ [to confirm]: nhận ba phương án màn hình thanh toán trong năm phút, rồi mất cả buổi chiều vẫn chưa nói được vì sao chọn cái nào.
+
+Câu hỏi cho lớp: lần gần nhất bạn chọn giữa hai phương án, bạn dựa vào điều gì?</div></div>
+
+<div class="item"><div class="tag">3 · SECTION DIVIDER (khuôn divider.html: Syne 255px ghim góc, tiêu đề 88px, dòng phụ mono)</div><div class="frame"><section class="s" style="background:#f5d028;align-items:center;justify-content:center;gap:36px">
+<p style="position:absolute;top:52px;left:72px;width:700px;font:800 255px/1 Syne;letter-spacing:-10.2px">02</p>
+<h2 style="width:1500px;font:600 88px/1.2 'Be Vietnam Pro';letter-spacing:-1.8px;text-align:center">Hierarchy<br><span style="color:#4a24c4">cái gì được đọc đầu tiên?</span></h2>
+<p style="font:400 24px 'JetBrains Mono';letter-spacing:1.9px;color:#3d3552;text-align:center">Layer 02 · Thứ tự đọc trên một màn hình</p>
+</section></div><div class="notes">- Layer 1 đã nhóm xong nội dung. Layer 2 hỏi tiếp: trong các nhóm đó, mắt người dùng rơi vào đâu trước.
+
+- Hierarchy không đơn giản là làm thứ quan trọng to lên. Nó là chuyện chọn ra thứ được đọc đầu tiên, rồi thứ hai, rồi thứ ba.</div></div>
+
+<div class="item"><div class="tag">4 · SO SÁNH (khuôn compare-2: hai card cùng cấp, hiện theo click 1 → 2 → câu chốt)</div><div class="frame"><section class="s">
+<p class="k">Kiểm tra phạm vi</p><h2 class="t">Mỗi luật có <span>phạm vi riêng</span></h2>
+<div class="card" style="left:96px"><p style="font:600 34px 'Be Vietnam Pro'">Hick’s Law</p><div style="flex:1"></div>
+<div class="row"><b>Đo cái gì</b><i>Thời gian phản ứng khi chọn giữa các lựa chọn</i></div>
+<div class="row"><b>Đúng khi</b><i>Lựa chọn đơn giản, lạ, ngang nhau</i></div>
+<div class="row"><b>Không áp dụng cho</b><i>Menu có nhãn và có nhóm rõ ràng</i></div></div>
+<div class="card" style="left:976px"><p style="font:600 34px 'Be Vietnam Pro'">Miller’s 7±2</p><div style="flex:1"></div>
+<div class="row"><b>Đo cái gì</b><i>Trí nhớ tức thời, chủ yếu nói về chunking</i></div>
+<div class="row"><b>Đúng khi</b><i>Người dùng phải nhớ thông tin</i></div>
+<div class="row"><b>Không áp dụng cho</b><i>Thanh điều hướng, vì mục luôn hiện trên màn hình</i></div></div>
+<p style="position:absolute;left:96px;top:910px;width:1728px;font:400 28px/1.4 Inter;color:#3d3552">Bị viện dẫn “menu chỉ được 7 mục”, bạn hỏi lại: luật này đo cái gì?</p>
+</section></div><div class="notes">- Phần này không phải kiến thức vặt. Bạn sẽ nghe hai luật này được dùng làm lý lẽ trong buổi review, và cần biết lúc nào lý lẽ đó không đứng được.
+
+1. Hick’s Law
+
+- Hick đo thời gian phản ứng khi chọn giữa các lựa chọn đơn giản, lạ và gần như ngang nhau. Câu “menu phải dưới năm mục” là cách dùng sai phổ biến nhất. Một danh sách 20 mục có nhóm và nhãn rõ thường thắng danh sách 8 mục không nhóm.
+
+2. Miller’s 7±2
+
+- Miller đo trí nhớ tức thời, và bài báo chủ yếu nói về chunking. Mục trên thanh điều hướng đang nằm sẵn trên màn hình để đọc, nên không ai phải nhớ chúng.
+
+- Ví dụ [to confirm]: PM nói “Miller 7±2 nên menu chỉ được 7 mục”. Nếu bạn gật đầu, bạn vừa thua một cuộc tranh luận mà mình đúng.
+
+Câu hỏi cho lớp: gần đây bạn nghe luật nào được dùng làm lý lẽ, và nó có đúng phạm vi không?</div></div>
+
+<div class="item"><div class="tag">5 · STATEMENT (nền tím, chữ trắng, từ nhấn #d9ccff; không vàng)</div><div class="frame"><section class="s" style="background:#4a24c4;justify-content:center">
+<p class="k" style="color:#fff">Hệ quả</p>
+<h2 style="font:700 96px/1.22 'Be Vietnam Pro';letter-spacing:-2.4px;color:#fff;width:1500px">Làm ra màn hình không còn là thứ người ta <span style="color:#d9ccff">trả tiền</span> cho bạn.</h2>
+</section></div><div class="notes">- Làm ra thì đã dễ, còn đánh giá thì chưa. Nên có một hệ quả mà mình muốn nói thẳng.
+
+- Trước đây làm ra màn hình là thứ khan hiếm, nên người ta trả tiền cho việc đó. Bây giờ thì không còn khan hiếm nữa. Thứ còn khan hiếm là người đánh giá được.
+
+- Với người có chức danh designer và dành cả ngày để làm ra sản phẩm, câu này khó nghe. Mình để slide trống để các bạn tự đọc.
+
+- Đánh giá cần những tiêu chí gọi được tên. Phần còn lại của buổi là các tiêu chí đó.</div></div>
+
+<div class="item"><div class="tag">6 · PRACTICE / MILESTONE (nền tím của mẫu)</div><div class="frame"><section class="s" style="background:#6b3fee;justify-content:center;color:#fff">
+<p style="font:400 28px 'JetBrains Mono';letter-spacing:1px;color:#fff4b8;margin-bottom:24px">Practice</p>
+<div style="display:flex;align-items:baseline;gap:24px"><p style="font:700 280px/1 'Be Vietnam Pro';letter-spacing:-8px">16</p><p style="font:600 60px 'Be Vietnam Pro'">phút</p></div>
+<h2 style="font:700 96px/1.15 'Be Vietnam Pro';letter-spacing:-2.4px">Chọn giữa các<br>concept của bạn</h2>
+<p style="font:400 34px/1.5 Inter;margin-top:40px;width:1300px">Chạy năm layer lên từng concept, mỗi layer viết một dòng. Cuối cùng chọn một concept và nói vì sao hai concept còn lại thua.</p>
+</section></div><div class="notes">- Đến đây bạn đã có đủ năm layer. Giờ mình dùng chúng để chọn giữa các concept bạn tự vẽ ở đầu buổi, không dùng màn hình giao đồ ăn.
+
+- Các bước:
+- Lấy lại concept bạn đã chọn theo cảm giác, kèm lý do một câu
+- Chạy năm layer theo thứ tự cho từng concept, gặp layer nào không ổn thì dừng ở đó, và điền decision sheet mỗi layer một dòng
+- Layer 1 và 2 đối chiếu với process map: gì thuộc cùng nhóm ở bước này, và hành động chính duy nhất là gì
+- Chọn một concept, rồi viết một dòng cho mỗi concept thua, theo layer chứ không theo gu
+
+- Lúc chia sẻ, mình đóng vai developer và hỏi “ai nói vậy?” cho từng dòng, cho đến khi lý do đứng được mà không cần chữ “trông”.
+
+Câu hỏi cho bạn: concept nào của bạn sẽ thua ở layer đầu tiên?</div></div>
+
+</body></html>
