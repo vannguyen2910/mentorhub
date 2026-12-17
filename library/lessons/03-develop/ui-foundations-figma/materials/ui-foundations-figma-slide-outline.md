@@ -2,11 +2,11 @@
 title: "UI Foundations: Building in Figma"
 lesson_file: "ui-foundations-figma-lesson.md"
 level: "Beginner"
-slide_count: 48
+slide_count: 54
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/LGLDrbqwhnSiXAHq955s1F"
-last_synced: 2026-11-24
+last_synced: 2026-12-17
 ---
 
 ## Session metadata
@@ -20,7 +20,7 @@ last_synced: 2026-11-24
 | Next session | Design System |
 | Running example | File mẫu "xấu" (màn hình "Lịch hẹn của tôi" với 8 lỗi) ở đầu mỗi nhiệm vụ; concept của học viên ở phần còn lại |
 
-**Slide structure:** 48 slide. Thứ tự: COVER, AGENDA, sáu phần (mỗi phần mở bằng SECTION DIVIDER; phần 02 đến 05 kết bằng MILESTONE cho phần làm việc), rồi quick check, PRACTICE và END. Tất cả đều là slide chính. Buổi này là buổi dựng nên không có phần Q&A riêng; câu hỏi được trả lời khi đang làm. Prototype không nằm trong buổi này vì đã có lesson riêng.
+**Slide structure:** 54 slide. Thứ tự: COVER, AGENDA, sáu phần (mỗi phần mở bằng SECTION DIVIDER; phần 02 đến 05 kết bằng MILESTONE cho phần làm việc), rồi quick check, PRACTICE và END. Tất cả đều là slide chính. Buổi này là buổi dựng nên không có phần Q&A riêng; câu hỏi được trả lời khi đang làm. Prototype không nằm trong buổi này vì đã có lesson riêng.
 
 ---
 
@@ -366,7 +366,31 @@ last_synced: 2026-11-24
 
 ---
 
-### 17 · DIAGRAM · Min và max
+### 17 · IMAGE · Menu Resizing
+- Kicker: Trong Figma
+- Title: Menu Resizing
+- On-slide:
+  - Mở menu: mũi tên cạnh con số ở ô W hoặc H
+  - Fixed width, Hug contents, Fill container
+  - Add min width, Add max width
+- Speaker notes:
+
+  > Menu này mở bằng mũi tên nhỏ cạnh con số ở ô W hoặc H trong phần Auto layout.
+
+  - Ba dòng đầu là ba kiểu kích thước: Fixed width (kèm con số), Hug contents, Fill container; dấu tích là kiểu đang dùng
+  - Gõ một con số vào ô cũng đưa layer về Fixed
+  - Add min width và Add max width nằm cùng menu, nên con Fill có giới hạn co giãn mà không đổi kiểu
+  - Apply variable gắn một variable vào chiều rộng
+  - Nhãn là của bản Figma lúc chụp, tháng 12/2026
+
+  > Khung nào trong concept của bạn đang là Fill mà chưa có min hoặc max?
+- Ví dụ: có (ảnh chụp menu Resizing của một frame Fill)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh chụp menu Resizing, khung đỏ quanh hai dòng min và max (`assets/screens/resizing-menu-where.jpg`).
+
+---
+
+### 18 · DIAGRAM · Min và max
 - Kicker: Cách làm
 - Title: Min và\n*max*
 - On-slide:
@@ -388,7 +412,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 18 · IMAGE · Panel Auto layout
+### 19 · IMAGE · Panel Auto layout
 - Kicker: Trong Figma
 - Title: Panel Auto layout
 - On-slide:
@@ -400,7 +424,7 @@ last_synced: 2026-11-24
   > Panel Auto layout của một khung đã bật auto layout.
 
   - Flow là hướng sắp xếp các con, và nút mũi tên cong bên phải là Wrap
-  - Resizing có hai ô: W hiện 960, H hiện 252 kèm chữ Hug; mũi tên cạnh ô W mở menu chọn Fixed, Hug, Fill và thêm min, max (ảnh chưa mở menu đó)
+  - Resizing có hai ô: W hiện 960, H hiện 252 kèm chữ Hug; mũi tên cạnh ô W mở menu chọn Fixed, Hug, Fill và thêm min, max (menu được mở ở slide Menu Resizing)
   - Alignment là lưới chín ô; Gap là khoảng cách giữa các con; Padding là khoảng đệm; cuối là Clip content
   - Padding và gap là hai ô nên gắn vào variables spacing
 
@@ -411,7 +435,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 19 · DIAGRAM · Wrap cho danh sách tag
+### 20 · DIAGRAM · Wrap cho danh sách tag
 - Kicker: Cách làm
 - Title: Wrap cho danh sách tag
 - On-slide:
@@ -432,7 +456,30 @@ last_synced: 2026-11-24
 
 ---
 
-### 20 · DIAGRAM · Ignore auto layout
+### 21 · IMAGE · Nút Wrap và Gap
+- Kicker: Trong Figma
+- Title: Nút Wrap và Gap
+- On-slide:
+  - Wrap: nút mũi tên cong cuối hàng Flow
+  - Hai ô Gap: ngang và dọc
+  - Padding và Clip content bên dưới
+- Speaker notes:
+
+  > Nút mũi tên cong ở cuối hàng Flow là Wrap; trong ảnh nó đang sáng, nghĩa là đã bật.
+
+  - Bật Wrap thì các con xuống dòng khi hết chỗ thay vì bị đẩy ra ngoài khung
+  - Khi Wrap bật, Gap hiện thành hai ô: khoảng cách ngang giữa các con và khoảng cách dọc giữa các hàng; mỗi ô có mũi tên mở chế độ gap tự động
+  - Resizing của khung này là W 360 Fill, H 114 Hug: chiều cao ôm theo số hàng
+  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+
+  > Danh sách nào trong concept của bạn cần Wrap?
+- Ví dụ: có (ảnh chụp panel Auto layout với Wrap bật)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh cột Auto layout, khung đỏ quanh nút Wrap và hai ô Gap (`assets/screens/layout-panel-where.png`).
+
+---
+
+### 22 · DIAGRAM · Ignore auto layout
 - Kicker: Cách làm
 - Title: Ignore auto layout
 - On-slide:
@@ -453,7 +500,30 @@ last_synced: 2026-11-24
 
 ---
 
-### 21 · COMPARE · Constraints và auto layout
+### 23 · IMAGE · Ignore và Constraints
+- Kicker: Trong Figma
+- Title: Ignore và Constraints
+- On-slide:
+  - Badge được chọn trong khung auto layout
+  - Nút Ignore auto layout bên phải ô Y
+  - Constraints: Left, Top
+- Speaker notes:
+
+  > Badge "10% OFF" được chọn. Nút bên phải ô Y trong phần Position là Ignore auto layout, và trong ảnh nó đang sáng.
+
+  - Khi Ignore auto layout bật, badge rời khỏi flow của khung cha; chế độ này trước đây tên absolute position
+  - Ngay bên dưới là Constraints: hai ô thả xuống Left và Top, cùng ô neo hình chữ thập; badge đang neo cạnh trái và cạnh trên
+  - Ảnh cho thấy badge đang bật Ignore thì Constraints hiện ra; constraint có áp cho con không bật Ignore hay không vẫn cần thử trong app
+  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+
+  > Phần tử nào trong concept của bạn nên ghim vào một góc?
+- Ví dụ: có (ảnh chụp badge trên thẻ sản phẩm)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh panel Position, hai khung đỏ quanh nút Ignore và mục Constraints (`assets/screens/constraints-ignore-where.png`).
+
+---
+
+### 24 · COMPARE · Constraints và auto layout
 - Kicker: So sánh
 - Title: Constraints và auto layout
 - On-slide:
@@ -475,7 +545,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 22 · NUMBERED · Layout guide và lưới 8
+### 25 · NUMBERED · Layout guide và lưới 8
 - Kicker: Cách làm
 - Title: Layout guide và lưới 8
 - On-slide:
@@ -498,7 +568,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 23 · DIAGRAM · Dựng một settings row
+### 26 · DIAGRAM · Dựng một settings row
 - Kicker: Ví dụ
 - Title: Dựng một settings row
 - On-slide:
@@ -520,7 +590,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 24 · MILESTONE · Dựng bằng auto layout
+### 27 · MILESTONE · Dựng bằng auto layout
 - Kicker: Activity
 - Num: 21 min
 - Title: Dựng bằng\n*auto layout*
@@ -539,7 +609,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 25 · SECTION DIVIDER · Components
+### 28 · SECTION DIVIDER · Components
 - Num: 04
 - Kicker: Chuyển phần
 - Title: *Components*
@@ -554,7 +624,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 26 · NUMBERED · What is main component · Main component là gì?
+### 29 · NUMBERED · What is main component · Main component là gì?
 - Kicker: Định nghĩa
 - Title: Main component là gì?
 - On-slide:
@@ -577,7 +647,30 @@ last_synced: 2026-11-24
 
 ---
 
-### 27 · IMAGE · Một bản gốc, nhiều instance
+### 30 · IMAGE · Nút Create component
+- Kicker: Trong Figma
+- Title: Nút Create component
+- On-slide:
+  - Chọn một khung đã dựng xong
+  - Biểu tượng bốn hình thoi cạnh tên layer
+  - Option K cũng tạo component
+- Speaker notes:
+
+  > Ở đầu panel Design, cạnh tên layer có ba biểu tượng; biểu tượng bốn hình thoi tạo component từ layer đang chọn.
+
+  - Bấm vào thì khung trở thành main component và đổi sang màu tím trong panel Layers
+  - Phím tắt tương ứng là Option K (Ctrl Alt K trên Windows)
+  - Tên đầy đủ của nút hiện khi rê chuột vào; `[to confirm]` đối chiếu lại nhãn trong app trước khi dạy
+  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+
+  > Layer nào trong màn hình của bạn đã sẵn sàng thành component?
+- Ví dụ: có (ảnh chụp khung Vertical Card được chọn)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh đầu panel Design, khung đỏ quanh biểu tượng Create component (`assets/screens/create-component-where.png`).
+
+---
+
+### 31 · IMAGE · Một bản gốc, nhiều instance
 - Kicker: Trong Figma
 - Title: Một bản gốc, nhiều instance
 - On-slide:
@@ -599,7 +692,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 28 · DIAGRAM · Component set và property
+### 32 · DIAGRAM · Component set và property
 - Kicker: Cách làm
 - Title: Component set và\n*property*
 - On-slide:
@@ -622,7 +715,29 @@ last_synced: 2026-11-24
 
 ---
 
-### 29 · IMAGE · Một button set thật
+### 33 · IMAGE · Menu Properties
+- Kicker: Trong Figma
+- Title: Menu Properties
+- On-slide:
+  - Dấu cộng cạnh chữ Properties
+  - Create property: Variant, Text, Boolean, Instance swap, Slot
+  - Expose properties from: Nested instances
+- Speaker notes:
+
+  > Bấm dấu cộng cạnh chữ Properties ở đầu panel của component thì mở menu Create property.
+
+  - Menu có năm loại: Variant, Text, Boolean, Instance swap và Slot; bốn loại đầu là bốn loại dạy hôm nay, Slot chỉ giới thiệu
+  - Phần dưới là Expose properties from, dòng Nested instances: đưa property của instance lồng bên trong lên component cha
+  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+
+  > Component nào của bạn cần thêm property đầu tiên?
+- Ví dụ: có (ảnh chụp menu Create property của một component)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh menu Create property, khung đỏ quanh dấu cộng và dòng Nested instances (`assets/screens/component-properties-where.png`).
+
+---
+
+### 34 · IMAGE · Một button set thật
 - Kicker: Trong Figma
 - Title: Một button set thật
 - On-slide:
@@ -644,7 +759,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 30 · COMPARE · Instance và override
+### 35 · COMPARE · Instance và override
 - Kicker: Cách làm
 - Title: Instance và override
 - On-slide:
@@ -666,7 +781,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 31 · NUMBERED · Sửa một lần, đổi mọi nơi
+### 36 · NUMBERED · Sửa một lần, đổi mọi nơi
 - Kicker: Cách làm
 - Title: Sửa một lần, đổi mọi nơi
 - On-slide:
@@ -690,7 +805,30 @@ last_synced: 2026-11-24
 
 ---
 
-### 32 · COMPARE · Nút copy và component
+### 37 · IMAGE · Go to main component
+- Kicker: Trong Figma
+- Title: Go to main component
+- On-slide:
+  - Chọn một instance
+  - Nút From this file ở đầu panel
+  - Chú thích Go to main component
+- Speaker notes:
+
+  > Thẻ phía dưới là một instance của Vertical Card; dưới tên component có nút "From this file".
+
+  - Rê chuột vào nút thì hiện chú thích Go to main component; bấm vào thì Figma chuyển tới main component
+  - Không cần đi tìm bản gốc ở page Components
+  - Kích thước của instance cũng theo bản gốc: W 112, H 114 Hug
+  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+
+  > Nếu cần sửa bo góc của thẻ này, bạn sẽ mở bản gốc bằng cách nào?
+- Ví dụ: có (ảnh chụp instance Vertical Card)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh đầu panel của instance, khung đỏ quanh nút và chú thích (`assets/screens/go-to-main-where.png`).
+
+---
+
+### 38 · COMPARE · Nút copy và component
 - Kicker: So sánh
 - Title: Nút copy và\n*component*
 - On-slide:
@@ -716,7 +854,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 33 · NUMBERED · Nested instance và slot
+### 39 · NUMBERED · Nested instance và slot
 - Kicker: Cách làm
 - Title: Nested instance và slot
 - On-slide:
@@ -739,7 +877,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 34 · IMAGE · Property của TextField
+### 40 · IMAGE · Property của TextField
 - Kicker: Trong Figma
 - Title: Property của TextField
 - On-slide:
@@ -761,7 +899,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 35 · DIAGRAM · Dựng một button set
+### 41 · DIAGRAM · Dựng một button set
 - Kicker: Ví dụ
 - Title: Dựng một button set
 - On-slide:
@@ -784,7 +922,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 36 · NUMBERED · Ba phím tắt đáng nhớ
+### 42 · NUMBERED · Ba phím tắt đáng nhớ
 - Kicker: Tham khảo
 - Title: Ba phím tắt đáng nhớ
 - On-slide:
@@ -806,7 +944,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 37 · MILESTONE · Biến thành component
+### 43 · MILESTONE · Biến thành component
 - Kicker: Activity
 - Num: 24 min
 - Title: Biến thành\n*component*
@@ -826,7 +964,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 38 · SECTION DIVIDER · Breakpoints
+### 44 · SECTION DIVIDER · Breakpoints
 - Num: 05
 - Kicker: Chuyển phần
 - Title: *Breakpoints*
@@ -841,7 +979,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 39 · DIAGRAM · Breakpoint là một mode
+### 45 · DIAGRAM · Breakpoint là một mode
 - Kicker: Cách làm
 - Title: Breakpoint là\n*một mode*
 - On-slide:
@@ -864,7 +1002,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 40 · DIAGRAM · Một pricing card, hai kích thước
+### 46 · DIAGRAM · Một pricing card, hai kích thước
 - Kicker: Ví dụ
 - Title: Một pricing card, hai kích thước
 - On-slide:
@@ -887,7 +1025,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 41 · MILESTONE · Kích thước thứ hai
+### 47 · MILESTONE · Kích thước thứ hai
 - Kicker: Activity
 - Num: 14 min
 - Title: Kích thước\n*thứ hai*
@@ -906,7 +1044,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 42 · SECTION DIVIDER · Handoff
+### 48 · SECTION DIVIDER · Handoff
 - Num: 06
 - Kicker: Chuyển phần
 - Title: *Handoff*
@@ -925,7 +1063,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 43 · NUMBERED · What is Dev Mode · Dev Mode là gì
+### 49 · NUMBERED · What is Dev Mode · Dev Mode là gì
 - Kicker: Định nghĩa
 - Title: Dev Mode là gì
 - On-slide:
@@ -948,7 +1086,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 44 · COMPARE · Checklist trước khi bàn giao
+### 50 · COMPARE · Checklist trước khi bàn giao
 - Kicker: Cách làm
 - Title: Checklist trước khi bàn giao
 - On-slide:
@@ -970,7 +1108,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 45 · NUMBERED · Ba con số cần nhớ
+### 51 · NUMBERED · Ba con số cần nhớ
 - Kicker: Con số
 - Title: Ba con số cần nhớ
 - On-slide:
@@ -993,7 +1131,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 46 · NUMBERED · Bốn câu hỏi trước khi kết
+### 52 · NUMBERED · Bốn câu hỏi trước khi kết
 - Kicker: Kiểm tra nhanh
 - Title: Bốn câu hỏi trước khi kết
 - On-slide:
@@ -1017,7 +1155,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 47 · PRACTICE · Hoàn thiện file
+### 53 · PRACTICE · Hoàn thiện file
 - Kicker: Practice
 - Title: Hoàn thiện\n*file của bạn*
 - On-slide:
@@ -1044,7 +1182,7 @@ last_synced: 2026-11-24
 
 ---
 
-### 48 · END · Viết một lần, dùng nhiều chỗ
+### 54 · END · Viết một lần, dùng nhiều chỗ
 - Kicker: Takeaway
 - Title: Viết *một lần*,\ndùng nhiều chỗ
 - On-slide:

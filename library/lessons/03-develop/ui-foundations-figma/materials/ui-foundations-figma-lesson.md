@@ -55,7 +55,7 @@ File có pages, tên layer và cấu trúc rõ. Màu và spacing trong file lấ
 - File của học viên, đã dọn theo guide ở mục Pre-Class Preparation.
 - Ba thứ từ buổi UI Fundamentals: `chosen-concept.png` (thô, chưa làm sạch), decision sheet, token set (từ bài vẽ lại màn hình tham chiếu).
 - File mẫu "xấu" trong Figma, học viên nhân bản về tài khoản của học viên. `[to confirm]` Link và quyền chia sẻ (xem, nhân bản); file hiện nằm ở bản nháp của người hướng dẫn.
-- Sáu sơ đồ trong `assets/diagrams/`, ảnh `assets/bad-file-sample-screen.png` và tám ảnh chụp giao diện Figma của người hướng dẫn trong `assets/screens/` (panel Variables, Styles, Text styles, menu thêm style, panel Auto layout, component set Button, Main và Instance, property của TextField).
+- Sáu sơ đồ trong `assets/diagrams/`, ảnh `assets/bad-file-sample-screen.png` và mười bốn ảnh chụp giao diện Figma của người hướng dẫn trong `assets/screens/` (panel Variables, Styles, Text styles, menu thêm style, panel Auto layout, component set Button, Main và Instance, property của TextField, cùng sáu ảnh chỉ vị trí chức năng: menu Resizing, nút Wrap và Gap, Ignore auto layout và Constraints, Create component, menu Properties, Go to main component).
 
 ---
 
@@ -87,7 +87,7 @@ Học viên dọn file theo guide dưới đây trước buổi, khoảng 20 đ�
 | 1:10 đến 1:24 | Nhiệm vụ 4, Breakpoints và modes, 14 phút | Một mode mới, một breakpoint thứ hai |
 | 1:24 đến 1:30 | Kết, 6 phút | Rà success check, ghi việc còn dở thành homework |
 
-Tổng 90 phút. Buffer 3 phút nằm trong phần Kết. `[to confirm]` Deck có 42 slide và phần mở rộng ở mục 6 (cùng phần 6, Handoff) chưa được chia thời lượng: 90 phút đã kín với bốn nhiệm vụ. Cần quyết định rút bớt phần làm hoặc kéo dài buổi. Nếu buổi chạy quá giờ, Nhiệm vụ 3 rút còn hai component; Nhiệm vụ 4 không cắt.
+Tổng 90 phút. Buffer 3 phút nằm trong phần Kết. `[to confirm]` Outline có 54 slide (deck đã dựng có 50, vì bốn slide phần File check chưa có trong deck) và phần mở rộng ở mục 6 (cùng phần 6, Handoff) chưa được chia thời lượng: 90 phút đã kín với bốn nhiệm vụ. Cần quyết định rút bớt phần làm hoặc kéo dài buổi. Nếu buổi chạy quá giờ, Nhiệm vụ 3 rút còn hai component; Nhiệm vụ 4 không cắt.
 
 ---
 
@@ -230,7 +230,7 @@ Lỗi thường gặp (forum Figma và blog [8]):
 
 ### 6. Nội dung mở rộng theo từng phần
 
-Deck gồm 48 slide, tất cả đều là slide chính. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).
+Outline gồm 54 slide, tất cả đều là slide chính; deck đã dựng có 50, thiếu bốn slide phần File check `[to confirm]`. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).
 
 **Phần 1, File check**
 - Đặt tên cho ba loại thứ: layer theo vai trò (`card`, `title`, `cta`), variable theo vai trò có đường dẫn (`color/action/fill`), component nhóm trước trạng thái sau (`Button/Primary/Hover`). Carbon dùng `text-primary`, `button-primary-active`; Atlassian dùng `color.background.danger.bold.hovered`. Material 3 và Primer chưa mở được trang gốc.
@@ -261,7 +261,7 @@ Deck gồm 48 slide, tất cả đều là slide chính. Phần này ghi các n�
 - Accessibility theo WCAG 2.2: tương phản 4,5:1 cho chữ thường, 3:1 cho chữ lớn (từ 18pt hoặc 14pt đậm); mục tiêu chạm tối thiểu 24 × 24 (AA), 44 × 44 (AAA).
 - Prototype không nằm trong buổi này vì đã có lesson riêng.
 
-**Ảnh chụp giao diện.** Deck có sáu slide ảnh chụp từ một file design system mẫu của người hướng dẫn: panel Variables (collection, group, alias), Styles (text style, menu thêm style gồm Animation và Layout guide), panel Auto layout (Flow, Resizing, Gap, Padding), Main và Instance, ma trận button set, và property của TextField (variant, boolean, instance lồng). Ảnh xác nhận tên panel là Variables và tên Layout guide trong menu Styles; ảnh chưa cho thấy menu Resizing (min và max), Ignore auto layout, Go to main component và Dev Mode.
+**Ảnh chụp giao diện.** Deck có mười hai slide ảnh chụp từ một file design system mẫu của người hướng dẫn: sáu slide ảnh nội dung và sáu slide chỉ vị trí chức năng. Sáu slide nội dung là panel Variables (collection, group, alias), Styles (text style, menu thêm style gồm Animation và Layout guide), panel Auto layout (Flow, Resizing, Gap, Padding), Main và Instance, ma trận button set, và property của TextField (variant, boolean, instance lồng). Ảnh xác nhận tên panel là Variables và tên Layout guide trong menu Styles. Sáu slide chỉ vị trí chức năng cho thấy: menu Resizing (Fixed, Hug, Fill, min và max), nút Wrap và hai ô Gap, nút Ignore auto layout cùng mục Constraints, nút Create component, menu Create property với Expose properties from, và nút Go to main component. Ảnh chưa cho thấy Reset overrides, Detach, Layout guide, thêm mode cho collection và Dev Mode; các chức năng này vẫn dạy bằng chữ và sơ đồ `[to confirm]`. Nhãn trong ảnh là của bản Figma lúc chụp, tháng 12/2026.
 
 **Kiểm tra nhanh.** Bốn câu cuối buổi (variables, auto layout, component, breakpoint). Bộ 40 câu đầy đủ, mỗi câu có đáp án và lỗi hiểu nhầm, là đề xuất của chương trình và nằm trong `learning/research.md`.
 
