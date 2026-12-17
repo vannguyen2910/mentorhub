@@ -34,6 +34,8 @@ Two outputs leave the room. A decision sheet, which records what was chosen and 
 
 > **Sync note, 2026-12-12.** One example slide added after Diagnose the error (profile screen: a fourth type size vs more spacing): 56 slides in the outline, timings unchanged.
 
+> **Sync note, 2026-12-13.** Layer 4 rebuilt and lengthened to 20 minutes; two discussion points removed to match the deck; 89 minutes. The Layer 4 dev sentence has no slide any more and is kept here `[to confirm]`. Previous version: `_archive/ui-fundamentals-lesson-pre-colour-2026-12-13.md`.
+
 > **Sync note, 2026-12-11 (e).** One real Grab example added per layer (five image slides, screenshots in `assets/real-grab/`): 55 slides, 85 minutes, one extra minute in each of the five layer blocks. Previous version: `_archive/ui-fundamentals-lesson-pre-grab-2026-12-11.md`.
 
 > **Sync note, 2026-12-11 (d).** Two image slides added after the 8pt scale (size ladder, spacing variables in Figma), then one for radius variables: 50 slides, timings unchanged.
@@ -108,23 +110,21 @@ By the end of this session, students will be able to:
 | 1 | Open | Which concept, and why? | 5 min |
 | 2 | Frame | You can make it. You cannot judge it. | 7 min |
 | 3 | Layer 1 | Space and layout, then discussion | 14 min |
-| 4 | Layer 2 | Hierarchy, and two laws you will hear quoted wrongly, with discussion | 14 min |
+| 4 | Layer 2 | Hierarchy, and two laws you will hear quoted wrongly | 11 min |
 | 5 | Layer 3 | Type | 8 min |
-| 6 | Layer 4 | Colour, with discussion | 13 min |
+| 6 | Layer 4 | Colour: basics for UI, combinations, palette, checks | 20 min |
 | 7 | Reveal | Why the prettiest one won | 5 min |
 | 8 | Layer 5 | Components, and the one you inherited, with discussion | 15 min |
 | 9 | Wrap | Two outputs, and where they go | 4 min |
 
-85 minutes scripted into a 90 minute slot. Five teaching layers, one reveal and four discussion points.
+89 minutes scripted into a 90 minute slot. Five teaching layers, one reveal and two discussion points.
 
 **Discussion points** (2 to 3 minutes each, no right answer; each slide is titled "Activity", the topic names below are for the instructor):
 
 - Tìm mãi mới thấy — Màn hình nào bạn dùng mỗi ngày mà vẫn phải tìm một lúc mới thấy thứ mình cần?
-- Đang chờ đồ ăn — Bạn đang chờ đồ ăn, mở app ra thì muốn thấy gì đầu tiên?
-- Chữ xám nhạt — “Chữ xám nhạt nhìn sang hơn, mình đọc được là được.” Bạn đồng ý không?
 - Mai phải giao rồi — Component của team khó hiểu mà mai phải giao. Bạn dùng nó hay làm cái mới?
 
-If short of time, hide the third, then the first.
+If short of time, hide the first.
 
 > **Why the layers run in this order.** Reading order, not importance order. Grouping registers before hierarchy, hierarchy before type, type before colour emphasis, and the component is the last thing a person consciously identifies. Teaching in the order a screen is actually read means a student can check their work by looking rather than by remembering a list. It also runs from the most structural decision to the most local, so the expensive mistakes get caught first.
 
@@ -254,6 +254,18 @@ Layer 3 has no named law behind it, and saying so is worth doing rather than glo
 
 **The question this layer answers:** what is the one thing to do here?
 
+**From graphic design to UI.** Much of what a graphic designer knows about colour still applies. The difference is that on a screen colour also has to say what to do next, and keep meaning the same thing across screens and states.
+
+**Three axes.** Hue is which colour, saturation is how vivid, lightness is how light or dark. One brand hue at several lightness levels gives tinted backgrounds, the primary button and dark text. HSL lightness is not perceived lightness: yellow and blue at the same L do not look equally bright.
+
+**Lightness decides legibility.** The WCAG contrast ratio is computed from the relative luminance of two colours, not from their hue. Red on green is opposite hues and about 1.1:1.
+
+**Complementary and analogous.** Opposite hues vibrate as text on background; use one as the primary and the other as one small accent. Neighbouring hues make a calm family and are poor at telling two states apart; separate states by lightness and add an icon or label.
+
+**Building a UI palette.** Neutrals first (text, surfaces, borders), then one brand hue in several lightness steps, then semantic pairs (success, warning, error, info), each a light surface with dark text. The number of steps varies between systems. Turning these into variables belongs to UI Foundations: Building in Figma.
+
+**Proportion.** 60-30-10 is a rule of thumb borrowed from interior and graphic design, not a UX research finding. The point is that most of a screen stays neutral.
+
 **Roles, not palettes.** A colour on a screen is not a colour, it is a job: brand, neutral, success, warning, error, and the surface and text values that carry them. The junior version of this layer is picking a palette that looks nice. The working version is assigning meaning, and then never using a meaning-carrying colour for anything else. The moment error red is also the primary button, the screen has lost the ability to say error.
 
 **Von Restorff again, which is why this layer is short.** Colour is the strongest emphasis lever, which makes it the easiest to spend badly. If the primary action is not the only saturated element on the screen, it is not the primary action.
@@ -264,7 +276,7 @@ Layer 3 has no named law behind it, and saying so is worth doing rather than glo
 
 **Why it is worth a hard gate.** The WebAIM Million survey of February 2026 found low-contrast text on 83.9% of the home pages of the top million sites (79.1% in 2025). That is an automated test of home pages only, and automated tools catch part of WCAG, but it shows how rarely this gets checked.
 
-**Colour must not be the only cue.** WCAG 2.2 SC 1.4.1 says colour cannot be the only way to show information, an action or an error. Red-green colour deficiency affects about 8% of men of European descent and about 0.4% of women, with lower rates in some other populations. GOV.UK's error summary shows a non-colour cue in practice: a hidden "Error:" prefix for screen readers and the same word in the page title (`assets/real-layer-4-colour/govuk-error-summary-default.png`).
+**Colour must not be the only cue.** Show a list of orders whose status is a coloured dot, then the same list through a red-green simulation (computed with the Machado et al. 2009 model; a simulation, not a user test). WCAG 2.2 SC 1.4.1 says colour cannot be the only way to show information, an action or an error. Red-green colour deficiency affects about 8% of men of European descent and about 0.4% of women, with lower rates in some other populations. GOV.UK's error summary shows a non-colour cue in practice: a hidden "Error:" prefix for screen readers and the same word in the page title (`assets/real-layer-4-colour/govuk-error-summary-default.png`).
 
 **The blur and desaturate tests, and their scope.** NN/g and others recommend blurring or greyscaling a screen: whatever still stands out is the hierarchy. The test checks hierarchy and grouping only. It does not check legibility or contrast, and we found no study validating it, so describe it as a quick check, not a measurement.
 

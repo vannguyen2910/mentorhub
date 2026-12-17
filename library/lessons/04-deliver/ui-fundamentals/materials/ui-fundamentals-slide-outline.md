@@ -74,16 +74,18 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
 
 ## Slide structure
 
-> **85-minute version, 56 slides.**
+> **89-minute version, 61 slides.**
 > Arc: Open → The Frame → Layers 1 to 4 → The Reveal → Layer 5 → Close → Homework.
 > Five teaching layers, each running the same four-beat pattern: the question it answers, the principle (schematic), the worked example (real), the sentence you say to a dev. That repetition is deliberate and should not be varied for interest.
-> **The reveal sits at slide 31, not slide 4.** The Aesthetic-Usability Effect only works if students have already been caught by it in the opening. Do not move it earlier.
+> **The reveal sits at slide 45, not slide 4.** The Aesthetic-Usability Effect only works if students have already been caught by it in the opening. Do not move it earlier.
 > **The tracking screen appears in every layer**, each time with all previous layers already corrected. By Layer 5 the students have watched one screen repaired in front of them. That cumulative build is the deck's spine and is also what proves the reading-order claim visually.
-> Ten text-only slides out of 56, and half of those carry a small specimen. Every remaining slide shows something.
-> **Pacing:** 56 slides across 85 minutes of teaching, so roughly 1.6 minutes each. That is faster than a text deck and it should be. A specimen slide is looked at, not read, and several are questions answered in fifteen seconds. The slides that need to breathe are the map problem, the blur test, the Kurosu finding and the closing six-state progression; take time on those and move briskly through the rest.
+> Most slides show something; text-only slides are the exception.
+> **Pacing:** 61 slides across 89 minutes of teaching, so roughly 1.5 minutes each. That is faster than a text deck and it should be. A specimen slide is looked at, not read, and several are questions answered in fifteen seconds. The slides that need to breathe are the map problem, the blur test, the Kurosu finding and the closing six-state progression; take time on those and move briskly through the rest.
 > Every slide lists on-slide content separately from speaker notes; keep the two from merging back together when building the deck.
 
 ---
+
+> **Sync note, 2026-12-13.** Layer 4 rebuilt (colour basics for UI, combinations, palette, proportion, not-only-colour): 13 slides, 20 minutes. Following the deck, the discussions "Đang chờ đồ ăn" and "Chữ xám nhạt" and "Dev sentence 04" are removed. Previous version: `_archive/ui-fundamentals-slide-outline-pre-colour-2026-12-13.md`.
 
 ## 1. Open
 
@@ -523,27 +525,6 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
 
 ---
 
-### MILESTONE · Discussion: Đang chờ đồ ăn
-- Title: Activity
-- On-slide:
-  - Sub: Bạn đang chờ đồ ăn, mở app ra thì muốn thấy gì đầu tiên?
-- Kiểu thảo luận: Đoán trước
-- Speaker notes:
-  - Làm mờ cho thấy cái gì còn nổi lên. Trước khi xem tiếp, mình thử đoán cái gì nên nổi lên.
-  - Bạn đang chờ đồ ăn, mở app ra thì muốn thấy gì đầu tiên? Mỗi người gõ một thứ duy nhất vào chat.
-  - Câu trả lời hay gặp:
-  - Bao giờ đồ ăn tới
-  - Đơn đang ở bước nào
-  - Shipper đang ở đâu, trên bản đồ
-  - Số điện thoại shipper để gọi
-  - Hỏi tiếp: nếu màn hình chỉ cho một thứ to nhất, bạn bỏ phiếu cho thứ nào?
-  - Giữ câu trả lời đó để so với hai phiên bản màn hình ở slide sau.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Nền tím; line-art hai người trò chuyện, ký hiệu trong bong bóng theo nội dung.
-
----
-
 ### COMPARE · Worked: the map problem
 - Kicker: Food delivery
 - Title: Màn hình theo dõi đơn
@@ -744,79 +725,163 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
 ### SECTION DIVIDER · Layer 4
 - Kicker: Layer 04
 - Title: Colour
-- On-slide: Việc duy nhất cần làm là gì?
+- On-slide: Màu đang làm việc gì?
 - Speaker notes:
-  - Layer 4 chỉ hỏi một câu: ở đây, việc duy nhất người dùng cần làm là gì.
-  - Ở đây mình chưa bàn palette nào đẹp hay màu nào gợi cảm xúc gì. Màu ở đây được xét theo việc nó chỉ ra cho người dùng: đây là primary action, đây là lỗi, đây là thành công.
-  - Layer này có ba ý chính:
-  - Màu là một role, mỗi màu một việc
-  - Contrast có một quy tắc có đáp án đúng, và một công cụ để đo
-  - Hai phép thử: làm mờ và bỏ màu, để kiểm hierarchy không phụ thuộc vào màu
-  - Lưu ý về phạm vi: accessibility cần một buổi riêng. Ở đây mình chỉ lấy phần nhỏ nhất mà mọi designer cần giữ.
+  - Layer 4 hỏi một câu: ở đây, việc duy nhất người dùng cần làm là gì.
+  - Màu được xét theo việc nó chỉ ra cho người dùng, ví dụ primary action, lỗi hay thành công.
+  - Phần đầu là kiến thức màu cần cho UI: ba trục của màu, độ sáng, màu tương phản và màu liền kề.
+  - Phần giữa là cách dựng bảng màu, gán role và tỉ lệ dùng màu.
+  - Phần cuối là ba phép kiểm: contrast, không chỉ dựa vào màu và grayscale.
+  - Accessibility cần một buổi riêng, ở đây chỉ lấy phần tối thiểu mà designer nào cũng cần.
 - Ví dụ: Không cần.
-- Câu hỏi hay gặp: “Vậy chọn palette thương hiệu lúc nào?” Chọn thương hiệu là một quyết định trước đó. Layer này hỏi từng màu trong bảng được dùng để làm việc gì.
+- Câu hỏi hay gặp: “Vậy chọn palette thương hiệu lúc nào?” Chọn thương hiệu là một quyết định trước đó. Layer này bàn cách dùng màu đã chọn trên UI.
 - 🎨 Visual hint: Five-plane locator, plane 4 in `--sienna`.
 
 ---
 
-### DIAGRAM · Roles, not palettes
-- Kicker: The principle
-- Title: Màu theo role
-- Sub-line: Đỏ đã làm button thì lấy gì báo lỗi?
-- On-slide: Brand · Neutral · Success · Warning · Error, each with its surface and text values
+### DIAGRAM · From graphic to UI
+- Kicker: Chuyển nghề
+- Title: Từ graphic sang UI
+- Sub-line: Màu trong UI có thêm một việc: chỉ cho người dùng bước tiếp theo.
+- On-slide: A poster beside an app screen, one caption each
 - Speaker notes:
-  - Layer 4 đổi câu hỏi về màu: từ “bảng nào đẹp” sang “mỗi màu làm việc gì”.
-  - **Năm role**
-    - Brand, neutral, success, warning, error. Mỗi màu có một việc, và chip trên slide ghi tỉ lệ contrast của màu đó trên nền trắng.
-    - Junior thường chọn một palette đẹp. Cách làm đúng là gán ý nghĩa cho từng màu, rồi không dùng màu mang nghĩa đó cho việc khác.
-    - Các hệ thống thật làm đúng như vậy: Carbon đặt token theo role (text-error, support-error, border-subtle), và Material 3 dùng các cặp role (primary với on-primary) để cùng role chạy được cho theme sáng và tối. Mã màu cụ thể có thể thay đổi giữa các trang tài liệu, nên mình không trích hex [to confirm].
-  - **Khi một màu làm hai việc**
-    - Khi màu đỏ vừa báo lỗi vừa là màu primary button, màn hình mất khả năng nói “lỗi”. Người dùng nhìn thông báo lỗi như một button, hoặc nhìn button như một cảnh báo.
-    - Von Restorff cũng đúng ở đây: màu accent rất mạnh, nên cũng dễ bị dùng phí nhất. Nếu primary action không phải element saturated duy nhất thì nó chưa phải primary action.
-    - Lưu ý quan trọng về trợ năng: WCAG 1.4.1 yêu cầu màu không phải dấu hiệu duy nhất. Lỗi nên đi kèm icon hoặc chữ, không chỉ là màu đỏ. Tỉ lệ rối loạn nhìn màu đỏ-lục khoảng 8% nam gốc châu Âu và 0,4% nữ (Birch 2012), thay đổi theo quần thể.
-  > mỗi màu trên màn hình của bạn đang làm đúng một việc nào?
-- Ví dụ: bản nháp (màn hình thanh toán dùng đỏ cho button “Thanh toán” và cũng dùng đỏ cho thông báo thẻ bị từ chối, nên người dùng nhìn thông báo lỗi như một button.)
-- Câu hỏi hay gặp: “Một màu có được làm hai việc không?” Có thể, nếu hai việc không bao giờ xuất hiện cùng nhau trên một màn hình. Làm vậy vẫn có rủi ro, nên mặc định là một màu một việc.
-- 🎨 Visual hint: Five role chips in a row, each drawn as an outlined rect with a 3px coloured stroke (the one slide where colour is the subject), showing its surface and text pairing with the ratio printed on it. Beneath: one schematic screen where the error colour is also the primary button, and an error message on the same screen that has visibly nowhere to go. Do not label it as an error; let the collision be seen.
+  - Nếu bạn đến từ graphic design thì kiến thức về màu của bạn vẫn dùng được.
+  - Trên poster, màu có thể phủ khắp nơi vì người xem chỉ cần nhìn và cảm nhận.
+  - Trên app, người dùng phải làm một việc, ví dụ thanh toán đơn hàng.
+  - Màu càng xuất hiện nhiều thì nút cần bấm càng khó thấy.
+  - Màu trên UI còn phải giữ được ý nghĩa qua nhiều màn hình và nhiều trạng thái.
+  > khi làm UI, bạn thấy thói quen dùng màu nào từ graphic design khó áp dụng nhất?
+- Ví dụ: bản nháp (poster sale và màn hình giỏ hàng)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Poster (saturated colour everywhere) on the left, checkout screen with one saturated button on the right.
 
 ---
 
-### IMAGE · The desaturate test
-- Kicker: A second tool you can keep
-- Title: Grayscale test
-- Sub-line: Bỏ hết màu, bạn còn biết bấm vào đâu không?
-- On-slide: The tracking screen in greyscale
+### DIAGRAM · Three axes of colour
+- Kicker: Kiến thức nền
+- Title: Ba trục của màu
+- Sub-line: Đổi một trục, giữ hai trục còn lại.
+- On-slide: Three swatch bands: hue, saturation, lightness
 - Speaker notes:
-  - Sau blur test là phép bỏ hẳn màu. Làm mờ hỏi cấu trúc còn không khi bỏ nội dung, grayscale hỏi hierarchy còn không khi bỏ màu.
-  - Hai màn hình A và B có cùng nội dung, và chỉ một trong hai còn primary action nổi lên khi mất màu. Bạn nhìn hai màn hình xám và hỏi: button nào là primary? Ở màn hình đạt, câu trả lời vẫn rõ. Ở màn hình không đạt, mọi thứ chìm vào nhau.
-  - Nếu primary action biến mất trong grayscale thì chỉ có màu đang giữ hierarchy, và màn hình không dùng được với bất kỳ ai không dựa được vào màu: người mù màu, người dùng ngoài nắng gắt, người dùng màn hình cũ.
-  - Cách làm: trong công cụ thiết kế hoặc trình duyệt, bật chế độ grayscale, hoặc áp một lớp desaturate lên màn hình. Mất khoảng mười giây.
-  - Giới hạn: phép thử chỉ kiểm hierarchy khi bỏ màu. Nó không thay được việc đo contrast hay kiểm với người dùng mù màu. NN/g và nhiều blog nêu phép thử này như một cách kiểm hierarchy, nhưng mình chưa tìm được nghiên cứu kiểm chứng riêng cho nó [to confirm].
-  > khi bạn bỏ màu khỏi concept của mình, primary action còn nổi lên không?
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: “Grayscale có thay được kiểm tra accessibility không?” Không. Nó chỉ cho bạn biết hierarchy có đang phụ thuộc vào màu không. Contrast và dấu hiệu không dựa vào màu vẫn cần kiểm riêng.
-- 🎨 Visual hint: REAL. Tracking screen fully desaturated, full bleed or near it, no annotation. Next click restores colour at identical size and position. Two versions worth preparing: one where hierarchy survives, one where it collapses.
-
----
-
-### MILESTONE · Discussion: Chữ xám nhạt
-- Title: Activity
-- On-slide:
-  - Sub: “Chữ xám nhạt nhìn sang hơn, mình đọc được là được.” Bạn đồng ý không?
-- Kiểu thảo luận: Phản biện
-- Speaker notes:
-  - Bỏ màu xong thì còn lại độ đậm nhạt. Về độ đậm nhạt, mình hay nghe câu này.
-  - “Chữ xám nhạt nhìn sang hơn, mình đọc được là được.” Bạn đồng ý không? Gõ “đồng ý” hoặc “không” vào chat, rồi một bạn mỗi phe bật mic nói lý do.
-  - Câu trả lời hay gặp:
-  - Đồng ý: nhìn nhẹ và gọn hơn, chữ phụ không cần nổi
-  - Không: người dùng đứng ngoài nắng hoặc màn hình tối sẽ không đọc được
-  - Không: người thiết kế đọc được vì đã biết trước nội dung
-  - Tuỳ: chữ trang trí thì được, chữ mang thông tin thì không
-  - Hỏi tiếp: “mình đọc được” là ai đọc, trên máy nào, ở đâu?
-  - Câu này không cần cãi bằng gu, vì có con số để đo. Slide sau là con số đó.
+  - Một màu có ba trục: hue là màu gì, saturation là đậm hay xỉn, lightness là sáng hay tối.
+  - Trong công cụ thiết kế, bạn chỉnh được cả ba ở bảng HSL hoặc HSB.
+  - Từ một hue của brand, đổi lightness là có nền nhạt, nút chính và chữ đậm cùng một họ màu.
+  - Saturation cao kéo mắt rất mạnh, vì vậy chỉ nên dành cho chỗ cần chú ý.
+  - HSL không đo đúng độ sáng mà mắt cảm nhận: vàng và xanh dương cùng L 50% nhưng vàng trông sáng hơn hẳn.
+  > màu brand của bạn cần thêm những mức sáng nào để dùng được trên UI?
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Nền tím; line-art hai người trò chuyện, ký hiệu trong bong bóng theo nội dung.
+- 🎨 Visual hint: SCHEMATIC. Three rows of six swatches, one variable changing per row.
+
+---
+
+### DIAGRAM · Lightness decides
+- Kicker: Nguyên tắc
+- Title: Độ sáng quyết định
+- Sub-line: Khác hue chưa chắc đọc được. Bỏ màu đi để kiểm tra.
+- On-slide: Three colour pairs, then the same three in greyscale with ratios
+- Speaker notes:
+  - Đỏ và xanh lá là hai hue đối nhau, nhưng contrast chỉ 1,1 : 1 vì độ sáng gần nhau.
+  - Vàng trên trắng được 1,5 : 1, gần như không đọc được ngoài nắng.
+  - Xanh đậm trên vàng nhạt được 11,9 : 1, đọc rõ cả khi mất màu.
+  - Công thức contrast của WCAG tính từ độ sáng của hai màu, không tính hue.
+  - Vì vậy khi chọn màu chữ và nền, chênh lệch độ sáng là thứ cần kiểm tra trước.
+  > trên concept của bạn, cặp chữ và nền nào sẽ biến mất khi chuyển sang xám?
+- Ví dụ: bản nháp (ba cặp màu chữ và nền)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Top row in colour; click reveals the greyscale row and the measured ratios.
+
+---
+
+### DIAGRAM · Complementary colours
+- Kicker: Phối màu
+- Title: Màu tương phản
+- Sub-line: Hai màu đối nhau trên bánh xe: rất nổi, nên dùng ít.
+- On-slide: Colour wheel with two opposite hues, a wrong and a right screen
+- Speaker notes:
+  - Màu tương phản, hay complementary, là hai màu nằm đối nhau trên bánh xe màu.
+  - Đặt chúng làm chữ và nền thì mắt thấy rung và mỏi, nhất là khi cả hai đều đậm.
+  - Cách dùng an toàn là một màu làm primary, màu đối diện chỉ làm một điểm nhấn nhỏ.
+  - Ở màn bên phải, tím là nút chính và vàng là nhãn giảm giá.
+  - Màn hình vẫn nổi mà mắt biết phải nhìn đâu trước.
+  > điểm nhấn trên concept của bạn là gì, và nó chiếm bao nhiêu diện tích?
+- Ví dụ: bản nháp (màn hình ưu đãi)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Wheel with opposite wedges lit; red-on-green screen, then neutral screen with purple button and small yellow badge.
+
+---
+
+### DIAGRAM · Analogous colours
+- Kicker: Phối màu
+- Title: Màu liền kề
+- Sub-line: Hài hoà để làm một họ màu, khó để phân biệt hai trạng thái.
+- On-slide: Colour wheel with neighbouring hues, status chips before and after
+- Speaker notes:
+  - Màu liền kề, hay analogous, là những màu đứng cạnh nhau trên bánh xe màu.
+  - Chúng hợp để làm nền, gradient hoặc minh hoạ vì nhìn đồng bộ.
+  - Khi dùng cho hai trạng thái như xanh dương và chàm, người dùng phải đọc chữ mới phân biệt được.
+  - Cách sửa là cho hai trạng thái khác nhau về độ sáng, một đậm một nhạt.
+  - Thêm icon để người dùng vẫn nhận ra khi không thấy màu.
+  > trên sản phẩm của bạn có hai trạng thái nào đang dùng màu gần giống nhau?
+- Ví dụ: bản nháp (trạng thái đơn hàng)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Wheel with three neighbouring wedges lit; blue vs indigo chips, then chips that differ in lightness and icon.
+
+---
+
+### DIAGRAM · Build a UI palette
+- Kicker: Cách làm
+- Title: Dựng bảng màu UI
+- Sub-line: Bắt đầu từ xám, thêm một brand, rồi đến màu báo trạng thái.
+- On-slide: Neutral scale, one brand scale, four semantic pairs
+- Speaker notes:
+  - Bảng màu UI nên bắt đầu từ neutral, vì phần lớn màn hình là chữ, nền và đường kẻ.
+  - Neutral cần đủ mức để tách chữ chính, chữ phụ, viền và nền.
+  - Brand thường chỉ cần một hue, chia thành nhiều mức sáng.
+  - Màu semantic báo success, warning, error và info, mỗi màu có một cặp nền nhạt và chữ đậm.
+  - Số mức trên slide là ví dụ, mỗi design system chia khác nhau.
+  - Cách đặt các màu này thành variables sẽ học ở buổi Figma.
+  > bảng màu hiện tại của bạn có bao nhiêu mức neutral, và đủ cho chữ phụ chưa?
+- Ví dụ: bản nháp (bảng màu mẫu)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Three rows revealed in order.
+
+---
+
+### DIAGRAM · Roles, not palettes
+- Kicker: Nguyên tắc
+- Title: Màu theo role
+- Sub-line: Đỏ đã làm button thì lấy gì báo lỗi?
+- On-slide: Five role chips, then the same payment screen with a red button and with a brand button
+- Speaker notes:
+  - Brand, neutral, success, warning, error: mỗi màu có một việc.
+  - Khi đỏ vừa là primary button vừa báo lỗi, người dùng nhìn thông báo lỗi như một nút bấm.
+  - Ở màn bên phải, đỏ chỉ xuất hiện khi có lỗi và đi kèm icon.
+  - Các hệ thống thật đặt màu theo role: Carbon có text-error và support-error, Material 3 dùng cặp primary và on-primary.
+  - Một màu có thể làm hai việc nếu hai việc không bao giờ cùng xuất hiện, nhưng mặc định là một màu một việc.
+  - Màn hình thanh toán trên slide là ví dụ dựng để minh hoạ.
+  > mỗi màu trên màn hình của bạn đang làm đúng một việc nào?
+- Ví dụ: bản nháp (màn hình thanh toán)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Chips, then two payment screens revealed in order.
+
+---
+
+### DIAGRAM · Colour proportion
+- Kicker: Kinh nghiệm
+- Title: Tỉ lệ dùng màu
+- Sub-line: 60-30-10 là điểm bắt đầu, không phải luật.
+- On-slide: A 60-30-10 bar, a restrained screen and a loud one
+- Speaker notes:
+  - 60-30-10 là kinh nghiệm thực hành đến từ thiết kế nội thất và graphic, không phải kết quả nghiên cứu UX.
+  - Ý chính là phần lớn màn hình nên trung tính và màu đậm chiếm rất ít.
+  - Ở màn bên trái, mắt đi thẳng đến nút Đặt lại.
+  - Ở màn bên phải, nút vẫn màu đó nhưng phải tranh chỗ với bốn màu khác.
+  - Màn có nhiều nội dung hình ảnh, như trang món ăn, thì ảnh đã mang màu nên giao diện càng cần trung tính.
+  > nếu chỉ được giữ màu đậm ở một chỗ trên màn hình, bạn giữ chỗ nào?
+- Ví dụ: bản nháp (hai màn hình đơn hàng)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Bar first, then the two screens.
 
 ---
 
@@ -840,6 +905,45 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
 - Câu hỏi hay gặp: “Chữ trang trí có phải đạt không?” Chữ ngẫu nhiên, logo và chữ trong component bị vô hiệu được loại khỏi yêu cầu. Chữ mang thông tin thì phải đạt.
 - 🎨 Visual hint: Two real text samples side by side, deliberately similar. Make the failing one look pleasant. Ratios printed beneath each in large mono, `--sienna` on the failing number only. No X, no tick. The number is the verdict. Có sẵn `assets/diagrams/contrast-flowchart.html` (cây quyết định 3:1 hay 4,5:1) để đi qua ngưỡng cần đạt.
 
+---
+
+### DIAGRAM · Not only colour
+- Kicker: Trợ năng
+- Title: Đừng chỉ dựa vào màu
+- Sub-line: Đơn nào giao thất bại?
+- On-slide: Status dots: normal, simulated deuteranopia, fixed with icon and label
+- Speaker notes:
+  - Ba đơn hàng chỉ khác nhau ở màu của chấm tròn.
+  - Với người mù màu đỏ-lục, chấm xanh và chấm đỏ trông gần như cùng một màu.
+  - Tỉ lệ rối loạn nhìn màu đỏ-lục khoảng 8% nam gốc châu Âu và 0,4% nữ (Birch 2012), thay đổi theo quần thể.
+  - WCAG 1.4.1 yêu cầu màu không phải dấu hiệu duy nhất.
+  - Màn thứ ba vẫn đọc được vì có icon và chữ trạng thái.
+  - Ảnh giữa là mô phỏng theo mô hình Machado 2009, không thay được việc kiểm với người dùng thật.
+  > trên concept của bạn, có thông tin nào chỉ được báo bằng màu?
+- Ví dụ: bản nháp (danh sách đơn hàng)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: SCHEMATIC. Three screens revealed in order; the middle one is a computed red-green simulation (Machado 2009).
+
+---
+
+### IMAGE · The desaturate test
+- Kicker: A second tool you can keep
+- Title: Grayscale test
+- Sub-line: Bỏ hết màu, bạn còn biết bấm vào đâu không?
+- On-slide: The tracking screen in greyscale
+- Speaker notes:
+  - Sau blur test là phép bỏ hẳn màu. Làm mờ hỏi cấu trúc còn không khi bỏ nội dung, grayscale hỏi hierarchy còn không khi bỏ màu.
+  - Hai màn hình A và B có cùng nội dung, và chỉ một trong hai còn primary action nổi lên khi mất màu. Bạn nhìn hai màn hình xám và hỏi: button nào là primary? Ở màn hình đạt, câu trả lời vẫn rõ. Ở màn hình không đạt, mọi thứ chìm vào nhau.
+  - Nếu primary action biến mất trong grayscale thì chỉ có màu đang giữ hierarchy, và màn hình không dùng được với bất kỳ ai không dựa được vào màu: người mù màu, người dùng ngoài nắng gắt, người dùng màn hình cũ.
+  - Cách làm: trong công cụ thiết kế hoặc trình duyệt, bật chế độ grayscale, hoặc áp một lớp desaturate lên màn hình. Mất khoảng mười giây.
+  - Giới hạn: phép thử chỉ kiểm hierarchy khi bỏ màu. Nó không thay được việc đo contrast hay kiểm với người dùng mù màu. NN/g và nhiều blog nêu phép thử này như một cách kiểm hierarchy, nhưng mình chưa tìm được nghiên cứu kiểm chứng riêng cho nó [to confirm].
+  > khi bạn bỏ màu khỏi concept của mình, primary action còn nổi lên không?
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: “Grayscale có thay được kiểm tra accessibility không?” Không. Nó chỉ cho bạn biết hierarchy có đang phụ thuộc vào màu không. Contrast và dấu hiệu không dựa vào màu vẫn cần kiểm riêng.
+- 🎨 Visual hint: REAL. Tracking screen fully desaturated, full bleed or near it, no annotation. Next click restores colour at identical size and position. Two versions worth preparing: one where hierarchy survives, one where it collapses.
+
+---
+
 ### IMAGE · Grab: Một màu mấy việc
 - Kicker: Ví dụ Grab
 - Title: Một màu mấy việc
@@ -859,24 +963,6 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
 
 ---
 
-### STATEMENT · Dev sentence 04
-- Kicker: Say this
-- Title: *"Red is our error role. If we use\nit for the primary button we lose\nthe ability to show an error\non this screen."*
-- On-slide: the role chips, small, beside the quote
-- Speaker notes:
-  - Câu của Layer 4: “Đỏ là role error của mình. Nếu dùng nó cho primary button, màn hình này không còn cách nào để hiện lỗi.”
-  - Vì sao câu này tốt:
-  - Nó nêu một role (error), không nêu một màu đẹp hay xấu
-  - Nó nói về thứ sẽ mất đi (khả năng hiện lỗi), không nói về quy tắc bị phá
-  - Câu này khó phản bác hơn câu kiểu “đừng dùng đỏ cho button vì nó không hợp”, vì developer thấy ngay hậu quả. Nêu hậu quả cụ thể thường dễ được chấp nhận hơn nêu quy tắc.
-  - Nếu developer đáp: “đỏ là màu thương hiệu mà”, bạn trả lời: “vậy mình cần một màu khác cho lỗi, và cả team phải thống nhất không dùng màu thương hiệu cho lỗi. Nếu không, người dùng sẽ nhầm hai thứ.”
-  > màu nào trên màn hình của bạn đang làm hai việc cùng lúc?
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: “Thương hiệu của em đã là màu đỏ thì sao?” Chọn một sắc đỏ khác cho error và cho brand, hoặc dùng icon và chữ để tách nghĩa. Nguyên tắc là hai việc không dùng chung dấu hiệu.
-- 🎨 Visual hint: Series bubble, filled. Small specimen of the five role chips.
-
----
-
 ## 7. The Reveal
 
 ---
@@ -885,9 +971,13 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
 - Kicker: The return
 - Title: Concept lúc đầu
 - Sub-line: Giờ bạn vẫn chọn nó chứ, và vì sao?
-- On-slide: The mentee's concepts again, the two picks ringed: the mentee's with "Lý do của bạn", the instructor's with "Lý do của mình"
+- On-slide: Three drawn example tracking screens (the mentee's own concepts may replace them), two picks ringed: the mentee's with "Lý do của bạn", the instructor's with "Lý do của mình"
 - Speaker notes:
   - Bây giờ bạn vẫn chọn concept đó chứ, và vì sao? Mình đã đi qua bốn layer, nên bạn có từ vựng mà lúc đầu chưa có.
+  - Ba màn hình trên slide là ví dụ vẽ sẵn cho cùng một việc: theo dõi đơn đang giao. Nếu bạn có concept của mình thì so trên concept đó.
+  - Concept 1: bản đồ lớn, trạng thái chữ xám, bốn button cùng màu
+  - Concept 2: giờ giao to nhất, một button primary
+  - Concept 3: timeline đầy đủ, dòng nào cũng nặng như nhau
   - Giờ đọc lại lý do viết ở đầu buổi. Những thay đổi thường gặp:
   - Có người đổi concept, vì chạy các layer cho thấy concept ban đầu có lỗi nhóm hoặc primary
   - Có người giữ concept nhưng lý do đã khác: từ “trông gọn hơn” sang “nhóm rõ hơn”, hoặc “có một primary rõ”
@@ -897,7 +987,7 @@ Less work than it looks. The schematic kit is one Figma component set reused acr
   > lý do của bạn bây giờ khác lý do lúc đầu ở chỗ nào?
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: “Nếu em đổi ý hoàn toàn thì có sao không?” Không sao. Đổi ý vì có lý do mới là kết quả tốt nhất của bốn layer vừa rồi.
-- 🎨 Visual hint: The three placeholders at full size, concept 1 and concept 3 ringed in `--sienna`, each with its one-sentence reason in `--ink-muted`.
+- 🎨 Visual hint: SCHEMATIC. Three phone mockups side by side, one per click: (1) map first, grey status, four equal buttons; (2) large arrival time, one primary button; (3) full timeline, every row equal. Same thin neutral frame on all three; concept 1 and 3 marked by caption colour.
 
 ---
 

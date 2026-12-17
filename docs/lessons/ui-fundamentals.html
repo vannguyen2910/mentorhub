@@ -47,6 +47,7 @@
 <hr />
 <blockquote>
 <p><strong>Sync note, 2026-12-12.</strong> One example slide added after Diagnose the error (profile screen: a fourth type size vs more spacing): 56 slides in the outline, timings unchanged.</p>
+<p><strong>Sync note, 2026-12-13.</strong> Layer 4 rebuilt and lengthened to 20 minutes; two discussion points removed to match the deck; 89 minutes. The Layer 4 dev sentence has no slide any more and is kept here <code>[to confirm]</code>. Previous version: <code>_archive/ui-fundamentals-lesson-pre-colour-2026-12-13.md</code>.</p>
 <p><strong>Sync note, 2026-12-11 (e).</strong> One real Grab example added per layer (five image slides, screenshots in <code>assets/real-grab/</code>): 55 slides, 85 minutes, one extra minute in each of the five layer blocks. Previous version: <code>_archive/ui-fundamentals-lesson-pre-grab-2026-12-11.md</code>.</p>
 <p><strong>Sync note, 2026-12-11 (d).</strong> Two image slides added after the 8pt scale (size ladder, spacing variables in Figma), then one for radius variables: 50 slides, timings unchanged.</p>
 <p><strong>Sync note, 2026-12-11 (c).</strong> One example slide added after Common region (order list: lines between rows vs spacing between groups): 47 slides, timings unchanged.</p>
@@ -136,8 +137,8 @@
 <tr>
 <td>4</td>
 <td>Layer 2</td>
-<td>Hierarchy, and two laws you will hear quoted wrongly, with discussion</td>
-<td>14 min</td>
+<td>Hierarchy, and two laws you will hear quoted wrongly</td>
+<td>11 min</td>
 </tr>
 <tr>
 <td>5</td>
@@ -148,8 +149,8 @@
 <tr>
 <td>6</td>
 <td>Layer 4</td>
-<td>Colour, with discussion</td>
-<td>13 min</td>
+<td>Colour: basics for UI, combinations, palette, checks</td>
+<td>20 min</td>
 </tr>
 <tr>
 <td>7</td>
@@ -171,15 +172,13 @@
 </tr>
 </tbody>
 </table>
-<p>85 minutes scripted into a 90 minute slot. Five teaching layers, one reveal and four discussion points.</p>
+<p>89 minutes scripted into a 90 minute slot. Five teaching layers, one reveal and two discussion points.</p>
 <p><strong>Discussion points</strong> (2 to 3 minutes each, no right answer; each slide is titled "Activity", the topic names below are for the instructor):</p>
 <ul>
 <li>Tìm mãi mới thấy — Màn hình nào bạn dùng mỗi ngày mà vẫn phải tìm một lúc mới thấy thứ mình cần?</li>
-<li>Đang chờ đồ ăn — Bạn đang chờ đồ ăn, mở app ra thì muốn thấy gì đầu tiên?</li>
-<li>Chữ xám nhạt — “Chữ xám nhạt nhìn sang hơn, mình đọc được là được.” Bạn đồng ý không?</li>
 <li>Mai phải giao rồi — Component của team khó hiểu mà mai phải giao. Bạn dùng nó hay làm cái mới?</li>
 </ul>
-<p>If short of time, hide the third, then the first.</p>
+<p>If short of time, hide the first.</p>
 <blockquote>
 <p><strong>Why the layers run in this order.</strong> Reading order, not importance order. Grouping registers before hierarchy, hierarchy before type, type before colour emphasis, and the component is the last thing a person consciously identifies. Teaching in the order a screen is actually read means a student can check their work by looking rather than by remembering a list. It also runs from the most structural decision to the most local, so the expensive mistakes get caught first.</p>
 <p><strong>Why the reveal sits at minute 57 and not at minute 5.</strong> The Aesthetic-Usability Effect only lands if the student has already been caught by it. They pick the prettiest screen in the opening, spend forty minutes learning four layers, and only then find out what happened to them at the start. Named up front it is a fact they nod at. Named after four layers it is an explanation of their own behaviour, and it recontextualises everything they have just learned. Do not move it earlier.</p>
@@ -252,12 +251,18 @@
 <hr />
 <h3 id="v0-layer-4-colour">Layer 4 · Colour</h3>
 <p><strong>The question this layer answers:</strong> what is the one thing to do here?</p>
+<p><strong>From graphic design to UI.</strong> Much of what a graphic designer knows about colour still applies. The difference is that on a screen colour also has to say what to do next, and keep meaning the same thing across screens and states.</p>
+<p><strong>Three axes.</strong> Hue is which colour, saturation is how vivid, lightness is how light or dark. One brand hue at several lightness levels gives tinted backgrounds, the primary button and dark text. HSL lightness is not perceived lightness: yellow and blue at the same L do not look equally bright.</p>
+<p><strong>Lightness decides legibility.</strong> The WCAG contrast ratio is computed from the relative luminance of two colours, not from their hue. Red on green is opposite hues and about 1.1:1.</p>
+<p><strong>Complementary and analogous.</strong> Opposite hues vibrate as text on background; use one as the primary and the other as one small accent. Neighbouring hues make a calm family and are poor at telling two states apart; separate states by lightness and add an icon or label.</p>
+<p><strong>Building a UI palette.</strong> Neutrals first (text, surfaces, borders), then one brand hue in several lightness steps, then semantic pairs (success, warning, error, info), each a light surface with dark text. The number of steps varies between systems. Turning these into variables belongs to UI Foundations: Building in Figma.</p>
+<p><strong>Proportion.</strong> 60-30-10 is a rule of thumb borrowed from interior and graphic design, not a UX research finding. The point is that most of a screen stays neutral.</p>
 <p><strong>Roles, not palettes.</strong> A colour on a screen is not a colour, it is a job: brand, neutral, success, warning, error, and the surface and text values that carry them. The junior version of this layer is picking a palette that looks nice. The working version is assigning meaning, and then never using a meaning-carrying colour for anything else. The moment error red is also the primary button, the screen has lost the ability to say error.</p>
 <p><strong>Von Restorff again, which is why this layer is short.</strong> Colour is the strongest emphasis lever, which makes it the easiest to spend badly. If the primary action is not the only saturated element on the screen, it is not the primary action.</p>
 <p><strong>Contrast, taught as one rule and a tool.</strong> WCAG 2.2 AA: 4.5:1 for body text, 3:1 for large text and for the non-text parts that carry meaning. Check it, do not estimate it. This layer teaches one rule and the habit of running the tool, not accessibility as a topic. That deserves its own session and does not fit in ten minutes.</p>
 <p><strong>The numbers behind the rule.</strong> WCAG 2.2 AA: SC 1.4.3 requires 4.5:1 for normal text and 3:1 for large text, meaning at least 24px, or 18.5px bold. SC 1.4.11 requires 3:1 against adjacent colours for the parts of a control, and for graphics, that a person needs in order to identify them. Ratios are not rounded: 4.499:1 fails. Use <code>assets/diagrams/contrast-flowchart.html</code> to walk a student through which ratio an element needs. The measure is still debated: critics say the WCAG 2 formula does not match perceived contrast, and APCA is proposed as an alternative, but its place in WCAG 3 is undecided and independent validation was not found. The WCAG 2 ratio remains the standard test today.</p>
 <p><strong>Why it is worth a hard gate.</strong> The WebAIM Million survey of February 2026 found low-contrast text on 83.9% of the home pages of the top million sites (79.1% in 2025). That is an automated test of home pages only, and automated tools catch part of WCAG, but it shows how rarely this gets checked.</p>
-<p><strong>Colour must not be the only cue.</strong> WCAG 2.2 SC 1.4.1 says colour cannot be the only way to show information, an action or an error. Red-green colour deficiency affects about 8% of men of European descent and about 0.4% of women, with lower rates in some other populations. GOV.UK's error summary shows a non-colour cue in practice: a hidden "Error:" prefix for screen readers and the same word in the page title (<code>assets/real-layer-4-colour/govuk-error-summary-default.png</code>).</p>
+<p><strong>Colour must not be the only cue.</strong> Show a list of orders whose status is a coloured dot, then the same list through a red-green simulation (computed with the Machado et al. 2009 model; a simulation, not a user test). WCAG 2.2 SC 1.4.1 says colour cannot be the only way to show information, an action or an error. Red-green colour deficiency affects about 8% of men of European descent and about 0.4% of women, with lower rates in some other populations. GOV.UK's error summary shows a non-colour cue in practice: a hidden "Error:" prefix for screen readers and the same word in the page title (<code>assets/real-layer-4-colour/govuk-error-summary-default.png</code>).</p>
 <p><strong>The blur and desaturate tests, and their scope.</strong> NN/g and others recommend blurring or greyscaling a screen: whatever still stands out is the hierarchy. The test checks hierarchy and grouping only. It does not check legibility or contrast, and we found no study validating it, so describe it as a quick check, not a measurement.</p>
 <p>The reason it is a hard gate rather than a guideline is worth one sentence: it is the only decision on this screen that has a correct answer, and a junior arguing from a measured number rather than a preference is in a different conversation entirely.</p>
 <p><strong>Worked example.</strong> The tracking screen's status text is frequently mid-grey on white, which fails, and nobody notices because it fails by a small margin and the screen looks calm. Calm and unreadable are easy to confuse.</p>
