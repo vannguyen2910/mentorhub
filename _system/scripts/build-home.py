@@ -889,7 +889,7 @@ def load_mentees():
         mm = parse_front_matter((d / "mentee.md").read_text(encoding="utf-8"))[0] if (d / "mentee.md").exists() else {}
         roadmap = re.search(r"^##\s+(Roadmap to .*)$", body, re.M)
         name = mm.get("name") or meta.get("student") or d.name.replace("-", " ").title()
-        if " " not in name and d.name.count("-"):
+        if not mm.get("name") and " " not in name and d.name.count("-"):
             name = d.name.replace("-", " ").title()
         sess_dir = d / "sessions"
         sessions = sorted(sess_dir.glob("session-*.md")) if sess_dir.exists() else []
