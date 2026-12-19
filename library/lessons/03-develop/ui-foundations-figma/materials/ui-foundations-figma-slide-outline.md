@@ -2,11 +2,11 @@
 title: "UI Foundations: Building in Figma"
 lesson_file: "ui-foundations-figma-lesson.md"
 level: "Beginner"
-slide_count: 54
-duration: "90 min"
+slide_count: 45
+duration: "60 min"
 status: draft
 built_deck: "https://claude.ai/artifact/LGLDrbqwhnSiXAHq955s1F"
-last_synced: 2026-12-17
+last_synced: 2026-12-19
 ---
 
 ## Session metadata
@@ -14,13 +14,13 @@ last_synced: 2026-12-17
 | Field | Value |
 |---|---|
 | Program | Private training |
-| Track / session | Buổi dựng trên Figma, 90 phút, một học viên làm trên file của mình |
+| Track / session | Buổi demo trên Figma, 60 phút, một học viên; học viên dựng file của mình sau buổi |
 | Stage | Develop |
 | Prior session | UI Fundamentals. Output: chosen-concept.png (concept thô, chưa làm sạch), decision sheet và token set (rút ra từ bài vẽ lại một màn hình tham chiếu với theme của học viên). |
 | Next session | Design System |
-| Running example | File mẫu "xấu" (màn hình "Lịch hẹn của tôi" với 8 lỗi) ở đầu mỗi nhiệm vụ; concept của học viên ở phần còn lại |
+| Running example | File mẫu "xấu" (màn hình "Lịch hẹn của tôi" với 8 lỗi) để demo; concept của học viên ở bài tập sau buổi |
 
-**Slide structure:** 54 slide. Thứ tự: COVER, AGENDA, sáu phần (mỗi phần mở bằng SECTION DIVIDER; phần 02 đến 05 kết bằng MILESTONE cho phần làm việc), rồi quick check, PRACTICE và END. Tất cả đều là slide chính. Buổi này là buổi dựng nên không có phần Q&A riêng; câu hỏi được trả lời khi đang làm. Prototype không nằm trong buổi này vì đã có lesson riêng.
+**Slide structure:** 45 slide, khớp thứ tự deck: COVER, AGENDA, năm phần (mỗi phần mở bằng SECTION DIVIDER; auto layout, components và breakpoints kết bằng RECAP), quick check, PRACTICE, END. Người dạy demo trong Figma theo từng slide; thời lượng nằm trong speaker notes, tổng 57 phút và 3 phút dự phòng.
 
 ---
 
@@ -38,12 +38,14 @@ last_synced: 2026-12-17
   - Product Design Instructor
 - Right panel photo: Ảnh thật, một màn hình laptop mở file thiết kế với các frame xếp ngay ngắn, ánh sáng ấm, tập trung
 - Speaker notes:
-  > Hôm nay mình dựng concept bạn đã chọn thành một file Figma người khác mở lên là hiểu.
-  - Bạn đã có concept, decision sheet và token set từ buổi UI Fundamentals, nên hôm nay mình không bàn lại vì sao chọn giá trị nào
-  - Buổi này là buổi làm: mình vào việc ngay từ đầu, không có phần demo
-  - Bốn việc theo thứ tự: variables, auto layout, component, rồi cho cùng một thiết kế chạy ở hai kích thước
-  - Mỗi việc mở bằng vài phút sửa lỗi trên một file mẫu “xấu” trước khi làm trên file của bạn
-  > Bạn đã mở file của mình và token set chưa?
+
+  - Hôm nay chúng ta dựng concept đã chọn thành một file Figma mà người khác mở lên là hiểu.
+  - Bạn đã có concept, decision sheet và token set từ buổi UI Fundamentals, nên hôm nay không bàn lại vì sao chọn giá trị nào.
+  - Buổi dài sáu mươi phút: mỗi slide đi kèm phần làm trực tiếp trong Figma, bạn làm trên file của mình sau buổi.
+
+  Thời lượng: 1 phút.
+
+  > Câu hỏi cho bạn: bạn đã mở file của mình và token set chưa?
 - Ví dụ: Không cần. Slide mở đầu.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Cover layout, fixed. White left panel with year line, stage label, title (accent on line 2) and subtitle. Right panel is the real photo with dark gradient overlay, name and three credential lines bottom-left.
@@ -67,132 +69,88 @@ last_synced: 2026-12-17
   - 06
   - Handoff
 - Speaker notes:
-  > Sáu phần, và các phần làm việc từ phần hai trở đi đều mở bằng một lỗi thật trên file mẫu.
-  - Phần một chỉ kiểm file đã dọn trước buổi, khoảng mười phút
-  - Bốn phần sau là bốn nhiệm vụ: mười lăm, hai mươi mốt, hai mươi bốn và mười bốn phút
-  - Phần cuối của buổi là sáu phút rà lại, trong đó có ba phút dự phòng
-  - Thứ tự này có lý do: auto layout dùng spacing lấy từ variables, và breakpoint dùng mode của chính những variables đó
-  > Variables đứng trước auto layout, vì auto layout sẽ lấy khoảng cách từ variables.
+
+  - Buổi có năm phần.
+
+  1. Variables
+
+  - Chuyển token set thành giá trị có tên, chín phút.
+
+  2. Auto layout
+
+  - Dựng màn hình tự co giãn, mười sáu phút.
+
+  3. Components
+
+  - Biến phần tử lặp lại thành component, mười tám phút.
+
+  4. Breakpoints
+
+  - Cho cùng một thiết kế chạy ở hai kích thước, sáu phút.
+
+  5. Handoff
+
+  - Dev Mode và checklist trước khi gửi file, bốn phút.
+  - Thứ tự này có lý do: auto layout lấy spacing từ variables, còn breakpoint dùng mode của chính những variables đó.
+
+  Thời lượng: 1 phút.
+
+  > Câu hỏi cho bạn: trong năm phần, phần nào bạn thấy lạ nhất?
 - Ví dụ: Không cần. Slide agenda.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Typographic
 
 ---
 
-### 03 · SECTION DIVIDER · File check
-- Num: 01
-- Kicker: Chuyển phần
-- Title: File\n*check*
-- Sub: Một người lạ mở file, tìm được đường không?
-- Speaker notes:
-  > Việc đầu tiên không phải dựng gì cả, mà là xem một người lạ có tìm được đường trong file của bạn không.
-  - File đã được dọn theo guide gửi trước buổi
-  - Mười phút này chỉ kiểm lại kết quả và chốt concept sẽ dựng
-- Ví dụ: Không cần. Slide chuyển phần.
-- Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Typographic
-
----
-
-### 04 · DIAGRAM · File gọn trông thế nào
-- Kicker: Cấu trúc
-- Title: File gọn trông\n*thế nào*
-- On-slide:
-  - Năm page, mỗi page một việc
-  - Frame đặt tên theo Màn/Thiết-bị
-  - Có một chỗ cho bản đã chốt
-- Speaker notes:
-  > Một designer mở file của đồng nghiệp để dựng tiếp. Trang đầu có ba màn hình tên Frame 1, Frame 1 copy và Frame 1 final 2, cạnh một ghi chú “NHÁP, đừng xoá”.
-  - Không ai biết bản nào là bản cuối, nên việc đầu tiên là hỏi lại người làm; đó là một file không tự giải thích được
-  - Cấu trúc nhắm tới có năm page: Cover, Components, Screens, Handoff và _Archive
-  - Trong Screens, các frame gom theo section và đặt tên theo quy ước Màn/Thiết-bị, ví dụ Booking/Mobile
-  - Phép thử: một người lạ mở file và, trong ba mươi giây, tìm được màn hình đang làm, nơi chứa component và bản đã chốt
-  - Đây là phần hầu hết giáo trình Figma công khai không dạy riêng, nên mình giữ nó ở đầu buổi
-  > File của bạn có qua được phép thử ba mươi giây không?
-- Ví dụ: có (file có Frame 1, Frame 1 copy, Frame 1 final 2)
-- Câu hỏi hay gặp: Có cần đủ cả năm page không? Page Handoff có thể để trống đến khi có bản chốt; điều quan trọng là mỗi loại việc có một chỗ riêng.
-- 🎨 Visual hint: SCHEMATIC. `assets/diagrams/file-structure-clean.html`: cây File, năm page, section Booking và hai frame; Screens nhấn màu cam.
-
----
-
-### 05 · NUMBERED · Đặt tên cho ba loại thứ
-- Kicker: Quy ước
-- Title: Đặt tên cho ba loại thứ
-- On-slide:
-  - Layer: theo vai trò, card, title, cta
-  - Variable: color/action/fill
-  - Component: Button/Primary/Hover
-- Speaker notes:
-
-  > Ba thứ cần tên, và cả ba đều đi theo một nguyên tắc: tên nói vai trò, không nói hình dạng hay giá trị hiện tại.
-
-  - Layer: card, title, cta, thay cho Frame 12 hay Rectangle 3
-  - Variable: color/action/fill vẫn đúng khi màu đổi, còn blue-main thì sai ngay lúc đổi
-  - Component: Button/Primary/Hover, nhóm trước rồi tới tên và trạng thái, theo cách Figma Help gợi ý
-  - Carbon dùng text-primary và button-primary-active; Atlassian dùng color.background.danger.bold.hovered
-  - Material 3 và Primer chưa mở được trang gốc nên không trích
-
-  > Tên layer nào trong file của bạn đang nói hình dạng thay cho vai trò?
-- Ví dụ: có (file mẫu xấu: Frame 1, Rectangle 3)
-- Câu hỏi hay gặp: Quy tắc atomic a/m/o có dạy không? Không, để buổi Design System.
-- 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ cùng cấp: Layer, Variable, Component, mỗi thẻ một ví dụ tên.
-
----
-
-### 06 · MILESTONE · Kiểm file của bạn
-- Kicker: Activity
-- Num: 10 min
-- Title: Kiểm file\n*của bạn*
-- Prompt: Tìm màn hình đang làm, nơi chứa component và bản đã chốt trong ba mươi giây. Chốt concept sẽ dựng.
-- On-slide: nothing else
-- Speaker notes:
-  > Bạn tìm giúp mình ba thứ trong file của bạn: màn hình đang làm, nơi chứa component và bản đã chốt.
-  - Mười phút, trên file bạn đã dọn trước buổi
-  - Mình quét layers panel và danh sách page để xem còn tên mặc định hay frame nháp nằm sai chỗ
-  - Concept sẽ dựng là chosen-concept.png (thô, chưa làm sạch) đặt cạnh token set của buổi UI Fundamentals. Layer đầu tiên không ổn trong decision sheet được sửa khi dựng màn hình nếu còn thời gian, và không làm lệch lịch buổi
-  - Concept còn thô, chưa có chữ thật, thì dựng với nội dung giữ chỗ và ghi lại
-  - File chưa dọn xong thì dọn nhanh các lỗi lớn nhất, phần còn lại ghi thành homework
-  > Concept nào bạn dựng hôm nay, và token set của nó nằm ở đâu?
-- Ví dụ: Không cần. Đây là phần làm việc trên file của học viên.
-- Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Milestone layout, sienna background.
-
----
-
-### 07 · SECTION DIVIDER · Variables
+### 03 · SECTION DIVIDER · Variables
 - Num: 02
 - Kicker: Chuyển phần
 - Title: *Variables*
 - Sub: Từ ba mã màu gõ tay đến một giá trị có tên
 - Speaker notes:
-  > Mình bắt đầu từ chỗ nhỏ nhất: một giá trị chỉ nên được viết ra một lần.
-  - Variables là phần mười lăm phút đầu tiên của buổi làm việc
-  - Hai collection, ba nhóm giá trị, chưa dạy modes ở đây
+
+  - Chúng ta bắt đầu từ chỗ nhỏ nhất: một giá trị chỉ nên viết ra một lần.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: bạn đã nghe tới variables trong Figma chưa?
+
+  > Câu hỏi cho bạn: theo bạn, variable là gì?
+
+  > Câu hỏi cho bạn: bạn nghĩ nó giúp được việc gì trong file của mình?
+  - Chúng ta xem một màn hình mẫu trước.
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Typographic
 
 ---
 
-### 08 · IMAGE · Ba nút cam, ba giá trị
+### 04 · IMAGE · Ba nút cam, ba giá trị
 - Kicker: File mẫu
 - Title: Ba nút cam,\n*ba giá trị*
 - On-slide:
   - File mẫu: ba sắc cam và nhiều xám gần giống nhau, tất cả gõ tay
 - Speaker notes:
-  > Trên màn hình này có ba nút cam. Nhìn bằng mắt thì cùng một màu, nhưng mã màu là E8590C, E8590D và e75a0c.
-  - Đó là ba giá trị gõ tay; thương hiệu đổi sang màu cam khác thì ba chỗ phải sửa riêng
-  - Đến chỗ thứ tư đã bị bỏ sót, vì không có gì cho biết còn chỗ nào dùng màu đó
-  - Cũng trên màn hình này, chữ xám có ba mã gần giống nhau: 333333, 3A3A3A và 2f2f2f
-  - Đây là file mẫu dựng sẵn với đủ tám lỗi người mới hay gặp; các lỗi khác sẽ lộ ra ở những phần sau
-  > Trong file của bạn, có màu nào đang được gõ tay ở nhiều chỗ không?
+
+  - Màn hình này có ba nút cam. Nhìn bằng mắt thì cùng một màu, nhưng mã là E8590C, E8590D và E75A0C.
+  - Đó là ba giá trị gõ tay: đổi màu thương hiệu thì phải sửa riêng từng chỗ.
+  - Sửa đến chỗ thứ tư là dễ sót, vì không có gì cho biết còn chỗ nào dùng màu đó.
+  - Chữ xám cũng có ba mã gần giống nhau: 333333, 3A3A3A và 2F2F2F.
+  - File mẫu này dựng sẵn các lỗi người mới hay gặp, những lỗi khác sẽ lộ ra ở các phần sau.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Chọn lần lượt ba nút cam và đọc mã Fill.
+  - Chọn cả ba nút, xem mục Selection colors liệt kê ba mã.
+
+  > Câu hỏi cho bạn: trong file của bạn, màu nào đang được gõ tay ở nhiều chỗ?
 - Ví dụ: có (file mẫu xấu: ba nút cam)
 - Câu hỏi hay gặp: Nhìn bằng mắt thì giống nhau, sao vẫn coi là sai? Vì mắt không phân biệt được E8590C và E8590D, nhưng việc đổi màu hàng loạt thì cần biết chính xác chỗ nào dùng giá trị nào.
 - 🎨 Visual hint: REAL. `assets/bad-file-sample-screen.png`, ảnh chụp màn hình file mẫu, gần như toàn khung, khoanh nhẹ ba nút cam.
 
 ---
 
-### 09 · NUMBERED · Variables có sáu loại
+### 05 · NUMBERED · Variables có sáu loại
 - Kicker: Định nghĩa
 - Title: Variables có sáu loại
 - On-slide:
@@ -201,67 +159,35 @@ last_synced: 2026-12-17
   - Tối đa 5.000 variable mỗi collection
 - Speaker notes:
 
-  > Buổi này dùng hai loại: color cho vai trò màu, và number cho spacing và cỡ chữ.
+  - Figma có sáu loại variable, hôm nay chúng ta dùng hai.
 
-  - Figma có sáu loại: color, number, string, boolean, timing, easing
-  - Number là loại hay bị quên: padding, gap, bo góc và cỡ chữ đều là number
-  - Một collection chứa tối đa 5.000 variable và có thể publish thành library
-  - Scope giới hạn variable chỉ hiện ở thuộc tính phù hợp, nên đặt sớm
-  - Giới hạn publish theo từng gói chưa có nguồn xác nhận, nên chưa nêu con số
+  1. Color
 
-  > Trong token set của bạn, giá trị nào là color, giá trị nào là number?
+  - Dùng cho vai trò màu: fill, stroke, màu chữ.
+
+  2. Number
+
+  - Dùng cho padding, gap, bo góc và cỡ chữ. Spacing không cần style riêng, number là đủ.
+
+  3. Bốn loại còn lại
+
+  - String, boolean, timing và easing: biết là có, hôm nay chưa dùng.
+  - Mỗi variable có scope, tức là nó chỉ hiện ở đúng loại thuộc tính. Ví dụ variable spacing chỉ hiện ở gap và padding.
+  - Đặt scope sớm thì panel chọn variable gọn hơn và ít gắn nhầm.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Mở panel Variables, bấm tạo variable để thấy các loại.
+  - Tạo space/16 kiểu number, mở phần scope và chỉ bật Gap và Padding.
+
+  > Câu hỏi cho bạn: trong token set của bạn, giá trị nào là color, giá trị nào là number?
 - Ví dụ: có (token set của học viên)
 - Câu hỏi hay gặp: Spacing có cần style riêng không? Không, spacing là variable kiểu number.
 - 🎨 Visual hint: TYPOGRAPHIC. Sáu thẻ xếp hai hàng, mỗi thẻ một loại và một tên ví dụ.
 
 ---
 
-### 10 · IMAGE · Panel Variables
-- Kicker: Trong Figma
-- Title: Panel Variables
-- On-slide:
-  - Collections: Colors, Radius, Sizings, Spacing, Themes
-  - Groups: primary, secondary, info...
-  - Alias: contrast-text trỏ về white/main
-- Speaker notes:
-
-  > Đây là panel Variables của một file design system mẫu.
-
-  - Bên trái là các collection: Colors 128 variable, Radius 16, Sizings 220, Spacing 27, Themes 61
-  - Bên dưới là các group, gom theo vai trò như primary, secondary, info, success, warning, error
-  - Dòng contrast-text hiện white/main thay cho mã màu: đó là alias, đổi white/main thì mọi chỗ trỏ về nó đổi theo
-  - Nhãn giao diện là của phiên bản Figma trong ảnh
-
-  > Nếu token set của bạn có năm nhóm giá trị, bạn sẽ chia thành những collection nào?
-- Ví dụ: có (ảnh chụp từ file design system mẫu của người hướng dẫn)
-- Câu hỏi hay gặp: None.
-- 🎨 Visual hint: REAL. Ảnh chụp panel Variables, đặt bên phải; ba dòng chú thích bên trái.
-
----
-
-### 11 · DIAGRAM · Primitive và semantic
-- Kicker: Cách làm
-- Title: Primitive và\n*semantic*
-- On-slide:
-  - Primitive giữ giá trị thô: blue-500
-  - Semantic giữ vai trò: color/action/fill
-  - Component chỉ dùng semantic
-- Speaker notes:
-  > Có hai lớp tên. Lớp dưới là giá trị thô, ví dụ blue-500. Lớp trên là vai trò, ví dụ color/action/fill, và nó trỏ xuống blue-500.
-  - Nút Button và liên kết Link đều dùng color/action/fill; chúng không biết blue-500 là gì
-  - Khi cần chế độ tối, mode Dark của color/action/fill trỏ sang blue-300; Button và Link không phải sửa gì
-  - Đường nét đứt màu cam trên sơ đồ là lỗi hay gặp: component trỏ thẳng vào primitive, nên đổi theme là phải sửa từng component
-  - Đặt tên theo vai trò chứ không theo màu: color/action/fill vẫn đúng khi màu đổi, còn “blue-main” thì sai ngay lúc đổi
-  - Tên dạng đường dẫn có dấu gạch chéo làm các biến tự gom nhóm trong panel
-  - Buổi này chỉ làm hai collection và ba nhóm: spacing, vai trò màu và cỡ chữ; quy tắc đặt tên đầy đủ để dành cho buổi Design System
-  > Token set của bạn có những vai trò màu nào, và mỗi vai trò đang trỏ về giá trị nào?
-- Ví dụ: có (Button và Link cùng dùng color/action/fill)
-- Câu hỏi hay gặp: Có bắt buộc hai collection không? Với file nhỏ vẫn nên làm vậy từ đầu, vì thêm lớp semantic về sau tốn công hơn nhiều so với làm ngay.
-- 🎨 Visual hint: SCHEMATIC. `assets/diagrams/variable-alias-chain.html`: Button, Link, color/action/fill, blue-500, blue-300; một đường nét đứt cam từ Button thẳng tới primitive.
-
----
-
-### 12 · COMPARE · Styles và variables
+### 06 · COMPARE · Styles và variables
 - Kicker: So sánh
 - Title: Styles và variables
 - On-slide:
@@ -270,22 +196,68 @@ last_synced: 2026-12-17
   - Variables gắn được vào text style
 - Speaker notes:
 
-  > Hai thứ này không loại trừ nhau.
+  - Hai thứ này dùng chung được, không phải chọn một.
 
-  - Styles gom nhiều thuộc tính lại thành một nhóm, như text style gồm font, cỡ chữ và line height
-  - Variables là một giá trị có tên, có alias và có mode
-  - Styles không alias được sang style khác, còn variables thì có, nên chuỗi primitive sang semantic chỉ làm được bằng variables
-  - Variables gắn được vào text style và color style, nên hai thứ dùng chung được
-  - Quy tắc của buổi: giá trị đơn thành variables; nhóm thuộc tính của chữ có thể vẫn là text style
+  1. Styles
 
-  > Thứ nào trong file của bạn đang là style mà nên là variable?
+  - Gom nhiều thuộc tính vào một tên, ví dụ text style gồm font, cỡ chữ và line height.
+  - Style không alias sang style khác được.
+
+  2. Variables
+
+  - Một giá trị có tên, có alias và có mode.
+  - Variable gắn được vào text style và color style.
+  - Quy tắc cho hôm nay: giá trị đơn như màu, spacing, cỡ chữ thì đặt variable. Nhóm thuộc tính của chữ vẫn có thể là text style, lấy cỡ chữ từ variable.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Tạo một text style, rồi gắn variable cỡ chữ vào style đó.
+
+  > Câu hỏi cho bạn: trong file của bạn, thứ nào đang là style mà nên là variable?
 - Ví dụ: Không cần. Slide so sánh khái niệm.
 - Câu hỏi hay gặp: Có phải bỏ styles không? Không, styles vẫn dùng cho nhóm thuộc tính.
 - 🎨 Visual hint: Two-column compare: Styles và Variables, mỗi bên ba dòng.
 
 ---
 
-### 13 · IMAGE · Styles trong một file
+### 07 · IMAGE · Panel Variables
+- Kicker: Trong Figma
+- Title: Panel Variables
+- On-slide:
+  - Collections: Colors, Radius, Sizings, Spacing, Themes
+  - Groups: primary, secondary, info...
+  - Alias: contrast-text là alias của white/main
+- Speaker notes:
+
+  - Đây là panel Variables của một file design system mẫu.
+
+  1. Collections
+
+  - Bên trái là danh sách collection: Colors, Radius, Sizings, Spacing, Themes.
+
+  2. Groups
+
+  - Trong mỗi collection, variable được gom theo vai trò như primary, success, error.
+
+  3. Alias
+
+  - Dòng contrast-text hiện white/main thay vì mã màu. Đó là alias: đổi white/main thì mọi chỗ dùng nó đổi theo.
+
+  Demo trong Figma (cả slide 3 phút):
+
+  - Tạo collection Primitives với blue-500.
+  - Tạo collection Semantic với color/action/fill, alias sang blue-500.
+  - Gắn color/action/fill cho ba nút cam.
+  - Đổi giá trị blue-500, ba nút đổi theo.
+
+  > Câu hỏi cho bạn: token set của bạn có năm nhóm giá trị thì bạn chia thành những collection nào?
+- Ví dụ: có (ảnh chụp từ file design system mẫu của người hướng dẫn)
+- Câu hỏi hay gặp: None.
+- 🎨 Visual hint: REAL. Ảnh chụp panel Variables, đặt bên phải; ba dòng chú thích bên trái.
+
+---
+
+### 08 · IMAGE · Styles trong một file
 - Kicker: Trong Figma
 - Title: Styles trong một file
 - On-slide:
@@ -294,56 +266,53 @@ last_synced: 2026-12-17
   - Nút cộng: Text, Color, Effect, Animation, Layout guide
 - Speaker notes:
 
-  > Ba ảnh từ cùng một file design system mẫu.
+  1. Bốn nhóm style
 
-  - Panel Styles chia thành Text styles, Color styles, Effect styles và Layout guide styles
-  - Nhóm Text styles desktop: h1 cỡ 64 với line height 80, h2 48 với 64, xuống đến caption 12 với 18
-  - Menu dấu cộng có năm loại: Text, Color, Effect, Animation, Layout guide; tên Layout guide khớp với tên mới của layout grid
-  - Cỡ chữ của text style có thể lấy từ một variable
+  - Text, Color, Effect và Layout guide.
 
-  > File của bạn đang có những text style nào, và cỡ chữ của chúng có lấy từ variable không?
+  2. Text style desktop
+
+  - Từ h1 cỡ 64 đến caption cỡ 12, mỗi style gom font, cỡ chữ và line height.
+
+  3. Nút cộng
+
+  - Menu tạo năm loại style, có thêm Animation.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Bỏ chọn mọi layer để thấy Styles ở panel bên phải.
+  - Bấm dấu cộng, xem các loại style.
+
+  > Câu hỏi cho bạn: trong file của bạn đang có những style nào?
 - Ví dụ: có (ba ảnh chụp từ file design system mẫu)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ba ảnh chụp xếp ngang, mỗi ảnh một chú thích ngắn.
 
 ---
 
-### 14 · MILESTONE · Token set vào file
-- Kicker: Activity
-- Num: 15 min
-- Title: Token set\n*vào file*
-- Prompt: Sửa một nhóm màu trên file mẫu, rồi tạo hai collection cho token set của bạn.
-- On-slide: nothing else
-- Speaker notes:
-  > Bốn phút đầu trên file mẫu: gắn một variable cho một trong ba nút cam và xem đổi giá trị thay đổi những gì.
-  - Mười một phút còn lại trên file của bạn
-  - Collection primitive nhận giá trị thô từ token set; collection semantic đặt tên theo vai trò và trỏ về primitive bằng alias
-  - Ba nhóm: spacing, vai trò màu và cỡ chữ
-  - Các lỗi mình sẽ chỉ ra khi làm: đặt tên theo màu, gắn component vào primitive, variable có tên nhưng chưa gắn vào layer nào
-  - Modes chưa làm ở đây, để dành cho phần cuối
-  > Khi xong, đổi một giá trị primitive và xem layer nào đổi theo.
-- Ví dụ: Không cần. Đây là phần làm việc trên file của học viên.
-- Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Milestone layout, sienna background.
-
----
-
-### 15 · SECTION DIVIDER · Auto layout
+### 09 · SECTION DIVIDER · Auto layout
 - Num: 03
 - Kicker: Chuyển phần
 - Title: Auto\n*layout*
 - Sub: Layout co giãn theo luật, không theo đặt tay
 - Speaker notes:
-  > Auto layout là cách để một màn hình tự sắp lại khi nội dung hay kích thước đổi.
-  - Phần hai mươi mốt phút, dài nhất sau component
-  - Spacing sẽ lấy từ variables vừa tạo
+
+  - Auto layout giúp màn hình tự sắp lại khi nội dung hay kích thước đổi. Spacing sẽ lấy từ variables vừa tạo.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: bạn đã dùng auto layout bao giờ chưa?
+
+  > Câu hỏi cho bạn: theo bạn, auto layout khác đặt tay ở chỗ nào?
+
+  > Câu hỏi cho bạn: bạn đã gặp lúc nào đổi chữ mà cả bố cục bị lệch chưa?
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Typographic
 
 ---
 
-### 16 · DIAGRAM · Hug, Fill, Fixed
+### 10 · DIAGRAM · Hug, Fill, Fixed
 - Kicker: Cách làm
 - Title: Hug, Fill,\n*Fixed*
 - On-slide:
@@ -352,45 +321,76 @@ last_synced: 2026-12-17
   - Fill: lấp đầy khung cha
   - Cha Hug và con Fill: mâu thuẫn
 - Speaker notes:
-  > Ở file mẫu có hàng “Nhắc tôi trước 30 phút”. Cha để Hug, con để Fill, và chữ bị cắt ở “Nhắc tôi trước 3”.
-  - Cha chờ con quyết định chiều rộng, còn con chờ cha; triệu chứng là chữ bị cắt chứ không phải một thông báo lỗi
-  - Fixed là số cố định, Hug là ôm theo nội dung bên trong, Fill là lấp đầy phần còn lại của khung cha
-  - Fill chỉ có khi khung cha là auto layout và layer con không ở chế độ Ignore auto layout (trước đây gọi là absolute position)
-  - Gõ một con số vào ô width, hoặc kéo tay một layer cho vừa khít, đều làm layer đó thành Fixed
-  - Một trục chỉ nên có một bên quyết định kích thước; cách sửa là cha Fixed hoặc Fill, hoặc con Hug
-  - Cặp cha Hug và con Fill trong file mẫu được dựng bằng API; kết quả khi làm tay cần được thử lại
-  > Trong màn hình của bạn, khung nào đang là Hug mà bên trong có con Fill?
+
+  - Ở file mẫu, hàng “Nhắc tôi trước 30 phút” bị cắt còn “Nhắc tôi trước 3”. Lý do nằm ở cách mỗi khung quyết định kích thước.
+
+  1. Fixed
+
+  - Một con số cố định, ví dụ 120. Gõ số vào ô width hoặc kéo tay là layer thành Fixed.
+
+  2. Hug
+
+  - Ôm theo nội dung bên trong, như nút hay chip.
+
+  3. Fill
+
+  - Lấp đầy phần còn lại của khung cha, và chỉ có khi khung cha dùng auto layout.
+
+  4. Hug + Fill
+
+  - Cha chờ con, con chờ cha, nên chữ bị cắt mà Figma không báo lỗi.
+  - Cách sửa: cha để Fixed hoặc Fill, hoặc con để Hug.
+
+  Demo trong Figma (cả slide 2,5 phút):
+
+  - Chọn hàng “Nhắc tôi trước 30 phút”, cho khung cha Hug và chữ Fill để chữ bị cắt.
+  - Đổi khung cha sang Fixed, chữ hiện đủ.
+
+  > Câu hỏi cho bạn: trong màn hình của bạn, khung nào đang Hug mà bên trong có con Fill?
 - Ví dụ: có (file mẫu xấu: hàng "Nhắc tôi trước 30 phút")
 - Câu hỏi hay gặp: Vì sao Fill không hiện trong panel? Vì khung cha chưa phải auto layout, hoặc layer con đang ở Ignore auto layout (trước đây gọi là absolute position).
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/hug-fill-fixed.html`: bốn cặp cha và con; ô cuối màu cam, chữ bị cắt.
 
 ---
 
-### 17 · IMAGE · Menu Resizing
+### 11 · IMAGE · Menu Resizing
 - Kicker: Trong Figma
 - Title: Menu Resizing
 - On-slide:
-  - Mở menu: mũi tên cạnh con số ở ô W hoặc H
+  - Mở menu: mũi tên cạnh con số
   - Fixed width, Hug contents, Fill container
-  - Add min width, Add max width
+  - Min và max: Fill có giới hạn
 - Speaker notes:
 
-  > Menu này mở bằng mũi tên nhỏ cạnh con số ở ô W hoặc H trong phần Auto layout.
+  - Trong phần Auto layout, bấm mũi tên cạnh con số ở ô W hoặc H để mở menu này.
 
-  - Ba dòng đầu là ba kiểu kích thước: Fixed width (kèm con số), Hug contents, Fill container; dấu tích là kiểu đang dùng
-  - Gõ một con số vào ô cũng đưa layer về Fixed
-  - Add min width và Add max width nằm cùng menu, nên con Fill có giới hạn co giãn mà không đổi kiểu
-  - Apply variable gắn một variable vào chiều rộng
-  - Nhãn là của bản Figma lúc chụp, tháng 12/2026
+  1. Mở menu
 
-  > Khung nào trong concept của bạn đang là Fill mà chưa có min hoặc max?
+  - Mũi tên nhỏ nằm ngay cạnh con số.
+
+  2. Ba kiểu kích thước
+
+  - Fixed width, Hug contents và Fill container. Dấu tích cho biết kiểu đang dùng.
+
+  3. Min và max
+
+  - Add min width và Add max width nằm cùng menu, nên con vẫn để Fill mà có giới hạn.
+  - Ví dụ nút Fill đặt min 160 và max 400: khung hẹp thì nút dừng ở 160, khung rộng thì dừng ở 400.
+  - Trên màn hình nhỏ, con Fill thiếu min width là chỗ chữ và nút hay bị bóp.
+
+  Demo trong Figma (cả slide 2 phút):
+
+  - Bấm mũi tên ở ô W, chuyển qua Fixed, Hug, Fill.
+  - Chọn Add min width, nhập 160.
+
+  > Câu hỏi cho bạn: khung nào trong concept của bạn đang Fill mà chưa có min?
 - Ví dụ: có (ảnh chụp menu Resizing của một frame Fill)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh chụp menu Resizing, khung đỏ quanh hai dòng min và max (`assets/screens/resizing-menu-where.jpg`).
 
 ---
 
-### 18 · DIAGRAM · Min và max
+### 12 · DIAGRAM · Min và max
 - Kicker: Cách làm
 - Title: Min và\n*max*
 - On-slide:
@@ -398,21 +398,24 @@ last_synced: 2026-12-17
   - Min: không bóp quá nhỏ
   - Max: không giãn quá rộng
 - Speaker notes:
-  > Một nút Fill đặt trong ba khung cha rộng 192, 320 và 560. Không có giới hạn, nút co thành 160 rồi giãn thành 528.
-  - Đặt min 160 và max 400 thì nút chạm min ở khung 192, lấp đầy ở khung 320, và chạm max ở khung 560
-  - Min và max nằm trong ô Width và Height, bằng lệnh thêm min hoặc thêm max
-  - Padding cũng đặt kích thước tối thiểu: padding 30 mỗi bên thì khung không hẹp hơn 60, và max width không ghi đè điều này
-  - Padding và gap là hai con số đầu tiên nên gắn vào variables spacing vừa tạo
-  - Trên màn hình nhỏ, con Fill không có min width là nguyên nhân thường gặp của chữ hay nút bị bóp
-  - Từ tháng 7/2026, bản auto layout mới là mặc định cho frame mới; component cũ không tự nâng cấp
-  > Con Fill nào trong màn hình của bạn cần một min width?
+
+  - Một nút Fill có min 160 và max 400, đặt trong ba khung rộng 192, 320 và 560.
+  - Khung hẹp thì nút dừng ở 160, khung vừa thì lấp đầy, khung rộng thì dừng ở 400.
+  - Padding cũng đặt một kích thước tối thiểu: padding 30 mỗi bên thì khung không hẹp hơn 60.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Đặt nút Fill, min 160, max 400.
+  - Kéo khung cha ở ba chiều rộng 192, 320, 560.
+
+  > Câu hỏi cho bạn: nút nào của bạn cần cả min lẫn max?
 - Ví dụ: bản nháp (nút Fill trong ba khung cha 192, 320, 560; số liệu do chương trình đặt)
 - Câu hỏi hay gặp: Bản auto layout mới có đổi cách Hug và Fill chạy không? Đang cần kiểm trong app; kết luận được ghi vào lesson trước khi dạy.
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/min-max-width.html`: ba hàng cha 192, 320, 560 với cùng một con Fill; hàng một và ba nhấn cam.
 
 ---
 
-### 19 · IMAGE · Panel Auto layout
+### 13 · IMAGE · Panel Auto layout
 - Kicker: Trong Figma
 - Title: Panel Auto layout
 - On-slide:
@@ -421,21 +424,34 @@ last_synced: 2026-12-17
   - Gap 24, Padding 40
 - Speaker notes:
 
-  > Panel Auto layout của một khung đã bật auto layout.
+  - Panel Auto layout nhìn từ trên xuống.
 
-  - Flow là hướng sắp xếp các con, và nút mũi tên cong bên phải là Wrap
-  - Resizing có hai ô: W hiện 960, H hiện 252 kèm chữ Hug; mũi tên cạnh ô W mở menu chọn Fixed, Hug, Fill và thêm min, max (menu được mở ở slide Menu Resizing)
-  - Alignment là lưới chín ô; Gap là khoảng cách giữa các con; Padding là khoảng đệm; cuối là Clip content
-  - Padding và gap là hai ô nên gắn vào variables spacing
+  1. Flow
 
-  > Khung chính trong concept của bạn hiện đặt W và H là gì?
+  - Hướng sắp xếp các con, nút mũi tên cong là Wrap.
+
+  2. Resizing
+
+  - W 960 theo số, H 252 là Hug.
+
+  3. Alignment, Gap, Padding
+
+  - Lưới chín ô để căn, gap 24 giữa các con, padding 40.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Chọn ba layer, bấm Shift A.
+  - Đổi Flow dọc và ngang.
+  - Gắn variable spacing cho Gap và Padding.
+
+  > Câu hỏi cho bạn: khi mở file của mình, bạn chỉnh mục nào trong panel này nhiều nhất?
 - Ví dụ: có (ảnh chụp panel Auto layout)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh chụp panel Auto layout bên phải; ba dòng chú thích bên trái.
 
 ---
 
-### 20 · DIAGRAM · Wrap cho danh sách tag
+### 14 · DIAGRAM · Wrap cho danh sách tag
 - Kicker: Cách làm
 - Title: Wrap cho danh sách tag
 - On-slide:
@@ -443,87 +459,103 @@ last_synced: 2026-12-17
   - Wrap: xuống dòng khi hết chỗ
 - Speaker notes:
 
-  > Một danh sách tag nằm trong khung hẹp: không Wrap thì khi hết chỗ các tag bị đẩy ra ngoài hoặc bị bóp.
+  - Danh sách tag trong khung hẹp.
 
-  - Bật Wrap thì tag xuống dòng khi hết chỗ và khoảng cách giữa các tag được giữ đều
-  - Nhiều người tạo nhiều hàng thủ công, rồi hỏng khi nội dung đổi
-  - Cùng nhóm với Wrap là gap tự động: Between, Around, Evenly
+  1. Không Wrap
 
-  > Danh sách nào trong concept của bạn có số phần tử thay đổi?
+  - Hết chỗ thì tag bị đẩy ra ngoài khung.
+
+  2. Wrap
+
+  - Tag xuống dòng và khoảng cách vẫn đều.
+  - Cùng nhóm này có gap tự động: Between, Around, Evenly.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Thu hẹp danh sách tag để tag tràn ra ngoài.
+  - Bật Wrap, tag xuống dòng.
+
+  > Câu hỏi cho bạn: danh sách nào của bạn dài ra khi có thêm dữ liệu?
 - Ví dụ: bản nháp (danh sách tag trong khung hẹp)
 - Câu hỏi hay gặp: Wrap khác gì tạo hai hàng? Hai hàng thủ công không tự xuống dòng khi nội dung đổi.
 - 🎨 Visual hint: SCHEMATIC. Hai thẻ: khung có tag tràn và khung có tag xuống hai hàng.
 
 ---
 
-### 21 · IMAGE · Nút Wrap và Gap
+### 15 · IMAGE · Auto layout và Wrap
 - Kicker: Trong Figma
-- Title: Nút Wrap và Gap
+- Title: Auto layout và Wrap
 - On-slide:
-  - Wrap: nút mũi tên cong cuối hàng Flow
+  - Wrap: con xuống dòng khi hết chỗ
   - Hai ô Gap: ngang và dọc
-  - Padding và Clip content bên dưới
+  - Resizing W Fill, H Hug; Padding
 - Speaker notes:
 
-  > Nút mũi tên cong ở cuối hàng Flow là Wrap; trong ảnh nó đang sáng, nghĩa là đã bật.
+  - Đây là panel Auto layout của một danh sách tag.
 
-  - Bật Wrap thì các con xuống dòng khi hết chỗ thay vì bị đẩy ra ngoài khung
-  - Khi Wrap bật, Gap hiện thành hai ô: khoảng cách ngang giữa các con và khoảng cách dọc giữa các hàng; mỗi ô có mũi tên mở chế độ gap tự động
-  - Resizing của khung này là W 360 Fill, H 114 Hug: chiều cao ôm theo số hàng
-  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+  1. Wrap
 
-  > Danh sách nào trong concept của bạn cần Wrap?
+  - Nút mũi tên cong ở cuối hàng Flow. Bật lên thì các con xuống dòng khi hết chỗ, thay vì bị đẩy ra ngoài khung.
+  - Đừng tạo nhiều hàng thủ công, nội dung đổi là hỏng.
+
+  2. Hai ô Gap
+
+  - Một ô cho khoảng cách ngang giữa các con, một ô cho khoảng cách dọc giữa các hàng. Cả hai đang là 12.
+
+  3. Resizing và Padding
+
+  - W 360 Fill, H 114 Hug: thêm tag thì khung cao thêm.
+  - Gap và padding là hai chỗ nên gắn variable spacing đầu tiên.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Đặt hai ô Gap là 12.
+  - Thêm một tag, khung cao thêm theo Hug.
+
+  > Câu hỏi cho bạn: danh sách nào trong concept của bạn cần Wrap?
 - Ví dụ: có (ảnh chụp panel Auto layout với Wrap bật)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh cột Auto layout, khung đỏ quanh nút Wrap và hai ô Gap (`assets/screens/layout-panel-where.png`).
 
 ---
 
-### 22 · DIAGRAM · Ignore auto layout
-- Kicker: Cách làm
-- Title: Ignore auto layout
-- On-slide:
-  - Badge trong flow: đẩy các item khác
-  - Ignore auto layout: ghim ở góc
-- Speaker notes:
-
-  > Một thẻ sản phẩm có badge Mới ở góc trên phải. Nếu badge nằm trong flow, nó đẩy các item khác.
-
-  - Bật Ignore auto layout thì badge rời khỏi flow và được ghim theo constraint vào góc
-  - Chế độ này trước đây có tên absolute position; Figma đã đổi tên
-  - Theo nguồn chưa xác nhận hoàn toàn, constraint của con trong auto layout chỉ có tác dụng khi con bật Ignore auto layout; cần thử lại trong app
-
-  > Phần tử nào trong concept của bạn nên nằm ngoài flow?
-- Ví dụ: bản nháp (thẻ sản phẩm có badge Mới)
-- Câu hỏi hay gặp: Khác gì padding âm? Padding âm làm lệch mọi item; Ignore auto layout giữ các item nguyên.
-- 🎨 Visual hint: SCHEMATIC. Hai thẻ: danh sách bị đẩy và danh sách có badge ghim góc.
-
----
-
-### 23 · IMAGE · Ignore và Constraints
+### 16 · IMAGE · Ignore và Constraints
 - Kicker: Trong Figma
 - Title: Ignore và Constraints
 - On-slide:
-  - Badge được chọn trong khung auto layout
-  - Nút Ignore auto layout bên phải ô Y
-  - Constraints: Left, Top
+  - Badge trong khung auto layout
+  - Ignore auto layout: rời khỏi flow
+  - Constraints: neo cạnh trái và cạnh trên
 - Speaker notes:
 
-  > Badge "10% OFF" được chọn. Nút bên phải ô Y trong phần Position là Ignore auto layout, và trong ảnh nó đang sáng.
+  - Badge “10% OFF” trên thẻ này được ghim ở góc ảnh.
 
-  - Khi Ignore auto layout bật, badge rời khỏi flow của khung cha; chế độ này trước đây tên absolute position
-  - Ngay bên dưới là Constraints: hai ô thả xuống Left và Top, cùng ô neo hình chữ thập; badge đang neo cạnh trái và cạnh trên
-  - Ảnh cho thấy badge đang bật Ignore thì Constraints hiện ra; constraint có áp cho con không bật Ignore hay không vẫn cần thử trong app
-  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+  1. Layer được chọn
 
-  > Phần tử nào trong concept của bạn nên ghim vào một góc?
+  - Badge nằm trong một khung auto layout.
+
+  2. Ignore auto layout
+
+  - Nút cạnh ô Y. Bật lên thì badge rời khỏi flow và không đẩy các item khác. Tên cũ là absolute position.
+
+  3. Constraints
+
+  - Left và Top: badge giữ nguyên khoảng cách tới cạnh trái và cạnh trên khi khung đổi kích thước.
+  - Hai cách giải hai bài toán khác nhau: constraints neo vào cạnh, còn auto layout xếp các phần tử lần lượt theo luật.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Thêm badge vào thẻ sản phẩm, badge đẩy các item khác.
+  - Bật Ignore auto layout, đặt constraints Right và Top.
+
+  > Câu hỏi cho bạn: phần tử nào trong concept của bạn nên ghim vào một góc?
 - Ví dụ: có (ảnh chụp badge trên thẻ sản phẩm)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh panel Position, hai khung đỏ quanh nút Ignore và mục Constraints (`assets/screens/constraints-ignore-where.png`).
 
 ---
 
-### 24 · COMPARE · Constraints và auto layout
+### 17 · COMPARE · Constraints và auto layout
 - Kicker: So sánh
 - Title: Constraints và auto layout
 - On-slide:
@@ -531,21 +563,26 @@ last_synced: 2026-12-17
   - Auto layout: sắp xếp theo luật
 - Speaker notes:
 
-  > Hai cách này giải hai bài toán khác nhau.
+  1. Constraints
 
-  - Constraints neo một phần tử vào cạnh của khung cha khi khung đổi kích thước
-  - Auto layout sắp xếp các phần tử nối tiếp nhau theo luật
-  - Giáo trình khác nhau về thứ tự dạy; ở buổi này auto layout đứng trước vì phần lớn màn hình là danh sách và thẻ
-  - Chi tiết cần kiểm trong app: constraint không áp cho con của auto layout, trừ khi bật Ignore auto layout
+  - Neo phần tử tự do vào cạnh khung cha, hợp với badge và nút nổi.
 
-  > Phần tử nào trong concept của bạn cần neo vào cạnh thay vì nối tiếp?
+  2. Auto layout
+
+  - Xếp các phần tử lần lượt theo luật, hợp với danh sách, nút và thẻ.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Kéo rộng thẻ, so badge ghim góc với các item trong flow.
+
+  > Câu hỏi cho bạn: phần tử nào của bạn đang đặt tay mà nên theo luật?
 - Ví dụ: Không cần. Slide so sánh khái niệm.
 - Câu hỏi hay gặp: Dùng cái nào trước? Danh sách và thẻ dùng auto layout; phần tử nổi dùng constraint.
 - 🎨 Visual hint: Two-column compare: Constraints và Auto layout, mỗi bên ba dòng.
 
 ---
 
-### 25 · NUMBERED · Layout guide và lưới 8
+### 18 · NUMBERED · Layout guide và lưới 8
 - Kicker: Cách làm
 - Title: Layout guide và lưới 8
 - On-slide:
@@ -554,21 +591,33 @@ last_synced: 2026-12-17
   - Rows: hàng và baseline
 - Speaker notes:
 
-  > Layout grid đã được Figma đổi tên thành layout guide từ tháng 5/2025.
+  - Layout guide là tên mới của layout grid. Nó chỉ để nhìn, không ép layout.
 
-  - Có ba loại: grid ô vuông, columns và rows; baseline làm bằng một row guide kiểu Top
-  - Layout guide chỉ là hướng dẫn nhìn, không ép layout; phần ép layout là việc của auto layout và variables
-  - Thang 8 của token set là giá trị trong variables; guide giúp nhìn xem các khối có rơi theo thang đó không
-  - Chi tiết cài đặt baseline cần thử trong app trước khi dạy
+  1. Grid
 
-  > Màn hình của bạn dùng bao nhiêu cột ở kích thước hiện tại?
+  - Ô vuông đều, để đối chiếu khoảng cách với thang 8.
+
+  2. Columns
+
+  - Cột của màn hình, để căn khối nội dung.
+
+  3. Rows
+
+  - Hàng ngang, để căn chữ theo baseline.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Thêm layout guide cho frame.
+  - Chuyển giữa Grid, Columns bốn cột và Rows.
+
+  > Câu hỏi cho bạn: màn hình của bạn cần lưới cột nào?
 - Ví dụ: Không cần. Slide giới thiệu tính năng.
 - Câu hỏi hay gặp: Layout guide có tự căn khối không? Không, chỉ là hướng dẫn nhìn.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ cùng cấp: Grid, Columns, Rows.
 
 ---
 
-### 26 · DIAGRAM · Dựng một settings row
+### 19 · DIAGRAM · Dựng một settings row
 - Kicker: Ví dụ
 - Title: Dựng một settings row
 - On-slide:
@@ -576,55 +625,86 @@ last_synced: 2026-12-17
   - Property: boolean, instance swap, variant
 - Speaker notes:
 
-  > Một dòng cài đặt có nhãn bên trái và công tắc hoặc mũi tên bên phải.
+  - Một dòng cài đặt có nhãn bên trái và công tắc bên phải.
 
-  - Dòng ngoài cùng là auto layout ngang với gap Between
-  - Label là auto layout dọc và để Fill, nên dù chữ dài thì Control luôn nằm bên phải; Control để Hug
-  - Property: Description là boolean, Control là instance swap, State là variant Default, Hover, Disabled
-  - Padding và màu lấy từ variables; ví dụ này là bản nháp do chương trình đề xuất
+  1. Layer
 
-  > Dòng nào trong concept của bạn có nhãn bên trái và điều khiển bên phải?
+  - Label để Fill, Control để Hug, nên chữ dài thì Control vẫn nằm bên phải.
+
+  2. Property và variable
+
+  - Description là boolean, Control là instance swap, State là variant. Padding và màu lấy từ variables.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Tạo nhãn và công tắc, bấm Shift A.
+  - Cho Label Fill, Control Hug.
+  - Nhập nhãn thật dài rồi kéo khung.
+
+  > Câu hỏi cho bạn: trong concept của bạn, dòng nào có cấu trúc giống dòng này?
 - Ví dụ: bản nháp (settings row)
 - Câu hỏi hay gặp: Vì sao Label Fill? Để Control không bị đẩy xuống khi chữ dài.
 - 🎨 Visual hint: SCHEMATIC. Hai thẻ: cấu trúc layer và property cùng variable.
 
 ---
 
-### 27 · MILESTONE · Dựng bằng auto layout
-- Kicker: Activity
-- Num: 21 min
-- Title: Dựng bằng\n*auto layout*
-- Prompt: Sửa hàng cha Hug và con Fill trên file mẫu, rồi dựng màn hình concept của bạn bằng auto layout.
-- On-slide: nothing else
+### 20 · RECAP · Auto layout
+- Kicker: Recap · Auto layout
+- Title: Recap
+- On-slide:
+  - Mỗi trục chỉ một bên quyết định kích thước
+  - Min, max và Wrap để chịu được màn hình hẹp
+  - Thứ cần ghim thì bật Ignore auto layout
+  - Đến lượt bạn: Khung nào trong màn hình của bạn vẫn còn đặt tay?
 - Speaker notes:
-  > Năm phút đầu trên file mẫu: sửa hàng “Nhắc tôi trước 30 phút” và đổi một group thành frame auto layout.
-  - Mười sáu phút còn lại, dựng màn hình concept của bạn: Hug cho nút và chip, Fill cho khối nội dung, min và max cho con Fill cần giới hạn
-  - Padding và gap gắn vào variables spacing
-  - Các lỗi mình sẽ chỉ ra: cha Hug với con Fill, gõ số vào width làm layer thành Fixed, phần tử vẫn đặt tay bằng x và y
-  - Concept của bạn là màn hình đầu tiên bạn có sau phần information architecture, nên cứ dựng đủ để chạy được, chưa cần đẹp
-  > Khi xong, kéo rộng và thu hẹp khung ngoài cùng để xem cái gì vỡ.
-- Ví dụ: Không cần. Đây là phần làm việc trên file của học viên.
+
+  - Chúng ta dừng một chút trước khi sang component.
+
+  1. Hug, Fill, Fixed
+
+  - Mỗi trục chỉ nên có một bên quyết định kích thước.
+
+  2. Min, max và Wrap
+
+  - Để khung chịu được màn hình hẹp và nội dung dài.
+
+  3. Ngoài flow
+
+  - Thứ cần ghim thì bật Ignore auto layout rồi đặt constraints.
+  - Còn chỗ nào chưa rõ thì bạn hỏi luôn.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: khung nào trong màn hình của bạn vẫn còn đặt tay?
+- Ví dụ: Không cần. Slide tóm tắt.
 - Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Milestone layout, sienna background.
+- 🎨 Visual hint: Ba hàng icon line-art, khung tím nhạt ở cuối.
 
 ---
 
-### 28 · SECTION DIVIDER · Components
+### 21 · SECTION DIVIDER · Components
 - Num: 04
 - Kicker: Chuyển phần
 - Title: *Components*
 - Sub: Dựng một lần, dùng nhiều chỗ
 - Speaker notes:
-  > Phần dài nhất của buổi: hai mươi bốn phút.
-  - Component dùng lại màn hình đã dựng ở phần trước
-  - Nếu quá giờ thì rút còn hai component
+
+  - Phần dài nhất của buổi. Chúng ta dùng lại chính màn hình vừa dựng.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: bạn đã tạo component trong Figma chưa?
+
+  > Câu hỏi cho bạn: theo bạn, component là gì?
+
+  > Câu hỏi cho bạn: trong màn hình của bạn, phần tử nào đang được chép đi chép lại?
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Typographic
 
 ---
 
-### 29 · NUMBERED · What is main component · Main component là gì?
+### 22 · NUMBERED · What is main component · Main component là gì?
 - Kicker: Định nghĩa
 - Title: Main component là gì?
 - On-slide:
@@ -633,21 +713,33 @@ last_synced: 2026-12-17
   - When: phần tử xuất hiện từ hai lần
 - Speaker notes:
 
-  > Ở file mẫu có component Button không ai dùng và một nút đã detach. Đó là hai nửa của cùng một vấn đề.
+  - Main component là bản gốc, các bản dùng ở màn hình là instance.
 
-  - Main component là bản gốc; các bản dùng ở khắp file là instance, mỗi instance nối với bản gốc của nó
-  - Sửa bản gốc thì mọi instance đổi theo; bản gốc nên nằm ở một chỗ cố định, là page Components
-  - Một phần tử đáng thành component khi nó xuất hiện từ hai lần trở lên, hoặc khi sắp bị chép
-  - Biểu tượng của bản gốc và instance trong layers panel cần xem trong app
+  1. What
 
-  > Phần tử nào trong concept của bạn xuất hiện từ hai lần trở lên?
+  - Một layer được biến thành component, để ở page Components.
+  - Mỗi instance giữ liên kết với bản gốc, chỉ đổi phần riêng của nó, ví dụ chữ Save hay Cancel.
+
+  2. Why
+
+  - Sửa một lần thay vì sửa từng chỗ.
+
+  3. When
+
+  - Phần tử xuất hiện từ hai lần trở lên. Chỉ dùng một lần thì thường chưa cần.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Mở page Components, chỉ bản gốc và một instance trên màn hình.
+
+  > Câu hỏi cho bạn: phần tử nào trong concept của bạn xuất hiện từ hai lần trở lên?
 - Ví dụ: có (file mẫu xấu: component Button không ai dùng)
 - Câu hỏi hay gặp: Phần tử dùng một lần có cần component không? Thường chưa cần.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ What, Why, When, mỗi thẻ một ý.
 
 ---
 
-### 30 · IMAGE · Nút Create component
+### 23 · IMAGE · Nút Create component
 - Kicker: Trong Figma
 - Title: Nút Create component
 - On-slide:
@@ -656,21 +748,33 @@ last_synced: 2026-12-17
   - Option K cũng tạo component
 - Speaker notes:
 
-  > Ở đầu panel Design, cạnh tên layer có ba biểu tượng; biểu tượng bốn hình thoi tạo component từ layer đang chọn.
+  - Đây là chỗ tạo component trong Figma.
 
-  - Bấm vào thì khung trở thành main component và đổi sang màu tím trong panel Layers
-  - Phím tắt tương ứng là Option K (Ctrl Alt K trên Windows)
-  - Tên đầy đủ của nút hiện khi rê chuột vào; `[to confirm]` đối chiếu lại nhãn trong app trước khi dạy
-  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+  1. Chọn layer
 
-  > Layer nào trong màn hình của bạn đã sẵn sàng thành component?
+  - Chọn khung đã dựng xong, ví dụ thẻ Vertical Card này.
+
+  2. Biểu tượng bốn hình thoi
+
+  - Ở đầu panel Design, cạnh tên layer. Bấm vào thì khung thành main component và chuyển màu tím trong panel Layers.
+
+  3. Phím tắt
+
+  - Option K, trên Windows là Ctrl Alt K.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Chọn thẻ đã dựng, bấm biểu tượng bốn hình thoi.
+  - Xem layer chuyển màu tím trong panel Layers.
+
+  > Câu hỏi cho bạn: layer nào trong màn hình của bạn đã sẵn sàng thành component?
 - Ví dụ: có (ảnh chụp khung Vertical Card được chọn)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh đầu panel Design, khung đỏ quanh biểu tượng Create component (`assets/screens/create-component-where.png`).
 
 ---
 
-### 31 · IMAGE · Một bản gốc, nhiều instance
+### 24 · IMAGE · Một bản gốc, nhiều instance
 - Kicker: Trong Figma
 - Title: Một bản gốc, nhiều instance
 - On-slide:
@@ -679,20 +783,31 @@ last_synced: 2026-12-17
   - Override: mỗi instance chỉ đổi chữ
 - Speaker notes:
 
-  > Bên trái là main component tên Button, bên phải là ba instance: Save, Cancel và Submit.
+  1. Main component
 
-  - Ba nút cùng màu, cùng bo góc, cùng kích thước vì đều nối với một bản gốc
-  - Chữ khác nhau là override ở từng instance; phần còn lại vẫn đi theo bản gốc
-  - Nếu chữ hay đổi, nên làm thành text property
+  - Button là bản gốc.
 
-  > Nếu đổi màu nút này bây giờ, bạn phải sửa ở bao nhiêu chỗ?
+  2. Instance
+
+  - Save, Cancel, Submit cùng màu, bo góc và kích thước.
+
+  3. Override
+
+  - Mỗi instance chỉ đổi chữ của riêng nó.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Giữ Option và kéo ra ba instance.
+  - Đổi chữ thành Save, Cancel, Submit.
+
+  > Câu hỏi cho bạn: nút nào của bạn đang là nhiều bản chép rời nhau?
 - Ví dụ: có (ảnh Main và Instance)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh Main và Instance bên phải; ba dòng chú thích bên trái.
 
 ---
 
-### 32 · DIAGRAM · Component set và property
+### 25 · DIAGRAM · Component set và property
 - Kicker: Cách làm
 - Title: Component set và\n*property*
 - On-slide:
@@ -701,21 +816,40 @@ last_synced: 2026-12-17
   - Text: nội dung chữ
   - Instance swap: đổi component bên trong
 - Speaker notes:
-  > Ở file mẫu có bốn nút: Button, Button 2, Button copy và Button final. Bo góc là 8, 10, 12 và 9, padding mỗi nút một khác.
-  - Đổi bo góc của nút chính nghĩa là sửa bốn chỗ và đoán xem chỗ nào còn sót
-  - Một component set gom các biến thể của cùng một nút; sửa bản gốc thì mọi instance đổi theo
-  - Bốn loại property dạy hôm nay: Variant chọn một biến thể (Size), Boolean ẩn hoặc hiện một layer (Has icon), Text là nội dung chữ (Label), Instance swap đổi một component lồng bên trong (Icon)
-  - Figma có thêm loại thứ năm là Slot; buổi này chưa dùng
-  - Quyết định property trước rồi mới tạo variant, vì thêm property sau khi đã có nhiều variant thường phải làm lại
-  - Component dùng variables semantic, nên đổi theme là component đổi theo
-  > Phần tử nào trong concept của bạn xuất hiện từ hai lần trở lên?
+
+  - Component set gom các biến thể của cùng một nút vào một chỗ.
+
+  1. Variant
+
+  - Chọn một trong nhiều biến thể, ví dụ Size.
+
+  2. Boolean
+
+  - Ẩn hoặc hiện một layer, ví dụ Has icon.
+
+  3. Text
+
+  - Nội dung chữ, ví dụ Label.
+
+  4. Instance swap
+
+  - Đổi component lồng bên trong, ví dụ Icon.
+  - Quyết định property trước rồi mới tạo variant, vì thêm sau thường phải làm lại.
+  - Chỉ có ẩn và hiện thì dùng Boolean. Từ ba lựa chọn, hoặc nhiều layer đổi cùng lúc, thì dùng Variant.
+
+  Demo trong Figma (cả slide 2 phút):
+
+  - Chọn main component, bấm Add variant.
+  - Đặt property Size với ba giá trị S, M, L.
+
+  > Câu hỏi cho bạn: nút của bạn cần property nào trước?
 - Ví dụ: có (file mẫu xấu: bốn nút copy)
 - Câu hỏi hay gặp: Khi nào dùng Boolean, khi nào dùng Variant? Boolean cho thứ chỉ có hai trạng thái ẩn và hiện; Variant khi có từ ba lựa chọn trở lên hoặc khi nhiều layer đổi cùng lúc.
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/component-set-properties.html`: component set Button (cam) và bốn node property bên dưới.
 
 ---
 
-### 33 · IMAGE · Menu Properties
+### 26 · IMAGE · Menu Properties
 - Kicker: Trong Figma
 - Title: Menu Properties
 - On-slide:
@@ -724,20 +858,34 @@ last_synced: 2026-12-17
   - Expose properties from: Nested instances
 - Speaker notes:
 
-  > Bấm dấu cộng cạnh chữ Properties ở đầu panel của component thì mở menu Create property.
+  - Đây là chỗ thêm property cho component.
 
-  - Menu có năm loại: Variant, Text, Boolean, Instance swap và Slot; bốn loại đầu là bốn loại dạy hôm nay, Slot chỉ giới thiệu
-  - Phần dưới là Expose properties from, dòng Nested instances: đưa property của instance lồng bên trong lên component cha
-  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+  1. Dấu cộng
 
-  > Component nào của bạn cần thêm property đầu tiên?
+  - Cạnh chữ Properties ở đầu panel.
+
+  2. Create property
+
+  - Variant, Text, Boolean, Instance swap và Slot. Slot là chỗ trống để thả nội dung tuỳ ý vào, hôm nay chưa dùng.
+
+  3. Expose properties from
+
+  - Đưa property của một instance bên trong lên component cha, ví dụ đổi chữ của nút ngay từ thẻ.
+
+  Demo trong Figma (cả slide 2 phút):
+
+  - Thêm Boolean Has icon, gắn vào layer icon.
+  - Thêm Text Label, gắn vào chữ trên nút.
+  - Thử ba property trên một instance.
+
+  > Câu hỏi cho bạn: component nào của bạn cần thêm property đầu tiên?
 - Ví dụ: có (ảnh chụp menu Create property của một component)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh menu Create property, khung đỏ quanh dấu cộng và dòng Nested instances (`assets/screens/component-properties-where.png`).
 
 ---
 
-### 34 · IMAGE · Một button set thật
+### 27 · IMAGE · Một button set thật
 - Kicker: Trong Figma
 - Title: Một button set thật
 - On-slide:
@@ -746,20 +894,33 @@ last_synced: 2026-12-17
   - Hàng cuối: disabled
 - Speaker notes:
 
-  > Đây là component Button trong một file design system mẫu; khung nét đứt là component set, mỗi nút là một variant.
+  - Component Button của một file mẫu, mỗi ô là một variant.
 
-  - Mỗi hàng là một màu, các nhóm cột là bốn kiểu nút, mỗi kiểu có ba cỡ; hàng cuối là disabled
-  - Tạo từng nút riêng thì phải dựng hàng trăm bản; component set với property thì chỉ là một component
-  - Buổi này chỉ cần một chiều; nhiều chiều thuộc buổi Design System
+  1. Ba chiều
 
-  > Nút của bạn cần những chiều nào, và chiều nào có thể để sau?
+  - Màu, kiểu nút và cỡ.
+
+  2. Ba cỡ
+
+  - Large, Medium, Small.
+
+  3. Hàng cuối
+
+  - Trạng thái disabled.
+  - Buổi hôm nay chỉ cần một chiều, nhiều chiều để buổi Design System.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Mở component set của file mẫu, chọn một variant và đọc tên property.
+
+  > Câu hỏi cho bạn: nút của bạn cần mấy chiều biến thể?
 - Ví dụ: có (ảnh ma trận Button từ file mẫu)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh ma trận Button bên phải; ba dòng chú thích bên trái.
 
 ---
 
-### 35 · COMPARE · Instance và override
+### 28 · COMPARE · Instance và override
 - Kicker: Cách làm
 - Title: Instance và override
 - On-slide:
@@ -767,94 +928,98 @@ last_synced: 2026-12-17
   - Reset: quay về giá trị của bản gốc
 - Speaker notes:
 
-  > Bạn sửa chữ trên một nút ở màn hình đăng ký. Bản gốc có đổi không? Không: đó là override.
+  - Bạn sửa chữ trên một nút ở màn đăng ký thì bản gốc không đổi. Đó là override.
 
-  - Override là thay đổi chỉ nằm ở một instance; phần đã override không đổi theo bản gốc nữa
-  - Nội dung hay đổi nên là text property, không phải sửa tay từng instance
-  - Reset overrides đưa instance về giá trị của bản gốc mà vẫn giữ liên kết; detach thì cắt liên kết
-  - Có nguồn trên forum Figma cho biết override đôi khi mất sau khi publish hoặc khi đổi variant của component cha; cần thử lại
+  1. Override
 
-  > Chỗ nào trong file của bạn đang sửa tay thay cho một property?
+  - Thay đổi chỉ nằm ở instance đó.
+  - Phần đã override không đổi theo bản gốc nữa.
+
+  2. Reset
+
+  - Reset overrides đưa instance về giá trị của bản gốc và vẫn giữ liên kết.
+  - Detach thì cắt liên kết.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Đổi chữ trên một instance.
+  - Đổi chữ trên bản gốc, instance đó giữ chữ riêng.
+  - Reset instance đó, chữ quay về bản gốc.
+
+  > Câu hỏi cho bạn: trong file của bạn, chỗ nào đang sửa tay thay vì dùng property?
 - Ví dụ: bản nháp (nút ở màn hình đăng ký)
 - Câu hỏi hay gặp: Reset khác detach thế nào? Reset giữ liên kết, detach cắt liên kết.
 - 🎨 Visual hint: Two-column compare: Override và Reset, mỗi bên ba dòng.
 
 ---
 
-### 36 · NUMBERED · Sửa một lần, đổi mọi nơi
+### 29 · NUMBERED · Ba bước sửa bản gốc
 - Kicker: Cách làm
-- Title: Sửa một lần, đổi mọi nơi
+- Title: Ba bước sửa bản gốc
 - On-slide:
   - 01 Mở bản gốc
   - 02 Sửa một lần
   - 03 Instance đổi theo
 - Speaker notes:
 
-  > Ở file mẫu, đổi bo góc của nút chính nghĩa là sửa bốn chỗ. Với một main component, chỉ có ba bước.
+  1. Mở bản gốc
 
-  - Chọn một instance và dùng Go to main component để mở bản gốc
-  - Sửa một lần trên bản gốc, ví dụ bo góc, padding hoặc thêm một variant
-  - Mọi instance còn liên kết đổi theo, trừ những phần đã bị override
-  - Detach là con đường ngược lại: instance mất liên kết và việc nối lại không dễ
-  - Tên lệnh và vị trí trong menu cần xem trong app trước buổi dạy
+  - Chọn một instance rồi dùng Go to main component.
 
-  > Nếu đổi bo góc của nút chính bây giờ, file của bạn phải sửa bao nhiêu chỗ?
+  2. Sửa một lần
+
+  - Đổi bo góc, padding hoặc thêm variant trên bản gốc.
+
+  3. Instance đổi theo
+
+  - Trừ phần đã override.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Đổi bo góc trên bản gốc, cho mọi instance đổi theo.
+
+  > Câu hỏi cho bạn: thay đổi nào gần đây bạn phải sửa ở nhiều chỗ?
 - Ví dụ: có (file mẫu xấu: bốn nút với bo góc 8, 10, 12, 9)
 - Câu hỏi hay gặp: Detach hoàn tác được không? Không dễ; nên tránh.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ đánh số 01, 02, 03.
 
 ---
 
-### 37 · IMAGE · Go to main component
+### 30 · IMAGE · Sửa một lần, đổi mọi nơi
 - Kicker: Trong Figma
-- Title: Go to main component
+- Title: Sửa một lần, đổi mọi nơi
 - On-slide:
-  - Chọn một instance
-  - Nút From this file ở đầu panel
-  - Chú thích Go to main component
+  - Mở bản gốc: From this file
+  - Sửa một lần trên bản gốc
+  - Instance đổi theo, trừ phần override
 - Speaker notes:
 
-  > Thẻ phía dưới là một instance của Vertical Card; dưới tên component có nút "From this file".
+  - Muốn đổi bo góc của mọi thẻ thì sửa ở bản gốc.
 
-  - Rê chuột vào nút thì hiện chú thích Go to main component; bấm vào thì Figma chuyển tới main component
-  - Không cần đi tìm bản gốc ở page Components
-  - Kích thước của instance cũng theo bản gốc: W 112, H 114 Hug
-  - Nhãn và vị trí là của bản Figma lúc chụp, tháng 12/2026
+  1. Mở bản gốc
 
-  > Nếu cần sửa bo góc của thẻ này, bạn sẽ mở bản gốc bằng cách nào?
+  - Chọn một instance, bấm nút From this file ở đầu panel, tức là Go to main component.
+
+  2. Sửa một lần
+
+  - Đổi bo góc, padding hoặc thêm variant ngay trên bản gốc.
+
+  3. Instance đổi theo
+
+  - Mọi instance còn liên kết sẽ cập nhật, trừ phần đã override.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Chọn một instance, bấm From this file để về bản gốc.
+
+  > Câu hỏi cho bạn: đổi bo góc nút chính bây giờ thì file của bạn phải sửa bao nhiêu chỗ?
 - Ví dụ: có (ảnh chụp instance Vertical Card)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh đầu panel của instance, khung đỏ quanh nút và chú thích (`assets/screens/go-to-main-where.png`).
 
 ---
 
-### 38 · COMPARE · Nút copy và component
-- Kicker: So sánh
-- Title: Nút copy và\n*component*
-- On-slide:
-  - Cách quen tay: chép nút ra rồi sửa
-  - Button, Button 2, Button copy
-  - Detach để sửa nhanh
-  - Sửa tay từng instance
-  - Cách nên làm: một component, nhiều variant
-  - Một component set cho mọi nút
-  - Instance giữ liên kết với bản gốc
-  - Text property cho nội dung hay đổi
-- Speaker notes:
-  > Bên trái là cách quen tay: chép nút ra rồi sửa. Bên phải là một component với variant và property.
-  - Chép nút thì mỗi bản bắt đầu lệch một chút, rồi lệch dần
-  - Detach instance để sửa nhanh làm instance mất liên kết với bản gốc, nên không còn nhận cập nhật
-  - Nội dung hay đổi, như chữ trên nút, nên làm thành text property thay vì sửa tay từng instance
-  - Hai nút cam trong file mẫu nhìn giống hệt nhau, nhưng một nút là instance còn nút kia đã detach; chỉ khi đổi component gốc mới thấy khác biệt
-  - Có nguồn trên forum Figma cho biết đặt tên variant là Yes và No có thể làm Figma đổi thành boolean và việc gắn variable không chạy; cần thử lại trong app trước khi coi là chắc chắn
-  > Trong file của bạn có phần tử nào đang là bản chép không?
-- Ví dụ: có (file mẫu xấu: nút copy và instance đã detach)
-- Câu hỏi hay gặp: Có bao giờ nên detach không? Khi cần một bản dùng một lần, khác hẳn component gốc; nhưng thường tạo thêm một variant thì tốt hơn.
-- 🎨 Visual hint: Two-column compare, hairline borders.
-
----
-
-### 39 · NUMBERED · Nested instance và slot
+### 31 · NUMBERED · Nested instance và slot
 - Kicker: Cách làm
 - Title: Nested instance và slot
 - On-slide:
@@ -863,21 +1028,31 @@ last_synced: 2026-12-17
   - Preferred: gợi ý instance
 - Speaker notes:
 
-  > Một thẻ có nút bên trong. Nút là một instance lồng trong component thẻ.
+  1. Nested
 
-  - Muốn đổi chữ của nút từ thẻ, dùng Expose properties from, phần Nested instances
-  - Slot là một chỗ trống trong component để thả nội dung tùy ý; có trên mọi gói, Cmd hoặc Ctrl + Shift + S để chuyển layer thành slot
-  - Preferred instances là danh sách component gợi ý cho chỗ đó
-  - Slot là loại property thứ năm; buổi này chỉ giới thiệu
+  - Đưa property của instance con lên component cha.
 
-  > Component nào của bạn có phần bên trong thay đổi theo từng chỗ dùng?
+  2. Slot
+
+  - Chỗ trống để thả nội dung vào. Cmd hoặc Ctrl + Shift + S.
+
+  3. Preferred
+
+  - Danh sách component nên dùng ở chỗ đó.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Lồng nút vào thẻ, bật Expose properties from.
+  - Đổi chữ nút ngay từ panel của thẻ.
+
+  > Câu hỏi cho bạn: component nào của bạn đang chứa một component khác?
 - Ví dụ: bản nháp (thẻ có nút bên trong)
 - Câu hỏi hay gặp: Slot khác instance swap thế nào? Instance swap đổi một thứ cố định; slot cho thả nội dung tùy ý.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ cùng cấp: Nested, Slot, Preferred.
 
 ---
 
-### 40 · IMAGE · Property của TextField
+### 32 · IMAGE · Property của TextField
 - Kicker: Trong Figma
 - Title: Property của TextField
 - On-slide:
@@ -886,20 +1061,30 @@ last_synced: 2026-12-17
   - Nested: helper text có State và Icon riêng
 - Speaker notes:
 
-  > Một component TextField được chọn trên canvas; panel bên phải liệt kê property của nó.
+  1. Variant
 
-  - Ba property variant: Variant (Outlined), Size (M), State (Hovered)
-  - Các công tắc boolean ẩn hoặc hiện một layer: Value, Label, Help Text bật; Start Adornment, End Adornment, Select Arrow tắt
-  - Helper text là instance lồng bên trong, property của nó (State, Icon) được đưa lên panel của cha bằng Expose properties from
+  - Variant, Size và State.
 
-  > Component nào của bạn có phần bên trong cần đổi từ bên ngoài?
+  2. Boolean
+
+  - Ẩn hiện Value, Label, Help Text, Adornment và Select Arrow, khỏi phải tạo variant cho từng tổ hợp.
+
+  3. Nested
+
+  - Helper text lồng bên trong, property của nó được đưa lên component cha.
+
+  Demo trong Figma (cả slide 1 phút):
+
+  - Chọn một instance TextField, bật tắt Label và Help Text.
+
+  > Câu hỏi cho bạn: trong các property này, ô nhập của bạn cần những gì?
 - Ví dụ: có (ảnh TextField và panel property)
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: REAL. Ảnh canvas và panel property bên phải; ba dòng chú thích bên trái.
 
 ---
 
-### 41 · DIAGRAM · Dựng một button set
+### 33 · DIAGRAM · Dựng một button set
 - Kicker: Ví dụ
 - Title: Dựng một button set
 - On-slide:
@@ -908,21 +1093,28 @@ last_synced: 2026-12-17
   - Variable: color/action/fill
 - Speaker notes:
 
-  > Một bộ nút thường có nhiều chiều: kiểu, cỡ và trạng thái.
+  1. Variant
 
-  - Style: Primary, Secondary, Ghost; Size: S, M, L; State: Default, Hover, Pressed, Disabled
-  - Hover là một variant state của cùng một nút, không phải một component riêng
-  - Label là text property, Has icon là boolean; màu lấy từ variables semantic
-  - Với buổi này chỉ cần một chiều; nhiều chiều hơn thuộc buổi Design System
+  - Style, Size và State. Hover là một state của cùng nút, không phải component riêng.
 
-  > Nút của bạn có những trạng thái nào mà bạn chưa vẽ?
+  2. Property và variable
+
+  - Label là text, Has icon là boolean, màu lấy từ variables vai trò.
+
+  Demo trong Figma (cả slide 2 phút):
+
+  - Thêm property State, tạo variant Hover.
+  - Gắn color/action/fill cho variant.
+  - Chuyển state trên một instance.
+
+  > Câu hỏi cho bạn: nút chính của bạn đã đủ những state nào?
 - Ví dụ: bản nháp (button set)
 - Câu hỏi hay gặp: Có phải làm hết 24 tổ hợp không? Không, buổi này chỉ cần một chiều.
 - 🎨 Visual hint: SCHEMATIC. Hai thẻ: variant và property cùng variable.
 
 ---
 
-### 42 · NUMBERED · Ba phím tắt đáng nhớ
+### 34 · NUMBERED · Ba phím tắt đáng nhớ
 - Kicker: Tham khảo
 - Title: Ba phím tắt đáng nhớ
 - On-slide:
@@ -931,55 +1123,86 @@ last_synced: 2026-12-17
   - Cmd D: nhân bản variant
 - Speaker notes:
 
-  > Ba phím tắt gắn thẳng với ba nhiệm vụ của buổi.
+  1. Shift A
 
-  - Shift A thêm auto layout cho các layer đang chọn
-  - Option K, hoặc Ctrl Alt K trên Windows, tạo component; Cmd D, hoặc Ctrl D trên Windows, nhân bản một variant
-  - Đổi tên layer không có phím riêng, dùng bấm đúp; phím Detach chưa có nguồn chính thức nên không đưa lên slide
+  - Thêm auto layout cho các layer đang chọn.
 
-  > Việc nào bạn đang làm bằng chuột mà có thể dùng phím?
+  2. Option K
+
+  - Tạo component, trên Windows là Ctrl Alt K.
+
+  3. Cmd D
+
+  - Nhân bản variant, trên Windows là Ctrl D.
+
+  Demo trong Figma (cả slide 0,5 phút):
+
+  - Bấm lần lượt Shift A, Option K, Cmd D trên một layer nháp.
+
+  > Câu hỏi cho bạn: phím nào bạn chưa dùng bao giờ?
 - Ví dụ: Không cần. Slide tham khảo.
 - Câu hỏi hay gặp: Có phím đổi tên layer không? Không có phím riêng, dùng bấm đúp.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ cùng cấp, mỗi thẻ một phím lớn.
 
 ---
 
-### 43 · MILESTONE · Biến thành component
-- Kicker: Activity
-- Num: 24 min
-- Title: Biến thành\n*component*
-- Prompt: Quyết định property trước, rồi biến hai đến ba phần tử lặp lại của concept thành component.
-- On-slide: nothing else
+### 35 · RECAP · Components
+- Kicker: Recap · Components
+- Title: Ba điều giữ lại
+- On-slide:
+  - Sửa bản gốc, mọi instance đổi theo
+  - Chốt property trước, tạo variant sau
+  - Không detach để sửa nhanh
+  - Đến lượt bạn: Phần nào trong màn hình của bạn vẫn là bản chép?
 - Speaker notes:
-  > Chọn hai đến ba phần tử lặp lại: ví dụ nút, thẻ hay thanh điều hướng.
-  - Viết ra property trước khi tạo variant: Size, Has icon, Label, Icon
-  - Tạo component, thêm variant và component property, rồi thay các bản cũ bằng instance
-  - Phần mở đầu trên file mẫu: thay bốn nút copy bằng instance của một component duy nhất
-  - Các lỗi mình sẽ chỉ ra: detach để sửa nhanh, tạo property sau khi đã tạo variant, sửa tay nội dung từng instance, component dùng giá trị gõ tay
-  - Quá giờ thì giữ hai component
-  > Component nào của bạn có hai trạng thái trở lên?
-- Ví dụ: Không cần. Đây là phần làm việc trên file của học viên.
+
+  - Chúng ta dừng một chút trước khi sang breakpoints.
+
+  1. Một bản gốc
+
+  - Sửa một lần, mọi instance đổi theo.
+
+  2. Property trước, variant sau
+
+  - Để không phải dựng lại.
+
+  3. Không detach để sửa nhanh
+
+  - Nội dung hay đổi nên là property.
+  - Còn chỗ nào chưa rõ thì bạn hỏi luôn.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: phần nào trong màn hình của bạn vẫn là bản chép?
+- Ví dụ: Không cần. Slide tóm tắt.
 - Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Milestone layout, sienna background.
+- 🎨 Visual hint: Ba hàng icon line-art, khung tím nhạt ở cuối.
 
 ---
 
-### 44 · SECTION DIVIDER · Breakpoints
+### 36 · SECTION DIVIDER · Breakpoints
 - Num: 05
 - Kicker: Chuyển phần
 - Title: *Breakpoints*
 - Sub: Một thiết kế, hai kích thước
 - Speaker notes:
-  > Phần cuối cho cùng một thiết kế chạy ở hai kích thước.
-  - Mười bốn phút, và đây là phần chính, không cắt
-  - Figma không có breakpoint tự động; mỗi breakpoint là một frame cộng một mode
+
+  - Phần này cho cùng một thiết kế chạy ở hai kích thước màn hình.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: bạn đã nghe tới breakpoint chưa?
+
+  > Câu hỏi cho bạn: theo bạn, breakpoint là gì?
+
+  > Câu hỏi cho bạn: bạn đã từng làm thêm bản desktop cho một màn hình mobile chưa?
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Typographic
 
 ---
 
-### 45 · DIAGRAM · Breakpoint là một mode
+### 37 · DIAGRAM · Breakpoint là một mode
 - Kicker: Cách làm
 - Title: Breakpoint là\n*một mode*
 - On-slide:
@@ -988,21 +1211,38 @@ last_synced: 2026-12-17
   - Expanded 840 đến 1199dp
   - Một collection, ba mode
 - Speaker notes:
-  > Một designer có màn hình mobile hoàn chỉnh và được yêu cầu thêm bản desktop. Cách quen tay là nhân bản frame mobile, kéo rộng ra và sửa từng chỗ.
-  - Hai tuần sau, màu nút đổi ở mobile mà desktop vẫn cũ, vì hai frame từng giống nhau chứ không còn liên quan gì
-  - Figma không có media query trong chế độ thiết kế; một breakpoint là một frame có kích thước riêng cộng một mode của variables
-  - Cách chia của Material Design 3: Compact dưới 600dp, Medium từ 600 đến 839dp, Expanded từ 840 đến 1199dp
-  - Tạo collection Breakpoint với ba mode, rồi variable số cho thứ cần đổi theo kích thước, ví dụ padding của màn hình và cỡ chữ
-  - Mỗi frame đặt mode riêng; số cột của các thẻ đổi nhờ auto layout với Fill và min width, chứ không nhờ mode
-  - Gói Professional cho tối đa 10 mode mỗi collection; mode áp theo từng frame, nên một layer lồng bên trong có thể giữ mode khác
-  > Màn hình của bạn cần một kích thước thứ hai nào trước tiên?
+
+  - Một cách quen tay là nhân bản frame mobile, kéo rộng ra rồi sửa từng chỗ. Hai tuần sau, màu nút đổi ở mobile mà desktop vẫn cũ.
+  - Figma không tự co theo breakpoint như web. Ở đây mỗi breakpoint là một frame cộng một mode của variables.
+
+  1. Compact
+
+  - Dưới 600dp.
+
+  2. Medium
+
+  - Từ 600 đến 839dp.
+
+  3. Expanded
+
+  - Từ 840 đến 1199dp.
+  - Tạo collection Breakpoint với ba mode, rồi đặt mode cho từng frame.
+  - Số cột đổi nhờ auto layout với Fill và min width, còn mode đổi giá trị như padding và cỡ chữ.
+
+  Demo trong Figma (cả slide 2,5 phút):
+
+  - Tạo collection Breakpoint với các mode Compact, Medium, Expanded.
+  - Tạo screen/padding, mỗi mode một giá trị.
+  - Nhân bản frame, đặt mode khác cho từng frame trong mục Appearance.
+
+  > Câu hỏi cho bạn: màn hình của bạn cần kích thước thứ hai nào trước?
 - Ví dụ: bản nháp (designer nhân bản frame mobile thành desktop; tình huống do chương trình đặt)
 - Câu hỏi hay gặp: Có cần đủ ba mode không? Với hai kích thước thì hai mode là đủ; mode thứ ba có thể thêm sau.
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/breakpoints-modes.html`: ba frame (Compact một cột, Medium hai cột, Expanded ba cột) và node Breakpoint (cam) nối nét đứt tới từng frame.
 
 ---
 
-### 46 · DIAGRAM · Một pricing card, hai kích thước
+### 38 · DIAGRAM · Một pricing card, hai kích thước
 - Kicker: Ví dụ
 - Title: Một pricing card, hai kích thước
 - On-slide:
@@ -1011,59 +1251,89 @@ last_synced: 2026-12-17
   - Breakpoint: ba card ngang hoặc dọc
 - Speaker notes:
 
-  > Pricing card là ví dụ tốt để nối ba phần của buổi.
+  1. Cấu trúc
 
-  - Card là auto layout dọc với gap 16; tên gói, giá, danh sách tính năng và nút CTA để Fill
-  - Highlighted là boolean thêm viền và badge, Period là text, Plan là variant Free, Pro, Team
-  - Ở Expanded ba card xếp ngang, ở Compact xếp dọc nhờ auto layout với Fill và min width; mode đổi padding và cỡ chữ
-  - Ví dụ này là bản nháp do chương trình đề xuất
+  - Card xếp dọc, gap 16, nút CTA để Fill.
 
-  > Thành phần nào trong màn hình của bạn lặp theo hàng ngang mà trên màn hình nhỏ phải xếp dọc?
+  2. Property
+
+  - Highlighted là boolean, Period là text, Plan là variant.
+
+  3. Breakpoint
+
+  - Expanded ba card ngang, Compact ba card dọc, mode đổi padding.
+
+  Demo trong Figma (cả slide 2,5 phút):
+
+  - Đặt ba card trong khung bật Wrap, mỗi card Fill và có min width.
+  - Kéo khung hẹp và rộng để xem số cột đổi.
+  - Đổi mode để padding đổi.
+
+  > Câu hỏi cho bạn: thẻ nào của bạn phải đổi cách xếp khi màn hình rộng ra?
 - Ví dụ: bản nháp (pricing card)
 - Câu hỏi hay gặp: Số cột đổi nhờ mode không? Không, nhờ auto layout với Fill và min width.
 - 🎨 Visual hint: SCHEMATIC. Ba thẻ cùng cấp: Cấu trúc, Property, Breakpoint.
 
 ---
 
-### 47 · MILESTONE · Kích thước thứ hai
-- Kicker: Activity
-- Num: 14 min
-- Title: Kích thước\n*thứ hai*
-- Prompt: Tạo collection Breakpoint với các mode, rồi cho màn hình và component chạy ở kích thước thứ hai.
-- On-slide: nothing else
+### 39 · RECAP · Breakpoints
+- Kicker: Recap · Breakpoints
+- Title: Ba điều giữ lại
+- On-slide:
+  - Mỗi kích thước là một frame đặt một mode
+  - Mode đổi giá trị, không đổi chiều rộng frame
+  - Sửa ở component và variables, không sửa từng frame
+  - Đến lượt bạn: Ở kích thước thứ hai, chỗ nào còn vỡ?
 - Speaker notes:
-  > Tạo collection Breakpoint với ba mode: Compact, Medium, Expanded.
-  - Tạo hai đến ba variable số, ví dụ screen/padding và type/body/size, mỗi mode một giá trị
-  - Nhân bản màn hình thành frame thứ hai, đặt mode khác và điều chỉnh để component co giãn đúng
-  - Các lỗi mình sẽ chỉ ra: quên đặt mode cho frame, con Fill thiếu min width, sửa hai frame riêng thay vì sửa component và variables
-  - Gói không đủ mode thì dùng hai mode thay cho ba
-  > Component nào của bạn co giãn đúng, và component nào chưa?
-- Ví dụ: Không cần. Đây là phần làm việc trên file của học viên.
+
+  - Chúng ta dừng một chút trước khi sang handoff.
+
+  1. Frame cộng mode
+
+  - Mỗi kích thước là một frame đặt một mode.
+
+  2. Mode đổi giá trị
+
+  - Không đổi chiều rộng frame.
+
+  3. Sửa ở gốc
+
+  - Sửa component và variables, không sửa riêng từng frame.
+  - Còn chỗ nào chưa rõ thì bạn hỏi luôn.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: ở kích thước thứ hai, chỗ nào còn vỡ?
+- Ví dụ: Không cần. Slide tóm tắt.
 - Câu hỏi hay gặp: None.
-- 🎨 Visual hint: Milestone layout, sienna background.
+- 🎨 Visual hint: Ba hàng icon line-art, khung tím nhạt ở cuối.
 
 ---
 
-### 48 · SECTION DIVIDER · Handoff
+### 40 · SECTION DIVIDER · Handoff
 - Num: 06
 - Kicker: Chuyển phần
 - Title: *Handoff*
 - On-slide:
-  - Từ file Figma đến người dựng và người dùng
+  - Từ file Figma đến người dựng sản phẩm
 - Speaker notes:
 
-  > Phần cuối nói về những gì xảy ra sau khi file dựng xong.
+  - Phần cuối nói về chuyện sau khi file dựng xong: người làm ra sản phẩm mở file và đọc nó.
 
-  - Dev Mode để bàn giao, một checklist trước khi gửi, và vài con số accessibility
-  - Prototype có lesson riêng nên không nằm ở buổi này
-  - Mô tả việc làm junior cho thấy handoff xuất hiện ở 5 trên 12 tin; mẫu nhỏ nên chỉ dùng để chọn trọng tâm
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: bạn đã bàn giao file cho developer bao giờ chưa?
+
+  > Câu hỏi cho bạn: theo bạn, developer cần đọc được gì từ file?
+
+  > Câu hỏi cho bạn: lần đó họ hỏi lại bạn điều gì?
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: Typographic
 
 ---
 
-### 49 · NUMBERED · What is Dev Mode · Dev Mode là gì
+### 41 · NUMBERED · What is Dev Mode · Dev Mode là gì
 - Kicker: Định nghĩa
 - Title: Dev Mode là gì
 - On-slide:
@@ -1072,21 +1342,34 @@ last_synced: 2026-12-17
   - Auto layout 2026: gần flexbox hơn
 - Speaker notes:
 
-  > Dev Mode là chế độ xem dành cho người dựng: developer mở file và thấy số đo, code snippet và tên variable của từng layer.
+  - Dev Mode là chế độ xem dành cho người dựng sản phẩm.
 
-  - Gói Starter không có Dev Mode; Professional, Organization và Enterprise có; annotation cần Full seat
-  - Hai trang help của Figma mâu thuẫn về việc gói Professional có đặt được Ready for dev hay không; cần kiểm trong app
-  - Từ tháng 7/2026 code từ Dev Mode khớp thuộc tính flexbox hơn; Between với một con thì căn đầu, gap không âm
-  - Tên variable và layer chính là những gì developer đọc
+  1. Ai dùng được
 
-  > Nếu developer mở file của bạn bây giờ, họ đọc được gì từ tên layer?
+  - Gói Starter không có. Từ gói Professional trở lên mới có.
+
+  2. Developer thấy gì
+
+  - Số đo, code snippet và tên variable của từng layer, không phải hỏi lại designer.
+
+  3. Auto layout
+
+  - Bản auto layout mới gần flexbox hơn, nên code đọc từ file sát hơn.
+  - Tên layer và tên variable là thứ developer đọc, nên phần đặt tên quyết định chất lượng bàn giao.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Bật Dev Mode bằng Shift D.
+  - Chọn một layer, xem số đo, code và tên variable.
+
+  > Câu hỏi cho bạn: developer mở file của bạn bây giờ thì đọc được gì từ tên layer?
 - Ví dụ: Không cần. Slide định nghĩa.
 - Câu hỏi hay gặp: Gói Starter dùng Dev Mode được không? Không.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ cùng cấp: Ai dùng được, Developer thấy gì, Auto layout 2026.
 
 ---
 
-### 50 · COMPARE · Checklist trước khi bàn giao
+### 42 · COMPARE · Checklist trước khi bàn giao
 - Kicker: Cách làm
 - Title: Checklist trước khi bàn giao
 - On-slide:
@@ -1094,44 +1377,29 @@ last_synced: 2026-12-17
   - Giá trị: variables, không detach, đủ trạng thái
 - Speaker notes:
 
-  > Sáu điều nên kiểm trước khi gửi file cho người dựng.
+  - Trước khi gửi file, bạn rà sáu điều này.
 
-  - Ba điều về cấu trúc: layer đặt tên theo vai trò, có một chỗ cho bản đã chốt, không còn frame nháp lẫn vào
-  - Ba điều về giá trị: màu và spacing từ variables, không còn instance bị detach, component có đủ trạng thái
-  - Đây là bản tổng hợp từ best practices của Figma và từ lỗi của file mẫu, không phải checklist chính thức
-  - Checklist của Material, Carbon, Primer, Polaris và GOV.UK chưa được nghiên cứu
+  1. Cấu trúc
 
-  > Mục nào trong sáu mục này file của bạn chưa đạt?
+  - Layer đặt tên theo vai trò, có page cho bản đã chốt, không còn frame nháp lẫn vào.
+
+  2. Giá trị
+
+  - Màu và spacing từ variables, không còn instance bị detach, component đủ trạng thái.
+  - Đây là checklist tổng hợp cho buổi này, không phải chuẩn chính thức của Figma.
+
+  Demo trong Figma (cả slide 1,5 phút):
+
+  - Rà file vừa demo theo sáu điều trên slide.
+
+  > Câu hỏi cho bạn: trong sáu điều này, file của bạn chưa đạt điều nào?
 - Ví dụ: có (file mẫu xấu: tám lỗi là mặt trái của checklist)
 - Câu hỏi hay gặp: Checklist này có chính thức không? Không, là tổng hợp.
 - 🎨 Visual hint: Two-column compare: Cấu trúc và Giá trị, mỗi bên ba dòng.
 
 ---
 
-### 51 · NUMBERED · Ba con số cần nhớ
-- Kicker: Con số
-- Title: Ba con số cần nhớ
-- On-slide:
-  - 4,5:1 cho chữ thường
-  - 3:1 cho chữ lớn
-  - 24 × 24 mục tiêu chạm tối thiểu
-- Speaker notes:
-
-  > Ba con số lấy từ WCAG 2.2, và đều kiểm được ngay trong thiết kế.
-
-  - Chữ thường cần tỉ lệ tương phản tối thiểu 4,5 trên 1 với nền; chữ lớn, từ 18pt hoặc 14pt đậm, cần 3 trên 1
-  - Phép so sánh không làm tròn, nên 4,499 trên 1 là trượt
-  - Mục tiêu chạm tối thiểu 24 nhân 24 pixel ở mức AA, và 44 nhân 44 ở mức AAA
-  - Con số 48dp của Material và 44pt của Apple chưa xác nhận nên không đưa lên slide
-
-  > Cặp màu chữ và nền chính trong concept của bạn đạt bao nhiêu trên 1?
-- Ví dụ: có (WCAG 2.2, Understanding 1.4.3)
-- Câu hỏi hay gặp: Chữ lớn là bao lớn? Từ 18pt, hoặc 14pt đậm.
-- 🎨 Visual hint: TYPOGRAPHIC. Ba thẻ cùng cấp, mỗi thẻ một con số lớn.
-
----
-
-### 52 · NUMBERED · Bốn câu hỏi trước khi kết
+### 43 · NUMBERED · Bốn câu hỏi trước khi kết
 - Kicker: Kiểm tra nhanh
 - Title: Bốn câu hỏi trước khi kết
 - On-slide:
@@ -1141,26 +1409,39 @@ last_synced: 2026-12-17
   - Breakpoint: đổi mode có đổi chiều rộng frame không?
 - Speaker notes:
 
-  > Bốn câu hỏi, mỗi phần một câu.
+  - Mỗi phần một câu, bạn trả lời trước rồi mình chốt.
 
-  - Đáp án: màu semantic color/action/fill, vì component chỉ nên dùng lớp semantic
-  - Cha Hug và con Fill mâu thuẫn nên chữ bị cắt; cách sửa là cha Fixed hoặc Fill, hoặc con Hug
-  - Text property, không phải detach; mode không đổi chiều rộng frame, chỉ đổi giá trị của variable
-  - Bộ 40 câu đầy đủ là đề xuất của chương trình, nằm trong research của lesson
+  1. Variables
 
-  > Câu nào trong bốn câu này bạn chưa chắc?
+  - color/action/fill, vì component chỉ nên dùng lớp vai trò.
+
+  2. Auto layout
+
+  - Cha chờ con, con chờ cha, nên chữ bị cắt. Sửa bằng cha Fixed hoặc Fill, hoặc con Hug.
+
+  3. Component
+
+  - Text property, không detach.
+
+  4. Breakpoint
+
+  - Không. Mode chỉ đổi giá trị của variable.
+
+  Thời lượng: 2 phút.
+
+  > Câu hỏi cho bạn: trong bốn câu, câu nào bạn chưa chắc?
 - Ví dụ: Không cần. Slide kiểm tra.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: TYPOGRAPHIC. Bốn thẻ cùng cấp, mỗi thẻ một câu hỏi.
 
 ---
 
-### 53 · PRACTICE · Hoàn thiện file
+### 44 · PRACTICE · Hoàn thiện file
 - Kicker: Practice
 - Title: Hoàn thiện\n*file của bạn*
 - On-slide:
   - Hoàn thiện file
-  - Hoàn thành phần còn dở
+  - Làm bốn phần trên file của bạn
   - Rà màu và spacing gõ tay
   - Kiểm tra component ở hai kích thước
   - Đặt tên layer còn sót
@@ -1170,28 +1451,41 @@ last_synced: 2026-12-17
   - Cách sửa cho từng chỗ
   - Gửi trước buổi Design System
 - Speaker notes:
-  > Success check của hôm nay có ba ý: file có pages và tên layer rõ, màu và spacing lấy từ variables, và một component set chạy được ở hai kích thước.
-  - Homework gồm hai việc: hoàn thiện phần còn dở của bốn nhiệm vụ trong file, và viết phần reflection
-  - Reflection là ba chỗ còn giá trị gõ tay, tên layer mặc định hoặc kích thước Fixed không cần thiết, kèm cách sửa
-  - File được nhận bằng link Figma với quyền xem
-  - Buổi sau là Design System, nơi variables và component hôm nay được dùng lại và đặt tên theo quy tắc atomic
-  > Bạn còn dở phần nào, và phần đó nằm ở nhiệm vụ mấy?
+
+  - Buổi này đạt khi file có page và tên layer rõ, màu và spacing lấy từ variables, và một component set chạy được ở hai kích thước.
+
+  1. Hoàn thiện file
+
+  - Làm variables, auto layout, component và breakpoint trên file của mình.
+  - Rà màu, spacing gõ tay và tên layer mặc định.
+
+  2. Gửi lại
+
+  - Link Figma quyền xem, ba chỗ còn cần sửa và cách sửa cho từng chỗ.
+  - Gửi trước buổi Design System, vì buổi đó dùng lại file này.
+
+  Thời lượng: 0,5 phút.
+
+  > Câu hỏi cho bạn: bạn sẽ bắt đầu từ phần nào?
 - Ví dụ: Không cần. Slide giao bài tập.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: TWO CARDS. Card 1 "Hoàn thiện file" (bốn bullet), card 2 "Gửi lại" (bốn bullet); mỗi card có icon outline.
 
 ---
 
-### 54 · END · Viết một lần, dùng nhiều chỗ
+### 45 · END · Viết một lần, dùng nhiều chỗ
 - Kicker: Takeaway
 - Title: Viết *một lần*,\ndùng nhiều chỗ
 - On-slide:
   - UI Foundations: Building in Figma
 - Speaker notes:
-  > Variables, auto layout và component đều làm cùng một việc: viết một lần và dùng ở nhiều chỗ.
-  - Cảm ơn bạn
-  - File hôm nay là đầu vào của buổi Design System
-  - Guide dọn file và file mẫu gửi lại sau buổi
+
+  - Variables, auto layout và component đều làm một việc: viết một lần, dùng ở nhiều chỗ.
+  - File hôm nay là đầu vào của buổi Design System.
+  - Cảm ơn bạn. Guide dọn file và file mẫu sẽ được gửi sau buổi.
+
+  Thời lượng: 0,5 phút.
+
 - Ví dụ: Không cần. Slide kết.
 - Câu hỏi hay gặp: None.
 - 🎨 Visual hint: End layout, light paper-deeper background.

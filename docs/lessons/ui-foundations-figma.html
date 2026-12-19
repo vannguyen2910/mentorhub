@@ -30,7 +30,7 @@
     <h1 class="page-title">UI Foundations: Building in Figma</h1>
     <p class="page-desc">Dựng concept đã chọn thành file Figma chạy ở hai kích thước</p>
     <div class="used"><span>Taught in</span><a class="used__chip" href="../programs/ui-ux-fundamentals.html">UI/UX Design Fundamentals · session 06b</a></div>
-    <div class="tp-info" data-var-panel data-var-id="0"><div class="draft-banner">Draft: content exists but is not finalised for delivery.</div><dl class="tp-meta" style="--tp-cols: repeat(4, minmax(0, 1fr)) minmax(0, 1.8fr)"><div><dt>Stage</dt><dd>Develop</dd></div><div><dt>Level</dt><dd>Beginner</dd></div><div><dt>Duration</dt><dd>90 min</dd></div><div><dt>Date</dt><dd>24 Nov 2026</dd></div><div><dt>Source file</dt><dd><code>ui-foundations-figma-lesson.md</code></dd></div><div class="tp-meta__tags"><dt>Topics</dt><dd><span>figma</span><span>design-systems</span><span>visual-design</span><span>private-training</span><span>beginner</span></dd></div></dl></div>
+    <div class="tp-info" data-var-panel data-var-id="0"><div class="draft-banner">Draft: content exists but is not finalised for delivery.</div><dl class="tp-meta" style="--tp-cols: repeat(4, minmax(0, 1fr)) minmax(0, 1.8fr)"><div><dt>Stage</dt><dd>Develop</dd></div><div><dt>Level</dt><dd>Beginner</dd></div><div><dt>Duration</dt><dd>60 min</dd></div><div><dt>Date</dt><dd>24 Nov 2026</dd></div><div><dt>Source file</dt><dd><code>ui-foundations-figma-lesson.md</code></dd></div><div class="tp-meta__tags"><dt>Topics</dt><dd><span>figma</span><span>design-systems</span><span>visual-design</span><span>private-training</span><span>beginner</span></dd></div></dl></div>
   </header>
   <div class="tabs tabs--pill tp-tabs"><div class="tabs__list" role="tablist"><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="lesson" aria-selected="false">Lesson</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="slides" aria-selected="false">Slides (1)</button><button type="button" role="tab" class="tabs__tab" data-tab-btn data-tab-id="homework" aria-selected="false">Homework</button></div></div>
   <section class="tp-panel" data-tab-panel data-tab-id="lesson" role="tabpanel" hidden><div data-var-panel data-var-id="0">
@@ -39,8 +39,8 @@
     <article class="tp-body"><h2 id="v0-overview">Overview</h2>
 <p>Một file Figma chạy được không bắt đầu từ màn hình đẹp. Nó bắt đầu từ ba thứ mà người khác nhìn vào là hiểu: màu và khoảng cách đến từ đâu, layout co giãn theo luật nào, và phần tử lặp lại được dựng một lần hay chép nhiều lần.</p>
 <p>Buổi này là buổi dựng. Học viên đã có concept thô, decision sheet và token set từ buổi UI Fundamentals, nên không dạy lại vì sao chọn giá trị nào. Việc làm sạch concept là phần làm thêm khi dựng màn hình ở Nhiệm vụ 2: nếu còn thời gian, học viên sửa layer đầu tiên không ổn ghi trong decision sheet. Lịch của buổi giữ nguyên, nên phần này không được ưu tiên hơn việc dựng. Buổi chỉ chuyển các giá trị đó thành variables, dựng màn hình bằng auto layout, biến phần tử lặp lại thành component, và cho cùng một component chạy ở hai kích thước màn hình bằng mode.</p>
-<p>Mỗi nhiệm vụ mở bằng 4 đến 5 phút sửa lỗi trên một file mẫu "xấu", rồi học viên làm trên concept của học viên. File mẫu chứa sẵn các lỗi người mới hay gặp, nên lỗi được thấy trước khi được giải thích.</p>
-<p><strong>Hình dạng buổi.</strong> Mở đầu 10 phút kiểm file, bốn nhiệm vụ (variables, auto layout, component và variants, breakpoints và modes), phần kết 6 phút gồm 3 phút dự phòng. Học viên làm ngay từ đầu, không có phần demo trước; người hướng dẫn chỉ ra chỗ sai và sửa cùng học viên khi đang làm.</p>
+<p>Người hướng dẫn demo trong Figma theo từng slide, dùng một file mẫu "xấu" chứa sẵn các lỗi người mới hay gặp, nên lỗi được thấy trước khi được giải thích. Học viên làm bốn nhiệm vụ trên concept của mình sau buổi.</p>
+<p><strong>Hình dạng buổi.</strong> 60 phút: năm phần (variables, auto layout, components, breakpoints, handoff), mỗi slide kèm demo trực tiếp, rồi kiểm tra nhanh và giao bài.</p>
 <p>Buổi này thuần kỹ thuật và không dùng AI.</p>
 <hr />
 <h2 id="v0-learning-objectives">Learning Objectives</h2>
@@ -91,38 +91,48 @@
 </thead>
 <tbody>
 <tr>
-<td>0:00 đến 0:10</td>
-<td>Mở đầu, 10 phút</td>
-<td>Kiểm file đã dọn, chốt concept sẽ dựng</td>
+<td>0:00 đến 0:02</td>
+<td>Mở đầu, 2 phút</td>
+<td>Bìa, agenda</td>
 </tr>
 <tr>
-<td>0:10 đến 0:25</td>
-<td>Nhiệm vụ 1, Variables, 15 phút</td>
-<td>4 phút sửa file mẫu, 11 phút dựng token set</td>
+<td>0:02 đến 0:11</td>
+<td>Variables, 9 phút</td>
+<td>Loại variable, styles, alias, panel Variables</td>
 </tr>
 <tr>
-<td>0:25 đến 0:46</td>
-<td>Nhiệm vụ 2, Auto layout, 21 phút</td>
-<td>5 phút sửa file mẫu, 16 phút dựng màn hình</td>
+<td>0:11 đến 0:27</td>
+<td>Auto layout, 16 phút</td>
+<td>Hug, Fill, Fixed, min và max, Wrap, constraints, layout guide</td>
 </tr>
 <tr>
-<td>0:46 đến 1:10</td>
-<td>Nhiệm vụ 3, Component và variants, 24 phút</td>
-<td>Biến hai đến ba phần tử lặp lại thành component</td>
+<td>0:27 đến 0:45</td>
+<td>Components, 18 phút</td>
+<td>Main và instance, variant, property, override, slot</td>
 </tr>
 <tr>
-<td>1:10 đến 1:24</td>
-<td>Nhiệm vụ 4, Breakpoints và modes, 14 phút</td>
-<td>Một mode mới, một breakpoint thứ hai</td>
+<td>0:45 đến 0:51</td>
+<td>Breakpoints, 6 phút</td>
+<td>Mode, pricing card hai kích thước</td>
 </tr>
 <tr>
-<td>1:24 đến 1:30</td>
-<td>Kết, 6 phút</td>
-<td>Rà success check, ghi việc còn dở thành homework</td>
+<td>0:51 đến 0:54</td>
+<td>Handoff, 3 phút</td>
+<td>Dev Mode, checklist</td>
+</tr>
+<tr>
+<td>0:54 đến 0:57</td>
+<td>Kết, 3 phút</td>
+<td>Kiểm tra nhanh, giao bài</td>
+</tr>
+<tr>
+<td>0:57 đến 1:00</td>
+<td>Dự phòng</td>
+<td>Câu hỏi, demo chạy quá giờ</td>
 </tr>
 </tbody>
 </table>
-<p>Tổng 90 phút. Buffer 3 phút nằm trong phần Kết. <code>[to confirm]</code> Outline có 54 slide (deck đã dựng có 50, vì bốn slide phần File check chưa có trong deck) và phần mở rộng ở mục 6 (cùng phần 6, Handoff) chưa được chia thời lượng: 90 phút đã kín với bốn nhiệm vụ. Cần quyết định rút bớt phần làm hoặc kéo dài buổi. Nếu buổi chạy quá giờ, Nhiệm vụ 3 rút còn hai component; Nhiệm vụ 4 không cắt.</p>
+<p>Nếu chạy quá giờ, lướt qua phím tắt, property của TextField, button set của file mẫu và layout guide. Kiểm file không còn là phần trong buổi: học viên dọn file trước buổi theo guide. <code>[to confirm]</code> Phần mở bài Kiểm file và thời lượng ghi trong các nhiệm vụ bên dưới còn theo bản 90 phút.</p>
 <hr />
 <h2 id="v0-core-content">Core Content</h2>
 <h3 id="v0-1-mở-đầu-kiểm-file">1. Mở đầu: kiểm file</h3>
@@ -271,11 +281,7 @@
 <p><code>[to confirm]</code> Alias giữa collection có chọn được mode không khi collection primitive có nhiều mode: nguồn cộng đồng cũ nói không. Buổi này dùng mẫu semantic nhiều mode trỏ về primitive một mode, mẫu này không phụ thuộc câu hỏi trên.</p>
 <hr />
 <h3 id="v0-6-nội-dung-mở-rộng-theo-từng-phần">6. Nội dung mở rộng theo từng phần</h3>
-<p>Outline gồm 54 slide, tất cả đều là slide chính; deck đã dựng có 50, thiếu bốn slide phần File check <code>[to confirm]</code>. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).</p>
-<p><strong>Phần 1, File check</strong></p>
-<ul>
-<li>Đặt tên cho ba loại thứ: layer theo vai trò (<code>card</code>, <code>title</code>, <code>cta</code>), variable theo vai trò có đường dẫn (<code>color/action/fill</code>), component nhóm trước trạng thái sau (<code>Button/Primary/Hover</code>). Carbon dùng <code>text-primary</code>, <code>button-primary-active</code>; Atlassian dùng <code>color.background.danger.bold.hovered</code>. Material 3 và Primer chưa mở được trang gốc.</li>
-</ul>
+<p>Deck có 45 slide, không còn phụ lục. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).</p>
 <p><strong>Phần 2, Variables</strong></p>
 <ul>
 <li>Sáu loại variable: color, number, string, boolean, timing, easing. Tối đa 5.000 variable mỗi collection, publish được; giới hạn publish theo gói chưa xác nhận. Scope giới hạn nơi variable hiện ra.</li>
@@ -304,10 +310,22 @@
 <ul>
 <li>Dev Mode: gói Starter không có; Professional, Organization, Enterprise có; annotation cần Full seat; code snippet và variable hiện trong Dev Mode. Từ tháng 7/2026 code khớp flexbox hơn (Between với một con căn đầu, gap không âm). <code>[to confirm]</code> Gói Professional có đặt được Ready for dev hay không (hai trang help mâu thuẫn).</li>
 <li>Checklist trước khi bàn giao: sáu điều tổng hợp từ best practices của Figma và lỗi của file mẫu; không phải checklist chính thức.</li>
-<li>Accessibility theo WCAG 2.2: tương phản 4,5:1 cho chữ thường, 3:1 cho chữ lớn (từ 18pt hoặc 14pt đậm); mục tiêu chạm tối thiểu 24 × 24 (AA), 44 × 44 (AAA).</li>
 <li>Prototype không nằm trong buổi này vì đã có lesson riêng.</li>
 </ul>
 <p><strong>Ảnh chụp giao diện.</strong> Deck có mười hai slide ảnh chụp từ một file design system mẫu của người hướng dẫn: sáu slide ảnh nội dung và sáu slide chỉ vị trí chức năng. Sáu slide nội dung là panel Variables (collection, group, alias), Styles (text style, menu thêm style gồm Animation và Layout guide), panel Auto layout (Flow, Resizing, Gap, Padding), Main và Instance, ma trận button set, và property của TextField (variant, boolean, instance lồng). Ảnh xác nhận tên panel là Variables và tên Layout guide trong menu Styles. Sáu slide chỉ vị trí chức năng cho thấy: menu Resizing (Fixed, Hug, Fill, min và max), nút Wrap và hai ô Gap, nút Ignore auto layout cùng mục Constraints, nút Create component, menu Create property với Expose properties from, và nút Go to main component. Ảnh chưa cho thấy Reset overrides, Detach, Layout guide, thêm mode cho collection và Dev Mode; các chức năng này vẫn dạy bằng chữ và sơ đồ <code>[to confirm]</code>. Nhãn trong ảnh là của bản Figma lúc chụp, tháng 12/2026.</p>
+<p><strong>Cần kiểm trong app trước khi dạy.</strong> Các ghi chú này không nằm trong speaker notes.</p>
+<ul>
+<li>Cặp cha Hug và con Fill trong file mẫu dựng bằng API, chưa thử bằng tay.</li>
+<li>Bản auto layout mới (mặc định từ 7/2026) có đổi cách Hug và Fill chạy không.</li>
+<li>Constraint có áp cho con của auto layout khi không bật Ignore auto layout không.</li>
+<li>Cài đặt baseline bằng row guide.</li>
+<li>Tên nút Create component (ảnh chưa có chú thích); biểu tượng main component và instance trong panel Layers.</li>
+<li>Override đôi khi mất sau khi publish library hoặc đổi variant của component cha (nguồn forum).</li>
+<li>Variant đặt tên Yes và No bị đổi thành boolean và không gắn được variable (nguồn forum).</li>
+<li>Giới hạn publish variables và số mode theo gói; gói Professional có đặt được Ready for dev không.</li>
+<li>Phím tắt lấy từ trang help của Figma, có thể đã đổi.</li>
+</ul>
+<p><strong>Ví dụ còn là bản nháp.</strong> Số liệu min và max, settings row, button set, pricing card và tình huống hai frame mobile, desktop là do chương trình đề xuất, chưa có nguồn công bố.</p>
 <p><strong>Kiểm tra nhanh.</strong> Bốn câu cuối buổi (variables, auto layout, component, breakpoint). Bộ 40 câu đầy đủ, mỗi câu có đáp án và lỗi hiểu nhầm, là đề xuất của chương trình và nằm trong <code>learning/research.md</code>.</p>
 <hr />
 <h2 id="v0-file-mẫu-xấu">File mẫu xấu</h2>
@@ -366,7 +384,7 @@
 <p>Ảnh chụp màn hình chính của file mẫu: <code>assets/bad-file-sample-screen.png</code>.</p>
 <hr />
 <h2 id="v0-activities">Activities</h2>
-<p>Học viên làm ngay từ đầu trên file của học viên, không có phần demo trước. Người hướng dẫn chỉ ra chỗ sai và sửa cùng học viên khi đang làm.</p>
+<p>Các nhiệm vụ này là bài tập sau buổi. Trong buổi, người hướng dẫn demo; học viên làm trên file của mình rồi gửi lại.</p>
 <h3 id="v0-mở-đầu-kiểm-file-10-phút">Mở đầu: kiểm file (10 phút)</h3>
 <p><strong>Setup.</strong> File của học viên đã dọn theo guide; chia sẻ màn hình.</p>
 <p><strong>Task.</strong></p>

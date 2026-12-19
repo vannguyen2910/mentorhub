@@ -6,7 +6,7 @@ type: lesson
 program: private-training
 tags: [figma, design-systems, visual-design, private-training, beginner]
 level: beginner
-duration: "90 min"
+duration: "60 min"
 date: 2026-11-24
 draft: true
 slides: "https://claude.ai/artifact/LGLDrbqwhnSiXAHq955s1F"
@@ -22,9 +22,9 @@ Một file Figma chạy được không bắt đầu từ màn hình đẹp. Nó
 
 Buổi này là buổi dựng. Học viên đã có concept thô, decision sheet và token set từ buổi UI Fundamentals, nên không dạy lại vì sao chọn giá trị nào. Việc làm sạch concept là phần làm thêm khi dựng màn hình ở Nhiệm vụ 2: nếu còn thời gian, học viên sửa layer đầu tiên không ổn ghi trong decision sheet. Lịch của buổi giữ nguyên, nên phần này không được ưu tiên hơn việc dựng. Buổi chỉ chuyển các giá trị đó thành variables, dựng màn hình bằng auto layout, biến phần tử lặp lại thành component, và cho cùng một component chạy ở hai kích thước màn hình bằng mode.
 
-Mỗi nhiệm vụ mở bằng 4 đến 5 phút sửa lỗi trên một file mẫu "xấu", rồi học viên làm trên concept của học viên. File mẫu chứa sẵn các lỗi người mới hay gặp, nên lỗi được thấy trước khi được giải thích.
+Người hướng dẫn demo trong Figma theo từng slide, dùng một file mẫu "xấu" chứa sẵn các lỗi người mới hay gặp, nên lỗi được thấy trước khi được giải thích. Học viên làm bốn nhiệm vụ trên concept của mình sau buổi.
 
-**Hình dạng buổi.** Mở đầu 10 phút kiểm file, bốn nhiệm vụ (variables, auto layout, component và variants, breakpoints và modes), phần kết 6 phút gồm 3 phút dự phòng. Học viên làm ngay từ đầu, không có phần demo trước; người hướng dẫn chỉ ra chỗ sai và sửa cùng học viên khi đang làm.
+**Hình dạng buổi.** 60 phút: năm phần (variables, auto layout, components, breakpoints, handoff), mỗi slide kèm demo trực tiếp, rồi kiểm tra nhanh và giao bài.
 
 Buổi này thuần kỹ thuật và không dùng AI.
 
@@ -80,14 +80,16 @@ Học viên dọn file theo guide dưới đây trước buổi, khoảng 20 đ�
 
 | Thời gian | Block | Nội dung |
 |---|---|---|
-| 0:00 đến 0:10 | Mở đầu, 10 phút | Kiểm file đã dọn, chốt concept sẽ dựng |
-| 0:10 đến 0:25 | Nhiệm vụ 1, Variables, 15 phút | 4 phút sửa file mẫu, 11 phút dựng token set |
-| 0:25 đến 0:46 | Nhiệm vụ 2, Auto layout, 21 phút | 5 phút sửa file mẫu, 16 phút dựng màn hình |
-| 0:46 đến 1:10 | Nhiệm vụ 3, Component và variants, 24 phút | Biến hai đến ba phần tử lặp lại thành component |
-| 1:10 đến 1:24 | Nhiệm vụ 4, Breakpoints và modes, 14 phút | Một mode mới, một breakpoint thứ hai |
-| 1:24 đến 1:30 | Kết, 6 phút | Rà success check, ghi việc còn dở thành homework |
+| 0:00 đến 0:02 | Mở đầu, 2 phút | Bìa, agenda |
+| 0:02 đến 0:11 | Variables, 9 phút | Loại variable, styles, alias, panel Variables |
+| 0:11 đến 0:27 | Auto layout, 16 phút | Hug, Fill, Fixed, min và max, Wrap, constraints, layout guide |
+| 0:27 đến 0:45 | Components, 18 phút | Main và instance, variant, property, override, slot |
+| 0:45 đến 0:51 | Breakpoints, 6 phút | Mode, pricing card hai kích thước |
+| 0:51 đến 0:54 | Handoff, 3 phút | Dev Mode, checklist |
+| 0:54 đến 0:57 | Kết, 3 phút | Kiểm tra nhanh, giao bài |
+| 0:57 đến 1:00 | Dự phòng | Câu hỏi, demo chạy quá giờ |
 
-Tổng 90 phút. Buffer 3 phút nằm trong phần Kết. `[to confirm]` Outline có 54 slide (deck đã dựng có 50, vì bốn slide phần File check chưa có trong deck) và phần mở rộng ở mục 6 (cùng phần 6, Handoff) chưa được chia thời lượng: 90 phút đã kín với bốn nhiệm vụ. Cần quyết định rút bớt phần làm hoặc kéo dài buổi. Nếu buổi chạy quá giờ, Nhiệm vụ 3 rút còn hai component; Nhiệm vụ 4 không cắt.
+Nếu chạy quá giờ, lướt qua phím tắt, property của TextField, button set của file mẫu và layout guide. Kiểm file không còn là phần trong buổi: học viên dọn file trước buổi theo guide. `[to confirm]` Phần mở bài Kiểm file và thời lượng ghi trong các nhiệm vụ bên dưới còn theo bản 90 phút.
 
 ---
 
@@ -230,10 +232,7 @@ Lỗi thường gặp (forum Figma và blog [8]):
 
 ### 6. Nội dung mở rộng theo từng phần
 
-Outline gồm 54 slide, tất cả đều là slide chính; deck đã dựng có 50, thiếu bốn slide phần File check `[to confirm]`. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).
-
-**Phần 1, File check**
-- Đặt tên cho ba loại thứ: layer theo vai trò (`card`, `title`, `cta`), variable theo vai trò có đường dẫn (`color/action/fill`), component nhóm trước trạng thái sau (`Button/Primary/Hover`). Carbon dùng `text-primary`, `button-primary-active`; Atlassian dùng `color.background.danger.bold.hovered`. Material 3 và Primer chưa mở được trang gốc.
+Deck có 45 slide, không còn phụ lục. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).
 
 **Phần 2, Variables**
 - Sáu loại variable: color, number, string, boolean, timing, easing. Tối đa 5.000 variable mỗi collection, publish được; giới hạn publish theo gói chưa xác nhận. Scope giới hạn nơi variable hiện ra.
@@ -258,10 +257,22 @@ Outline gồm 54 slide, tất cả đều là slide chính; deck đã dựng có
 **Phần 6, Handoff**
 - Dev Mode: gói Starter không có; Professional, Organization, Enterprise có; annotation cần Full seat; code snippet và variable hiện trong Dev Mode. Từ tháng 7/2026 code khớp flexbox hơn (Between với một con căn đầu, gap không âm). `[to confirm]` Gói Professional có đặt được Ready for dev hay không (hai trang help mâu thuẫn).
 - Checklist trước khi bàn giao: sáu điều tổng hợp từ best practices của Figma và lỗi của file mẫu; không phải checklist chính thức.
-- Accessibility theo WCAG 2.2: tương phản 4,5:1 cho chữ thường, 3:1 cho chữ lớn (từ 18pt hoặc 14pt đậm); mục tiêu chạm tối thiểu 24 × 24 (AA), 44 × 44 (AAA).
 - Prototype không nằm trong buổi này vì đã có lesson riêng.
 
 **Ảnh chụp giao diện.** Deck có mười hai slide ảnh chụp từ một file design system mẫu của người hướng dẫn: sáu slide ảnh nội dung và sáu slide chỉ vị trí chức năng. Sáu slide nội dung là panel Variables (collection, group, alias), Styles (text style, menu thêm style gồm Animation và Layout guide), panel Auto layout (Flow, Resizing, Gap, Padding), Main và Instance, ma trận button set, và property của TextField (variant, boolean, instance lồng). Ảnh xác nhận tên panel là Variables và tên Layout guide trong menu Styles. Sáu slide chỉ vị trí chức năng cho thấy: menu Resizing (Fixed, Hug, Fill, min và max), nút Wrap và hai ô Gap, nút Ignore auto layout cùng mục Constraints, nút Create component, menu Create property với Expose properties from, và nút Go to main component. Ảnh chưa cho thấy Reset overrides, Detach, Layout guide, thêm mode cho collection và Dev Mode; các chức năng này vẫn dạy bằng chữ và sơ đồ `[to confirm]`. Nhãn trong ảnh là của bản Figma lúc chụp, tháng 12/2026.
+
+**Cần kiểm trong app trước khi dạy.** Các ghi chú này không nằm trong speaker notes.
+- Cặp cha Hug và con Fill trong file mẫu dựng bằng API, chưa thử bằng tay.
+- Bản auto layout mới (mặc định từ 7/2026) có đổi cách Hug và Fill chạy không.
+- Constraint có áp cho con của auto layout khi không bật Ignore auto layout không.
+- Cài đặt baseline bằng row guide.
+- Tên nút Create component (ảnh chưa có chú thích); biểu tượng main component và instance trong panel Layers.
+- Override đôi khi mất sau khi publish library hoặc đổi variant của component cha (nguồn forum).
+- Variant đặt tên Yes và No bị đổi thành boolean và không gắn được variable (nguồn forum).
+- Giới hạn publish variables và số mode theo gói; gói Professional có đặt được Ready for dev không.
+- Phím tắt lấy từ trang help của Figma, có thể đã đổi.
+
+**Ví dụ còn là bản nháp.** Số liệu min và max, settings row, button set, pricing card và tình huống hai frame mobile, desktop là do chương trình đề xuất, chưa có nguồn công bố.
 
 **Kiểm tra nhanh.** Bốn câu cuối buổi (variables, auto layout, component, breakpoint). Bộ 40 câu đầy đủ, mỗi câu có đáp án và lỗi hiểu nhầm, là đề xuất của chương trình và nằm trong `learning/research.md`.
 
@@ -288,7 +299,7 @@ File mẫu chứa 8 dấu hiệu dưới đây. Mỗi dấu hiệu được bắ
 
 ## Activities
 
-Học viên làm ngay từ đầu trên file của học viên, không có phần demo trước. Người hướng dẫn chỉ ra chỗ sai và sửa cùng học viên khi đang làm.
+Các nhiệm vụ này là bài tập sau buổi. Trong buổi, người hướng dẫn demo; học viên làm trên file của mình rồi gửi lại.
 
 ### Mở đầu: kiểm file (10 phút)
 
