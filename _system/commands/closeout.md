@@ -34,7 +34,9 @@ Metrics to capture, numbers only: date taken, target level, career readiness %, 
 
 ## 3. Gather the growth evidence
 
-Read every recap in `mentees/<slug>/sessions/` and the coaching plan's "How Success Looks Like" table. Build, privately:
+Run the `evidence-reader` agent with the mentee's slug and anything the user has already said about the mentee's growth. It reads the whole record and writes `mentees/<slug>/closeout/evidence-log.md`. If the log already exists, ask the user whether to reuse it or archive it first. Then check two or three of its key claims against the source, show the user its questions, and add the answers to the log labelled as the user's. If the agent is not available, do the reading yourself by following `.claude/agents/evidence-reader.md`.
+
+From the log, take:
 
 - **Observed change:** specific behaviours that differ from Session 1, each with the session it appeared in. Prefer observed behaviour over a rating delta (the close-out template says so).
 - **Success markers:** each marker from the plan as met, partly met, or not yet, with one line of evidence. Mark `[to confirm]` where the recaps give no evidence.
