@@ -358,7 +358,7 @@ This helps you:
 │   ├── online-course/ , assessment-tool/
 ├── mentees/                 ← FOLLOW UP (private): one folder per mentee
 │   ├── training-log.md
-│   └── [mentee-name]/  plan/ sessions/ slides/ transcripts/ assessments/ homework/
+│   └── [mentee-name]/  plan/ assessments/ sessions/ slides/ transcripts/ (raw/) homework/ closeout/
 ├── showcase/                ← SHOW: public/, private/, testimonials.md
 ├── business/                ← services/ (pricing, leads), profile/ (CV, bios), content/ (social)
 └── _system/                 ← rules/ (incl. slide-deck-rules.md), templates/, scripts/

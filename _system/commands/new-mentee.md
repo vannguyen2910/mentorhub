@@ -9,5 +9,5 @@ Set up a new mentee: $ARGUMENTS
 2. Run:
    `python3 _system/scripts/mentee.py new "<Full Name>" --role ... --level ... --target ... --program ... --sessions N --programme-page <slug> --start YYYY-MM-DD --cadence ... --goal ... --project ... --build`
    (omit flags you have no value for).
-3. Tell the user what was created, then remind them of the mandatory step from CLAUDE.md: run the self-assessment tool (`programs/assessment-tool/student-design-assessment.html`) with the mentee at or before session 1 and save the PDF in `mentees/<slug>/assessments/` and copy the headline numbers (readiness %, profile, craft/behaviour %, AI readiness, target level, date) into the Baseline column of `mentees/<slug>/assessment.md`.
+3. Tell the user what was created, then remind them of the mandatory step from CLAUDE.md: run the self-assessment tool (`programs/assessment-tool/student-design-assessment.html`) with the mentee at or before session 1 and save the PDF as `mentees/<slug>/assessments/assessment-baseline-YYYY-MM-DD.pdf` and copy the headline numbers (readiness %, profile, craft/behaviour %, AI readiness, target level, date) into the Baseline column of `mentees/<slug>/assessment.md`.
 4. Offer to help fill in the coaching plan in `plan/`. Never put the mentee's name in `*-lesson.md` or `*-slide-outline.md` files.
