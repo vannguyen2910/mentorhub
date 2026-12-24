@@ -47,9 +47,10 @@ Use `_system/learning templates/_template-programme-closeout.md`, not the plain 
 The recap stays in `sessions/` because the other commands look for it there. Everything about the whole programme goes in `mentees/<slug>/closeout/` (private, never published):
 
 - `evidence-log.md`: the evidence from step 3, with its sources
-- `playback-mentee.md`: the detailed playback for the mentee; scores are allowed
-- `playback-manager.md`: only if the user wants one for the mentee's manager. High level, no scores, no career directions, nothing the mentee said in confidence. Remind the user to check with the mentee before sending it
+- `playback-mentee.md` and, only for a mentee who came through their company and only if the user wants one, `playback-manager.md`
 - `_archive/`: older versions
+
+Write the playbacks with the `teaching:programme-playback` skill, after the evidence log. It decides what each version may contain and how it should sound. If the skill is not installed, read `~/Developer/skills/plugins/teaching/skills/programme-playback/SKILL.md` and follow it.
 
 ## 5. Update the public-facing source files (numbers only)
 
@@ -86,6 +87,6 @@ Run `python3 _system/scripts/build-home.py` (site rebuild rule), then report:
 
 - baseline vs reassessment table (3 to 5 rows), or the explicit "baseline not on file" flag
 - what moved, in two sentences
-- files changed, with paths
+- files changed, with paths, including the playbacks
 - items waiting on the user: approve the assessment edits, send the three drafts, confirm testimonial permission, decide on the pitch deck stat
 - anything still `[to confirm]`
