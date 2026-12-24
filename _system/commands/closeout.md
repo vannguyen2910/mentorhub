@@ -25,8 +25,19 @@ Read `mentees/<slug>/mentee.md` (planned `sessions`, `start`, `status`), `sessio
 1. `mentees/<slug>/assessment.md`, Baseline column
 2. `mentees/<slug>/assessments/` (`assessment-baseline-YYYY-MM-DD.*`, or the tool's PDF)
 3. the coaching plan's "Baseline Assessment" section in `mentees/<slug>/plan/`
+4. a website report (see "Website reports" below) completed before session 2; copy it to `assessments/assessment-baseline-YYYY-MM-DD.md`
 
-**Reassessment:** the user ran the self-assessment tool (`programs/assessment-tool/student-design-assessment.html`) with the mentee. Take the results from what the user pastes, or from a file in `assessments/` (save it as `assessment-post-YYYY-MM-DD.*`). If neither exists, stop and ask for the numbers. Do not estimate them.
+**Reassessment (optional):** the mentee does the self-assessment again on their own at https://uxlevelup.com/training/self-assessment.html. It has the same items and scoring as the tool in `programs/assessment-tool/`, so the two results can be compared. Look for the result in this order:
+1. `mentees/<slug>/assessments/assessment-post-*`, or what the user pastes
+2. a website report completed after the second-to-last session; copy it to `assessments/assessment-post-YYYY-MM-DD.md`. An older report is not a reassessment: say it exists and ask.
+
+**Website reports:** the website saves a report in `programs/assessment-tool/reports/` for everyone who finishes the assessment. List only the `# Self-assessment:` and `- Completed:` lines, and match the mentee's name ignoring accents, case and word order. The folder also holds other people's reports and emails: open only the one that matches. If more than one person could match, or the name is only close, show the user the name and date and ask. Copy, never move, and name the copy by its `Completed` date. Never touch the `_KHÔNG XOÁ` sample file. If the mentee says they finished but there is no report, ask the user to look in their email for "Self-assessment completed (REPORT NOT SAVED)", which carries the report.
+
+A report has every rating, the target, readiness, archetype, AI readiness and the mentee's notes, but no craft % or behaviour %: write "not on file" for those. If its target differs from the baseline's, say that the percentages cannot be compared. Never estimate a number.
+
+If there is no result yet, ask the user once:
+- **Invite the mentee:** draft a short Vietnamese message with the link. Say it is optional, and ask them to use the same name and target level as last time. The report arrives in the reports folder, so they need not send anything back. The user sends the message. Carry on with step 3 meanwhile and add the numbers when they arrive.
+- **Skip it:** close out without it. Write "not taken" in the Reassessment column, leave the Post-training column in `assessment.md` blank, leave the score comparison out of the playbacks, and rest the growth story on the evidence log.
 
 If no baseline exists anywhere, flag it explicitly: the comparison table cannot show movement, and the close-out will say "baseline not on file" in those cells. Offer the honest alternative (compare against the coaching plan's stated starting point and the first recap's observations), clearly labelled as qualitative.
 
@@ -40,7 +51,7 @@ From the log, take:
 
 - **Observed change:** specific behaviours that differ from Session 1, each with the session it appeared in. Prefer observed behaviour over a rating delta (the close-out template says so).
 - **Success markers:** each marker from the plan as met, partly met, or not yet, with one line of evidence. Mark `[to confirm]` where the recaps give no evidence.
-- **What did not move:** areas still "Developing", taken from the reassessment, not from your impression.
+- **What did not move:** areas still "Developing", taken from the reassessment, not from your impression. Without one, use the items the evidence log keeps at their baseline level, and say that is the source.
 
 ## 4. Write the close-out recap
 
@@ -56,7 +67,7 @@ Write the playbacks with the `teaching:programme-playback` skill, after the evid
 
 ## 5. Update the public-facing source files (numbers only)
 
-- `mentees/<slug>/assessment.md`: fill the Post-training column. Numbers and labels only. No notes, no commentary, because this table is published on the mentee's page. If the Baseline column is blank, leave it blank and say so.
+- `mentees/<slug>/assessment.md`: if there is a reassessment, fill the Post-training column. Numbers and labels only. No notes, no commentary, because this table is published on the mentee's page. If the Baseline column is blank, leave it blank and say so.
 - `mentees/<slug>/mentee.md`: set `status: "completed"` and `end: YYYY-MM-DD`.
 
 Show both edits to the user before saving them.
@@ -87,8 +98,8 @@ List up to 3 ideas from the programme that could become class material, describe
 
 Run `python3 _system/scripts/build-home.py` (site rebuild rule), then report:
 
-- baseline vs reassessment table (3 to 5 rows), or the explicit "baseline not on file" flag
+- baseline vs reassessment table (3 to 5 rows), or the explicit "baseline not on file" or "reassessment not taken" flag
 - what moved, in two sentences
 - files changed, with paths, including the playbacks
-- items waiting on the user: approve the assessment edits, send the three drafts, confirm testimonial permission, decide on the pitch deck stat
+- items waiting on the user: send the reassessment invitation, if one was drafted, and run `/closeout` again once the report is in; approve the assessment edits, send the three drafts, confirm testimonial permission, decide on the pitch deck stat
 - anything still `[to confirm]`

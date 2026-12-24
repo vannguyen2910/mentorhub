@@ -31,7 +31,7 @@ You read everything on file for one mentee and record what it shows, with a sour
 English, no praise, one file: `mentees/<slug>/closeout/evidence-log.md`. Sections in this order:
 
 1. **Sources:** what was read, and what is missing, blank, unlabelled or cut short.
-2. **Self-assessments:** first and second side by side, copied exactly. A value not on file is "not on file".
+2. **Self-assessments:** first and second side by side, copied exactly. A value not on file is "not on file". The second one is optional: if there is none, say so in one line and carry on; it is not a gap in the record.
 3. **Skills** and 4. **Behaviours:** every item in the assessment, one row each:
 
    | Item | Baseline | Evidence points to | Evidence and source | Who | Confidence |

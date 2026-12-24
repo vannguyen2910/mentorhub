@@ -32,7 +32,9 @@ next_session: n/a           # Programme complete — no further sessions schedul
 ## Baseline vs Reassessment
 
 <!-- The whole point of capturing a baseline at kickoff: show real movement, not just a final score.
-     Pull baseline numbers from the coaching plan's "Baseline Assessment" section. -->
+     Pull baseline numbers from the coaching plan's "Baseline Assessment" section.
+     The reassessment is optional: if the mentee skipped it, write "not taken" in that column and
+     base "What moved and why" on the evidence log. -->
 
 | Metric | Baseline (Session 1) | Reassessment (Final) | Change |
 |---|---|---|---|
@@ -55,7 +57,8 @@ next_session: n/a           # Programme complete — no further sessions schedul
 -
 
 **Areas to keep developing:**
-<!-- Pull directly from "Developing"/"Practising" operating behaviours in the reassessment. -->
+<!-- Pull directly from "Developing"/"Practising" operating behaviours in the reassessment,
+     or from the evidence log if there was none. -->
 -
 
 **Blockers or patterns to watch:**
