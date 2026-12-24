@@ -672,7 +672,7 @@ def mentee_detail(d, meta, plan_body, session_files, readme, mm=None):
     # artifacts/ HTML pages embed inline; Markdown files are rendered to a readable page; everything else links to the file.
     artifacts, groups = {}, {}
     SKIP_FILES = {"readme.md", "mentee.md", "sessions.md", "assessment.md", "playback.md", "profile.md"}
-    RESERVED = {"assessments", "homework", "plan", "sessions", "slides", "transcripts"}
+    RESERVED = {"assessments", "closeout", "homework", "plan", "sessions", "slides", "transcripts"}
     for f in sorted(d.rglob("*")):
         rel = f.relative_to(d)
         if not f.is_file() or any(x.startswith((".", "_")) for x in rel.parts) or rel.parts[0].lower() in RESERVED:

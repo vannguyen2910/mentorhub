@@ -12,7 +12,7 @@ mentee.py — set up mentees and log sessions, so the site (build-home.py) needs
 Each mentee folder keeps two public-facing source files; everything else on their page is derived:
   mentee.md    front matter: name, role, level, target, program, sessions, start, end, cadence, goal, project, status
   sessions.md  table: | # | Topic | Date | Status | Lesson | Playback |
-Private files (recaps in sessions/, transcripts/, assessments/) are never published.
+Private files (recaps in sessions/, transcripts/, assessments/, closeout/) are never published.
 """
 
 import argparse
@@ -26,7 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 MENTEES = ROOT / "mentees"
 TEMPLATES = ROOT / "_system" / "learning templates"
-SUBDIRS = ["artifacts", "assessments", "homework", "plan", "sessions", "slides", "transcripts"]
+SUBDIRS = ["artifacts", "assessments", "closeout", "homework", "plan", "sessions", "slides", "transcripts"]
 HEADER = "| # | Topic | Date | Status | Lesson | Playback |\n|---|---|---|---|---|---|\n"
 
 

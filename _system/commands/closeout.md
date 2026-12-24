@@ -23,10 +23,10 @@ Read `mentees/<slug>/mentee.md` (planned `sessions`, `start`, `status`), `sessio
 
 **Baseline** (never skip, never invent). Look in this order:
 1. `mentees/<slug>/assessment.md`, Baseline column
-2. `mentees/<slug>/assessments/` (a baseline file or the tool's PDF)
+2. `mentees/<slug>/assessments/` (`assessment-baseline-YYYY-MM-DD.*`, or the tool's PDF)
 3. the coaching plan's "Baseline Assessment" section in `mentees/<slug>/plan/`
 
-**Reassessment:** the user ran the self-assessment tool (`programs/assessment-tool/student-design-assessment.html`) with the mentee. Take the results from what the user pastes, or from a file in `assessments/`. If neither exists, stop and ask for the numbers. Do not estimate them.
+**Reassessment:** the user ran the self-assessment tool (`programs/assessment-tool/student-design-assessment.html`) with the mentee. Take the results from what the user pastes, or from a file in `assessments/` (save it as `assessment-post-YYYY-MM-DD.*`). If neither exists, stop and ask for the numbers. Do not estimate them.
 
 If no baseline exists anywhere, flag it explicitly: the comparison table cannot show movement, and the close-out will say "baseline not on file" in those cells. Offer the honest alternative (compare against the coaching plan's stated starting point and the first recap's observations), clearly labelled as qualitative.
 
@@ -43,6 +43,13 @@ Read every recap in `mentees/<slug>/sessions/` and the coaching plan's "How Succ
 ## 4. Write the close-out recap
 
 Use `_system/learning templates/_template-programme-closeout.md`, not the plain session template. If `mentee.py log` already created a recap file for the final session, fill that file in place instead of creating a second one. Save as `mentees/<slug>/sessions/session-NN-<topic>.md` with `draft: true`. Fill every section: Baseline vs Reassessment (with the Change column), What moved and why (2 to 3 sentences, observed behaviour first), Key Observations, Feedback Given, Commitments & Next Steps (tied to what is still "Developing"), My Notes as Trainer. Candid wording is allowed here because the file is private.
+
+The recap stays in `sessions/` because the other commands look for it there. Everything about the whole programme goes in `mentees/<slug>/closeout/` (private, never published):
+
+- `evidence-log.md`: the evidence from step 3, with its sources
+- `playback-mentee.md`: the detailed playback for the mentee; scores are allowed
+- `playback-manager.md`: only if the user wants one for the mentee's manager. High level, no scores, no career directions, nothing the mentee said in confidence. Remind the user to check with the mentee before sending it
+- `_archive/`: older versions
 
 ## 5. Update the public-facing source files (numbers only)
 
