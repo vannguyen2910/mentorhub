@@ -909,7 +909,7 @@ def load_mentees():
             log_rows = re.findall(r"^\|\s*\d+\s*\|", rt, re.M)
             if log_rows and len(log_rows) > len(sessions):
                 sessions = [None] * len(log_rows)
-        assess = sorted((d / "assessments").glob("*")) if (d / "assessments").exists() else []
+        assess = [f for f in sorted((d / "assessments").glob("*")) if not f.name.startswith("assessment-post")] if (d / "assessments").exists() else []
         links = []
         for label, p in [("Coaching plan", plan_pdf or plan), ("Baseline", assess[0] if assess else None)]:
             if p:

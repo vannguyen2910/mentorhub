@@ -111,4 +111,4 @@ Run `python3 _system/scripts/build-home.py`, then start the `docs` entry from `.
 
 ## 13. Final session only
 
-If this was the programme's final session, follow the close-out rule in CLAUDE.md (close-out template, baseline vs reassessment, testimonial capture) and set `status: "completed"` and `end:` in `mentees/<slug>/mentee.md`, and fill the Post-training column of `mentees/<slug>/assessment.md` from the reassessment (numbers only). If no baseline is on file, flag that explicitly.
+If this was the programme's final session, follow the close-out rule in CLAUDE.md (close-out template, baseline vs reassessment, testimonial capture) and set `status: "completed"` and `end:` in `mentees/<slug>/mentee.md`, and fill the Post-training column of `mentees/<slug>/assessment.md` from the reassessment (numbers only; the reassessment is optional, so leave it blank if there is none). If no baseline is on file, flag that explicitly.
