@@ -16,6 +16,8 @@ next-session: "Design System. Dùng lại variables và component của buổi n
 programs: [ui-ux-fundamentals:06b]
 ---
 
+> Đồng bộ với deck ngày 2026-12-26: deck còn 42 slide. Ba slide "Layout guide và lưới 8", "Dựng một settings row" và "Nested instance và slot" không còn trong deck. Bản trước nằm trong `_archive/` (`-pre-notes-format-2026-12-26`).
+
 ## Overview
 
 Một file Figma chạy được không bắt đầu từ màn hình đẹp. Nó bắt đầu từ ba thứ mà người khác nhìn vào là hiểu: màu và khoảng cách đến từ đâu, layout co giãn theo luật nào, và phần tử lặp lại được dựng một lần hay chép nhiều lần.
@@ -82,14 +84,14 @@ Học viên dọn file theo guide dưới đây trước buổi, khoảng 20 đ�
 |---|---|---|
 | 0:00 đến 0:02 | Mở đầu, 2 phút | Bìa, agenda |
 | 0:02 đến 0:11 | Variables, 9 phút | Loại variable, styles, alias, panel Variables |
-| 0:11 đến 0:27 | Auto layout, 16 phút | Hug, Fill, Fixed, min và max, Wrap, constraints, layout guide |
-| 0:27 đến 0:45 | Components, 18 phút | Main và instance, variant, property, override, slot |
-| 0:45 đến 0:51 | Breakpoints, 6 phút | Mode, pricing card hai kích thước |
-| 0:51 đến 0:54 | Handoff, 3 phút | Dev Mode, checklist |
-| 0:54 đến 0:57 | Kết, 3 phút | Kiểm tra nhanh, giao bài |
-| 0:57 đến 1:00 | Dự phòng | Câu hỏi, demo chạy quá giờ |
+| 0:11 đến 0:24:30 | Auto layout, 13,5 phút | Hug, Fill, Fixed, min và max, Wrap, constraints |
+| 0:24:30 đến 0:41 | Components, 16,5 phút | Main và instance, variant, property, override |
+| 0:41 đến 0:47 | Breakpoints, 6 phút | Mode, pricing card hai kích thước |
+| 0:47 đến 0:50:30 | Handoff, 3,5 phút | Dev Mode, checklist |
+| 0:50:30 đến 0:53:30 | Kết, 3 phút | Kiểm tra nhanh, giao bài |
+| 0:53:30 đến 1:00 | Dự phòng | Câu hỏi, demo chạy quá giờ |
 
-Nếu chạy quá giờ, lướt qua phím tắt, property của TextField, button set của file mẫu và layout guide. Kiểm file không còn là phần trong buổi: học viên dọn file trước buổi theo guide. `[to confirm]` Phần mở bài Kiểm file và thời lượng ghi trong các nhiệm vụ bên dưới còn theo bản 90 phút.
+Nếu chạy quá giờ, lướt qua phím tắt, property của TextField và button set của file mẫu. Kiểm file không còn là phần trong buổi: học viên dọn file trước buổi theo guide. `[to confirm]` Phần mở bài Kiểm file và thời lượng ghi trong các nhiệm vụ bên dưới còn theo bản 90 phút.
 
 ---
 
@@ -232,7 +234,7 @@ Lỗi thường gặp (forum Figma và blog [8]):
 
 ### 6. Nội dung mở rộng theo từng phần
 
-Deck có 45 slide, không còn phụ lục. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).
+Deck có 42 slide, không còn phụ lục. Phần này ghi các nội dung được thêm vào ngoài bốn nhiệm vụ gốc, gom theo phần của buổi. Thời lượng cho các nội dung này chưa được chia lại (xem Session Plan).
 
 **Phần 2, Variables**
 - Sáu loại variable: color, number, string, boolean, timing, easing. Tối đa 5.000 variable mỗi collection, publish được; giới hạn publish theo gói chưa xác nhận. Scope giới hạn nơi variable hiện ra.
@@ -242,12 +244,12 @@ Deck có 45 slide, không còn phụ lục. Phần này ghi các nội dung đư
 - Wrap cho danh sách có số phần tử thay đổi; gap tự động Between, Around, Evenly.
 - Ignore auto layout (trước đây gọi là absolute position) cho phần tử nằm ngoài flow, như badge ở góc.
 - Constraints so với auto layout: constraint neo vào cạnh khung cha; auto layout sắp xếp theo luật. `[to confirm]` Constraint của con trong auto layout chỉ có tác dụng khi con bật Ignore auto layout.
-- Layout guide (tên mới của layout grid từ 5/2025): grid, columns, rows; baseline bằng row guide kiểu Top. `[to confirm]` Cài đặt baseline.
-- Ví dụ dựng mẫu: settings row. Ví dụ là bản nháp do chương trình đề xuất, chưa có nguồn công bố.
+- Không còn trong deck, `[to confirm]` có giữ trong lesson hay không: Layout guide (tên mới của layout grid từ 5/2025): grid, columns, rows; baseline bằng row guide kiểu Top. `[to confirm]` Cài đặt baseline.
+- Không còn trong deck, `[to confirm]` có giữ trong lesson hay không: ví dụ dựng mẫu settings row. Ví dụ là bản nháp do chương trình đề xuất, chưa có nguồn công bố.
 
 **Phần 4, Components**
 - Main component là bản gốc; instance nối với bản gốc. Override là thay đổi chỉ ở một instance, phần đã override không đổi theo bản gốc; Reset overrides đưa về bản gốc và giữ liên kết; detach cắt liên kết. Go to main component để mở bản gốc. `[to confirm]` Tên lệnh và vị trí menu trong giao diện hiện tại; override đôi khi mất sau khi publish hoặc đổi variant của component cha (nguồn forum).
-- Nested instance (Expose properties from, Nested instances), Slot (loại property thứ năm, có trên mọi gói, Cmd hoặc Ctrl + Shift + S), preferred instances.
+- Nested instance (Expose properties from, Nested instances), Slot (loại property thứ năm, có trên mọi gói, Cmd hoặc Ctrl + Shift + S), preferred instances. Không còn slide riêng; Expose properties from và Slot chỉ được nhắc ở slide Menu Properties. `[to confirm]` Có giữ preferred instances trong lesson hay không.
 - Ví dụ dựng mẫu: button set (Style, Size, State). Bản nháp do chương trình đề xuất.
 - Ba phím tắt: Shift A (thêm auto layout), Option K hoặc Ctrl Alt K (tạo component), Cmd D hoặc Ctrl D (nhân bản variant). Phím Detach chưa xác nhận nên không dạy.
 
