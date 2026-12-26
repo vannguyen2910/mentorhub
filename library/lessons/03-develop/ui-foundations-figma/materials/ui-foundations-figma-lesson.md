@@ -57,7 +57,7 @@ File có pages, tên layer và cấu trúc rõ. Màu và spacing trong file lấ
 - File của học viên, đã dọn theo guide ở mục Pre-Class Preparation.
 - Ba thứ từ buổi UI Fundamentals: `chosen-concept.png` (thô, chưa làm sạch), decision sheet, token set (từ bài vẽ lại màn hình tham chiếu).
 - File mẫu "xấu" trong Figma, học viên nhân bản về tài khoản của học viên. `[to confirm]` Link và quyền chia sẻ (xem, nhân bản); file hiện nằm ở bản nháp của người hướng dẫn.
-- Sáu sơ đồ trong `assets/diagrams/`, ảnh `assets/bad-file-sample-screen.png` và mười bốn ảnh chụp giao diện Figma của người hướng dẫn trong `assets/screens/` (panel Variables, Styles, Text styles, menu thêm style, panel Auto layout, component set Button, Main và Instance, property của TextField, cùng sáu ảnh chỉ vị trí chức năng: menu Resizing, nút Wrap và Gap, Ignore auto layout và Constraints, Create component, menu Properties, Go to main component).
+- Sáu sơ đồ trong `assets/diagrams/`, sáu sơ đồ `assets/ui-foundations-figma-*.html` (slide 06, 14, 17, 26, 30, 35), ảnh `assets/bad-file-sample-screen.png` và mười bốn ảnh chụp giao diện Figma của người hướng dẫn trong `assets/screens/` (panel Variables, Styles, Text styles, menu thêm style, panel Auto layout, component set Button, Main và Instance, property của TextField, cùng sáu ảnh chỉ vị trí chức năng: menu Resizing, nút Wrap và Gap, Ignore auto layout và Constraints, Create component, menu Properties, Go to main component).
 
 ---
 

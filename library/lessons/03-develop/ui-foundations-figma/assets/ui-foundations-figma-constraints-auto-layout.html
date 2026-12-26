@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Constraints và auto layout</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>* { box-sizing: border-box; margin: 0; } body { background: #FFFFFF; padding: 48px; } .diagram-container { overflow-x: auto; } svg { display: block; width: 100%; min-width: 1728px; }</style>
+</head>
+<body>
+<div class="diagram-container">
+<svg viewBox="0 0 1728 636" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ui-foundations-figma-constraints-auto-layout-title ui-foundations-figma-constraints-auto-layout-desc">
+<title id="ui-foundations-figma-constraints-auto-layout-title">Constraints và auto layout</title>
+<desc id="ui-foundations-figma-constraints-auto-layout-desc">Constraints giữ badge cách cạnh phải 32 khi khung rộng ra; auto layout tự dời các mục dưới khi mục đầu cao lên.</desc>
+<defs>
+<marker id="a" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto"><polygon points="0 0, 5 2, 0 4" fill="#3D3552"/></marker>
+<marker id="p" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto"><polygon points="0 0, 5 2, 0 4" fill="#6B3FEE"/></marker>
+</defs>
+<g transform="translate(0 0)">
+<text x="0" y="35.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Constraints</text>
+<text x="0" y="76.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Neo vào cạnh khung cha. Hợp với badge, nút nổi.</text>
+<path d="M284 320L356 320" fill="none" stroke="#3D3552" stroke-width="3" marker-end="url(#a)"/>
+<text x="0" y="152.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Khung 272</text>
+<rect x="1" y="173" width="270" height="334" rx="15" fill="#FFFFFF" stroke="#1A1325" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M240 226L270 226" fill="none" stroke="#6B3FEE" stroke-width="3"/>
+<rect x="137" y="201" width="102" height="50" rx="9" fill="#EAE0FF" stroke="#6B3FEE" stroke-width="2"/>
+<text x="188" y="234.4" font-size="24" font-weight="600" fill="#1A1325" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif">Badge</text>
+<text x="136" y="284.4" font-size="24" font-weight="600" fill="#4A24C4" text-anchor="start" font-family="'Inter', sans-serif">cách 32</text>
+<rect x="33" y="309" width="206" height="166" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="56" y="352.4" font-size="24" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Ảnh</text>
+<text x="368" y="152.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Khung 440</text>
+<rect x="369" y="173" width="438" height="334" rx="15" fill="#FFFFFF" stroke="#1A1325" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M776 226L806 226" fill="none" stroke="#6B3FEE" stroke-width="3"/>
+<rect x="673" y="201" width="102" height="50" rx="9" fill="#EAE0FF" stroke="#6B3FEE" stroke-width="2"/>
+<text x="724" y="234.4" font-size="24" font-weight="600" fill="#1A1325" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif">Badge</text>
+<text x="672" y="284.4" font-size="24" font-weight="600" fill="#4A24C4" text-anchor="start" font-family="'Inter', sans-serif">cách 32</text>
+<rect x="401" y="309" width="374" height="166" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="424" y="352.4" font-size="24" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Ảnh</text>
+<text x="0" y="581.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Khung rộng ra, badge vẫn cách</text>
+<text x="0" y="620.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">cạnh phải 32.</text>
+</g>
+<g transform="translate(904 0)">
+<text x="0" y="35.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Auto layout</text>
+<text x="0" y="76.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Xếp lần lượt theo luật. Hợp với danh sách, nút, thẻ.</text>
+<path d="M364 320L448 320" fill="none" stroke="#3D3552" stroke-width="3" marker-end="url(#a)"/>
+<text x="0" y="152.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Trước</text>
+<rect x="1" y="173" width="350" height="274" rx="15" fill="#FFFFFF" stroke="#1A1325" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="33" y="205" width="286" height="58" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="52" y="242.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 1</text>
+<rect x="33" y="281" width="286" height="58" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="52" y="318.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 2</text>
+<rect x="33" y="357" width="286" height="58" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="52" y="394.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 3</text>
+<text x="460" y="152.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Sau khi thêm chữ</text>
+<rect x="461" y="173" width="350" height="314" rx="15" fill="#FFFFFF" stroke="#1A1325" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="493" y="205" width="286" height="98" rx="11" fill="#EAE0FF" stroke="#6B3FEE" stroke-width="2"/>
+<text x="512" y="244.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 1</text>
+<text x="512" y="278.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">nội dung dài hơn</text>
+<rect x="493" y="321" width="286" height="58" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="512" y="358.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 2</text>
+<rect x="493" y="397" width="286" height="58" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="512" y="434.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 3</text>
+<text x="0" y="581.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Mục 1 cao lên, các mục dưới</text>
+<text x="0" y="620.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">tự dời xuống, gap vẫn là 16.</text>
+</g>
+</svg>
+</div>
+</body>
+</html>

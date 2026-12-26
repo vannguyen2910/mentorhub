@@ -124,6 +124,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: có (file mẫu xấu: ba nút cam)
 - Câu hỏi hay gặp: Nhìn bằng mắt thì giống nhau, sao vẫn coi là sai? Vì mắt không phân biệt được E8590C và E8590D, nhưng việc đổi màu hàng loạt thì cần biết chính xác chỗ nào dùng giá trị nào.
+- Hình: `../assets/bad-file-sample-screen.png`
 - 🎨 Visual hint: REAL. `assets/bad-file-sample-screen.png`, ảnh chụp màn hình file mẫu, gần như toàn khung, khoanh nhẹ ba nút cam.
 
 ---
@@ -184,7 +185,8 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: Không cần. Slide so sánh khái niệm.
 - Câu hỏi hay gặp: Có phải bỏ styles không? Không, styles vẫn dùng cho nhóm thuộc tính.
-- 🎨 Visual hint: Two-column compare: Styles và Variables, mỗi bên ba dòng.
+- Hình: `../assets/ui-foundations-figma-styles-variables.html`
+- 🎨 Visual hint: SCHEMATIC. Hai thẻ trên nền tím: text style gom ba thuộc tính; variable semantic trỏ tới primitive theo mode Light và Dark.
 
 ---
 
@@ -211,6 +213,7 @@ last_synced: 2026-12-26
 - Thời lượng: 3 phút
 - Ví dụ: có (ảnh chụp từ file design system mẫu của người hướng dẫn)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/variables-panel.png`
 - 🎨 Visual hint: REAL. Ảnh chụp panel Variables, đặt bên phải; ba dòng chú thích bên trái.
 
 ---
@@ -240,6 +243,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: có (ba ảnh chụp từ file design system mẫu)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/styles-panel.png`, `../assets/screens/text-styles.png`, `../assets/screens/styles-add-menu.png`
 - 🎨 Visual hint: REAL. Ba ảnh chụp xếp ngang, mỗi ảnh một chú thích ngắn.
 
 ---
@@ -287,6 +291,7 @@ last_synced: 2026-12-26
 - Thời lượng: 2,5 phút
 - Ví dụ: có (file mẫu xấu: hàng "Nhắc tôi trước 30 phút")
 - Câu hỏi hay gặp: Vì sao Fill không hiện trong panel? Vì khung cha chưa phải auto layout, hoặc layer con đang ở Ignore auto layout (trước đây gọi là absolute position).
+- Hình: `../assets/diagrams/hug-fill-fixed.html`
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/hug-fill-fixed.html`: bốn cặp cha và con; ô cuối màu cam, chữ bị cắt.
 
 ---
@@ -318,6 +323,7 @@ last_synced: 2026-12-26
 - Thời lượng: 2 phút
 - Ví dụ: có (ảnh chụp menu Resizing của một frame Fill)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/resizing-menu-where.jpg`
 - 🎨 Visual hint: REAL. Ảnh chụp menu Resizing, khung đỏ quanh hai dòng min và max (`assets/screens/resizing-menu-where.jpg`).
 
 ---
@@ -347,6 +353,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: bản nháp (nút Fill trong ba khung cha 192, 320, 560; số liệu do chương trình đặt)
 - Câu hỏi hay gặp: Bản auto layout mới có đổi cách Hug và Fill chạy không? Đang cần kiểm trong app; kết luận được ghi vào lesson trước khi dạy.
+- Hình: `../assets/diagrams/min-max-width.html`
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/min-max-width.html`: ba hàng cha 192, 320, 560 với cùng một con Fill; hàng một và ba nhấn cam.
 
 ---
@@ -376,6 +383,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: có (ảnh chụp panel Auto layout)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/auto-layout-panel.png`
 - 🎨 Visual hint: REAL. Ảnh chụp panel Auto layout bên phải; ba dòng chú thích bên trái.
 
 ---
@@ -405,7 +413,8 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: bản nháp (danh sách tag trong khung hẹp)
 - Câu hỏi hay gặp: Wrap khác gì tạo hai hàng? Hai hàng thủ công không tự xuống dòng khi nội dung đổi.
-- 🎨 Visual hint: SCHEMATIC. Hai thẻ: khung có tag tràn và khung có tag xuống hai hàng.
+- Hình: `../assets/ui-foundations-figma-wrap.html`
+- 🎨 Visual hint: SCHEMATIC. Cùng một khung và bốn tag: bên trái tag cuối tràn ra ngoài khung, bên phải tag cuối xuống dòng.
 
 ---
 
@@ -436,6 +445,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: có (ảnh chụp panel Auto layout với Wrap bật)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/layout-panel-where.png`
 - 🎨 Visual hint: REAL. Ảnh cột Auto layout, khung đỏ quanh nút Wrap và hai ô Gap (`assets/screens/layout-panel-where.png`).
 
 ---
@@ -465,6 +475,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: có (ảnh chụp badge trên thẻ sản phẩm)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/constraints-ignore-where.png`
 - 🎨 Visual hint: REAL. Ảnh panel Position, hai khung đỏ quanh nút Ignore và mục Constraints (`assets/screens/constraints-ignore-where.png`).
 
 ---
@@ -492,7 +503,8 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: Không cần. Slide so sánh khái niệm.
 - Câu hỏi hay gặp: Dùng cái nào trước? Danh sách và thẻ dùng auto layout; phần tử nổi dùng constraint.
-- 🎨 Visual hint: Two-column compare: Constraints và Auto layout, mỗi bên ba dòng.
+- Hình: `../assets/ui-foundations-figma-constraints-auto-layout.html`
+- 🎨 Visual hint: SCHEMATIC. Bên trái badge ghim cách cạnh phải khi khung rộng ra; bên phải danh sách tự dời khi mục đầu cao lên.
 
 ---
 
@@ -595,6 +607,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: có (ảnh chụp khung Vertical Card được chọn)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/create-component-where.png`
 - 🎨 Visual hint: REAL. Ảnh đầu panel Design, khung đỏ quanh biểu tượng Create component (`assets/screens/create-component-where.png`).
 
 ---
@@ -624,6 +637,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: có (ảnh Main và Instance)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/main-and-instances.png`
 - 🎨 Visual hint: REAL. Ảnh Main và Instance bên phải; ba dòng chú thích bên trái.
 
 ---
@@ -657,6 +671,7 @@ last_synced: 2026-12-26
 - Thời lượng: 2 phút
 - Ví dụ: có (file mẫu xấu: bốn nút copy)
 - Câu hỏi hay gặp: Khi nào dùng Boolean, khi nào dùng Variant? Boolean cho thứ chỉ có hai trạng thái ẩn và hiện; Variant khi có từ ba lựa chọn trở lên hoặc khi nhiều layer đổi cùng lúc.
+- Hình: `../assets/diagrams/component-set-properties.html`
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/component-set-properties.html`: component set Button (cam) và bốn node property bên dưới.
 
 ---
@@ -686,6 +701,7 @@ last_synced: 2026-12-26
 - Thời lượng: 2 phút
 - Ví dụ: có (ảnh chụp menu Create property của một component)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/component-properties-where.png`
 - 🎨 Visual hint: REAL. Ảnh menu Create property, khung đỏ quanh dấu cộng và dòng Nested instances (`assets/screens/component-properties-where.png`).
 
 ---
@@ -715,6 +731,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: có (ảnh ma trận Button từ file mẫu)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/button-component-set.webp`
 - 🎨 Visual hint: REAL. Ảnh ma trận Button bên phải; ba dòng chú thích bên trái.
 
 ---
@@ -742,7 +759,8 @@ last_synced: 2026-12-26
 - Thời lượng: 1,5 phút
 - Ví dụ: bản nháp (nút ở màn hình đăng ký)
 - Câu hỏi hay gặp: Reset khác detach thế nào? Reset giữ liên kết, detach cắt liên kết.
-- 🎨 Visual hint: Two-column compare: Override và Reset, mỗi bên ba dòng.
+- Hình: `../assets/ui-foundations-figma-instance-override.html`
+- 🎨 Visual hint: SCHEMATIC. Một bản gốc và ba nút: còn liên kết, đã override, đã detach.
 
 ---
 
@@ -798,6 +816,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: có (ảnh chụp instance Vertical Card)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/go-to-main-where.png`
 - 🎨 Visual hint: REAL. Ảnh đầu panel của instance, khung đỏ quanh nút và chú thích (`assets/screens/go-to-main-where.png`).
 
 ---
@@ -827,6 +846,7 @@ last_synced: 2026-12-26
 - Thời lượng: 1 phút
 - Ví dụ: có (ảnh TextField và panel property)
 - Câu hỏi hay gặp: None.
+- Hình: `../assets/screens/textfield-properties.webp`
 - 🎨 Visual hint: REAL. Ảnh canvas và panel property bên phải; ba dòng chú thích bên trái.
 
 ---
@@ -855,8 +875,9 @@ last_synced: 2026-12-26
   > Câu hỏi cho lớp: nút chính của mình đã đủ những state nào?
 - Thời lượng: 2 phút
 - Ví dụ: bản nháp (button set)
-- Câu hỏi hay gặp: Có phải làm hết 24 tổ hợp không? Không, buổi này chỉ cần một chiều.
-- 🎨 Visual hint: SCHEMATIC. Hai thẻ: variant và property cùng variable.
+- Câu hỏi hay gặp: Có phải làm hết 36 tổ hợp không? Không, buổi này chỉ cần một chiều.
+- Hình: `../assets/ui-foundations-figma-button-set.html`
+- 🎨 Visual hint: SCHEMATIC. Lưới nút theo ba Style và bốn State ở size M; danh sách property và variable bên phải.
 
 ---
 
@@ -958,6 +979,7 @@ last_synced: 2026-12-26
 - Thời lượng: 2,5 phút
 - Ví dụ: bản nháp (designer nhân bản frame mobile thành desktop; tình huống do chương trình đặt)
 - Câu hỏi hay gặp: Có cần đủ ba mode không? Với hai kích thước thì hai mode là đủ; mode thứ ba có thể thêm sau.
+- Hình: `../assets/diagrams/breakpoints-modes.html`
 - 🎨 Visual hint: SCHEMATIC. `assets/diagrams/breakpoints-modes.html`: ba frame (Compact một cột, Medium hai cột, Expanded ba cột) và node Breakpoint (cam) nối nét đứt tới từng frame.
 
 ---
@@ -987,7 +1009,8 @@ last_synced: 2026-12-26
 - Thời lượng: 2,5 phút
 - Ví dụ: bản nháp (pricing card)
 - Câu hỏi hay gặp: Số cột đổi nhờ mode không? Không, nhờ auto layout với Fill và min width.
-- 🎨 Visual hint: SCHEMATIC. Ba thẻ cùng cấp: Cấu trúc, Property, Breakpoint.
+- Hình: `../assets/ui-foundations-figma-pricing-card.html`
+- 🎨 Visual hint: SCHEMATIC. Ba card ngang ở Expanded, ba card dọc ở Compact; danh sách property bên phải.
 
 ---
 
