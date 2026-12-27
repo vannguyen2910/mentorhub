@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Styles và variables</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>* { box-sizing: border-box; margin: 0; } body { background: #4A24C4; padding: 48px; } .diagram-container { overflow-x: auto; } svg { display: block; width: 100%; min-width: 1728px; }</style>
+</head>
+<body>
+<div class="diagram-container">
+<svg viewBox="0 0 1728 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ui-foundations-figma-styles-variables-title ui-foundations-figma-styles-variables-desc">
+<title id="ui-foundations-figma-styles-variables-title">Styles và variables</title>
+<desc id="ui-foundations-figma-styles-variables-desc">Một text style gom font, font size và line height; một variable semantic trỏ tới primitive khác nhau ở mode Light và Dark.</desc>
+<defs>
+<marker id="a" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto"><polygon points="0 0, 5 2, 0 4" fill="#3D3552"/></marker>
+<marker id="p" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto"><polygon points="0 0, 5 2, 0 4" fill="#6B3FEE"/></marker>
+</defs>
+<g transform="translate(0 0)">
+<rect x="1" y="1" width="846" height="658" rx="21" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="40" y="67.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Styles</text>
+<text x="40" y="108.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Gom nhiều thuộc tính vào một tên</text>
+<rect x="41" y="161" width="766" height="370" rx="15" fill="#EAE0FF" stroke="#6B3FEE" stroke-width="2"/>
+<text x="72" y="208.4" font-size="24" font-weight="500" fill="#4A24C4" text-anchor="start" font-family="'JetBrains Mono', monospace">text style: heading/h1</text>
+<rect x="73" y="237" width="702" height="74" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="96" y="283.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Font</text>
+<text x="344" y="282.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'JetBrains Mono', monospace">Inter</text>
+<rect x="73" y="329" width="702" height="74" rx="11" fill="#FFFFFF" stroke="#6B3FEE" stroke-width="2"/>
+<text x="96" y="375.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Font size</text>
+<text x="344" y="374.4" font-size="24" font-weight="400" fill="#4A24C4" text-anchor="start" font-family="'JetBrains Mono', monospace">font-size/40</text>
+<rect x="73" y="421" width="702" height="74" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="96" y="467.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Line height</text>
+<text x="344" y="466.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'JetBrains Mono', monospace">48</text>
+<text x="40" y="593.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Font size bên trong lấy từ một variable.</text>
+</g>
+<g transform="translate(880 0)">
+<rect x="1" y="1" width="846" height="658" rx="21" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="40" y="67.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Variables</text>
+<text x="40" y="108.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Mỗi variable giữ một giá trị, có tên</text>
+<path d="M368 324H436Q444 324 444 316V246Q444 238 452 238H518" fill="none" stroke="#3D3552" stroke-width="3" marker-end="url(#a)"/>
+<path d="M368 368H436Q444 368 444 376V446Q444 454 452 454H518" fill="none" stroke="#3D3552" stroke-width="3" marker-end="url(#a)"/>
+<rect x="41" y="287" width="326" height="118" rx="15" fill="#EAE0FF" stroke="#6B3FEE" stroke-width="2"/>
+<text x="204" y="334.4" font-size="24" font-weight="500" fill="#4A24C4" text-anchor="middle" font-family="'JetBrains Mono', monospace">color/action/fill</text>
+<text x="204" y="374.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="middle" font-family="'Inter', sans-serif">semantic</text>
+<rect x="521" y="179" width="286" height="118" rx="15" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<rect x="545" y="215" width="46" height="46" rx="7" fill="#2E5AA8" stroke="#1A1325" stroke-width="2"/>
+<text x="612" y="226.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'JetBrains Mono', monospace">blue-500</text>
+<text x="612" y="264.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">mode Light</text>
+<rect x="521" y="395" width="286" height="118" rx="15" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<rect x="545" y="431" width="46" height="46" rx="7" fill="#739FDF" stroke="#1A1325" stroke-width="2"/>
+<text x="612" y="442.4" font-size="24" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'JetBrains Mono', monospace">blue-300</text>
+<text x="612" y="480.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">mode Dark</text>
+<text x="40" y="593.8" font-size="28" font-weight="500" fill="#1A1325" text-anchor="start" font-family="'Inter', sans-serif">Đổi mode thì đổi giá trị, tên vẫn giữ nguyên.</text>
+</g>
+</svg>
+</div>
+</body>
+</html>

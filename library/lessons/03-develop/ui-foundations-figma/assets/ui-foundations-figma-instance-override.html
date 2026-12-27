@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instance và override</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>* { box-sizing: border-box; margin: 0; } body { background: #FFFFFF; padding: 48px; } .diagram-container { overflow-x: auto; } svg { display: block; width: 100%; min-width: 1728px; }</style>
+</head>
+<body>
+<div class="diagram-container">
+<svg viewBox="0 0 1728 648" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="ui-foundations-figma-instance-override-title ui-foundations-figma-instance-override-desc">
+<title id="ui-foundations-figma-instance-override-title">Instance và override</title>
+<desc id="ui-foundations-figma-instance-override-desc">Bản gốc vừa đổi chữ: instance còn liên kết đổi theo, instance đã override giữ chữ riêng, bản đã detach không cập nhật.</desc>
+<defs>
+<marker id="a" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto"><polygon points="0 0, 5 2, 0 4" fill="#3D3552"/></marker>
+<marker id="p" markerWidth="5" markerHeight="4" refX="4" refY="2" orient="auto"><polygon points="0 0, 5 2, 0 4" fill="#6B3FEE"/></marker>
+</defs>
+<g transform="translate(0 0)">
+<path d="M400 300H512Q520 300 520 292V116Q520 108 528 108H638" fill="none" stroke="#3D3552" stroke-width="3" marker-end="url(#a)"/>
+<path d="M400 340L640 340" fill="none" stroke="#3D3552" stroke-width="3" marker-end="url(#a)"/>
+<text x="0" y="195.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Bản gốc</text>
+<rect x="1" y="233" width="398" height="214" rx="21" fill="#EAE0FF" stroke="#6B3FEE" stroke-width="2"/>
+<rect x="105" y="285" width="190" height="78" rx="11" fill="#6B3FEE" stroke="#6B3FEE" stroke-width="2"/>
+<text x="200" y="333.8" font-size="28" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif">Lưu</text>
+<text x="200" y="418.4" font-size="24" font-weight="400" fill="#1A1325" text-anchor="middle" font-family="'Inter', sans-serif">vừa đổi chữ Gửi thành Lưu</text>
+<rect x="641" y="37" width="334" height="142" rx="21" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<rect x="705" y="69" width="206" height="78" rx="11" fill="#6B3FEE" stroke="#6B3FEE" stroke-width="2"/>
+<text x="808" y="117.8" font-size="28" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif">Lưu</text>
+<text x="1032" y="99.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Instance</text>
+<text x="1032" y="140.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Còn liên kết, chữ đổi theo bản gốc.</text>
+<rect x="641" y="269" width="334" height="142" rx="21" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<rect x="705" y="301" width="206" height="78" rx="11" fill="#6B3FEE" stroke="#6B3FEE" stroke-width="2"/>
+<text x="808" y="349.8" font-size="28" font-weight="600" fill="#FFFFFF" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif">Lưu nháp</text>
+<text x="1032" y="311.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Override</text>
+<text x="1032" y="352.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Giữ chữ riêng, phần còn lại vẫn theo bản gốc.</text>
+<text x="1032" y="386.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Reset overrides thì chữ quay về Lưu.</text>
+<rect x="641" y="501" width="334" height="142" rx="21" fill="#FFFFFF" stroke="#1A1325" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="705" y="533" width="206" height="78" rx="11" fill="#FFFFFF" stroke="#1A1325" stroke-width="2"/>
+<text x="808" y="581.8" font-size="28" font-weight="600" fill="#1A1325" text-anchor="middle" font-family="'Be Vietnam Pro', sans-serif">Gửi</text>
+<text x="1032" y="563.9" font-size="34" font-weight="600" fill="#1A1325" text-anchor="start" font-family="'Be Vietnam Pro', sans-serif">Detach</text>
+<text x="1032" y="604.4" font-size="24" font-weight="400" fill="#3D3552" text-anchor="start" font-family="'Inter', sans-serif">Liên kết đã cắt, sửa bản gốc không cập nhật nữa.</text>
+</g>
+</svg>
+</div>
+</body>
+</html>
