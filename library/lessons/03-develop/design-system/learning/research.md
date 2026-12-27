@@ -1,6 +1,6 @@
 # Design System — desk research
 
-*Ngày: 2026-12-01. Giai đoạn research: chưa viết lại lesson. Bản lesson và outline tiếng Anh cũ đã lưu ở `materials/_archive/*-pre-vi-rewrite-2026-12-01.md`. Nguồn được gom bởi bốn agent research (đọc trang gốc ở một số chỗ, phần còn lại là đoạn trích từ kết quả tìm kiếm). Chỗ nào chưa mở được trang gốc thì ghi `[to confirm]`.*
+*Ngày: 2026-12-01. Giai đoạn research: chưa viết lại lesson. Bản lesson và outline tiếng Anh cũ đã lưu ở `materials/_archive/*-pre-vi-rewrite-2026-12-01.md`. Nguồn được gom bởi bốn agent research (đọc trang gốc ở một số chỗ, phần còn lại là đoạn trích từ kết quả tìm kiếm). Chỗ nào chưa mở được trang gốc thì ghi `[to confirm]`. Mục 7 ở cuối file ghi kết quả kiểm chứng ngày 2026-12-01 và thay các `[to confirm]` về gói Figma ở mục 3 và 4.*
 
 ## 1. Bối cảnh đã chốt với Winnie
 
@@ -54,11 +54,11 @@ Rút ra cho lesson: hiếm hệ thống nào dùng atoms, molecules làm tên th
 
 | Tính năng | Starter | Professional | Organization | Enterprise |
 |---|---|---|---|---|
-| Số mode mỗi collection | không ghi trong bảng `[to confirm]` | 10 | 20 | không giới hạn (extended collections) |
-| Dev Mode | không đánh dấu `[to confirm]` | có | có | có |
-| Team library | không ghi `[to confirm]` | "Team-wide design libraries" | thư viện chia sẻ giữa các team | multi-brand |
+| Số mode mỗi collection | không có | 10 | 20 | không giới hạn (extended collections) |
+| Dev Mode | không có | có | có | có |
+| Team library | không có | "Team-wide design libraries" | thư viện chia sẻ giữa các team | multi-brand |
 | Library analytics | không | không | có | có |
-| Check designs (tìm giá trị gõ tay, instance bị detach) | không | không | có (theo recap Schema 2025) | có |
+| Check designs (tìm giá trị gõ tay, instance bị detach) | không | không | có (cũng có ở Government và Education K-12, theo trang help Check designs) | có |
 
 Hệ quả cho buổi học:
 - Không dựa vào publish library khi thực hành. Mọi thứ nằm trong một file.
@@ -71,7 +71,7 @@ Hệ quả cho buổi học:
 - Component đặt tên có `/` để nhóm (`Button/Primary`), có variant property và boolean property.
 - Mỗi component có một dòng mô tả: dùng khi nào, không dùng khi nào.
 
-**Chưa xác nhận, cần thử trong app trước khi dạy:**
+**Chưa xác nhận lúc viết mục này (kết quả kiểm chứng ở mục 7):**
 - Starter có publish và dùng library được không (trang help liên quan trả về 404).
 - Slots: Schema 2025 ghi early access. Một đoạn trích nói GA từ 6/2026, chưa có nguồn gốc.
 - Đặt dấu `.` hoặc `_` trước tên component có còn ẩn nó khỏi publish không. Forum nói hai chiều.
@@ -108,7 +108,7 @@ Hệ quả cho buổi học:
 - Design tokens theo chuẩn DTCG: nhóm cộng đồng W3C ra bản ổn định đầu tiên (Format Module 2025.10) ngày 28/10/2025. Đây là báo cáo của nhóm cộng đồng, chưa phải chuẩn W3C (w3.org/community/design-tokens).
 - Code syntax của variable: đặt tên code cho variable để Dev Mode hiện `--color-primary` thay vì tên trong Figma (help.figma.com, đoạn trích).
 - Dev Mode: chế độ xem cho developer, có thông số và đoạn code.
-- Code Connect: nối component Figma với component code thật (developers.figma.com/docs/code-connect, đã mở). Gói: tài liệu developer ghi Professional, Organization, Enterprise với Dev hoặc Full seat; một số bài cũ và forum nói chỉ Organization trở lên. `[to confirm]`
+- Code Connect: nối component Figma với component code thật (developers.figma.com/docs/code-connect, đã mở). Gói: tài liệu developer ghi Professional, Organization, Enterprise với Dev hoặc Full seat; trang help Code Connect ghi Professional, Education, Organization, Government, Enterprise (xác nhận ở mục 7).
 - Tokens Studio và Style Dictionary: plugin và công cụ chuyển tokens thành file cho từng nền tảng.
 
 **Designer làm gì để hai bên ít lệch.**

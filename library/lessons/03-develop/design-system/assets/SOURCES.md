@@ -6,3 +6,7 @@
 | `carbon-figma-kit.png` | Ảnh chụp carbondesignsystem.com/designing/kits/figma | Trang công khai của IBM, dùng để minh hoạ khi giảng. Giấy phép sử dụng ảnh chụp `[to confirm]` |
 | `carbon-usage.png` | Ảnh chụp carbondesignsystem.com/components/button/usage | Như trên |
 | `carbon-code.png` | Ảnh chụp carbondesignsystem.com/components/button/code | Như trên |
+| `ds-ex-library.png` | Ảnh người hướng dẫn cung cấp (2026-12-02), file Figma mẫu Minimals Design System | Bộ kit của bên thứ ba, giấy phép dùng ảnh khi giảng `[to confirm]` |
+| `ds-ex-variables.png` | Ảnh người hướng dẫn cung cấp (2026-12-02), file Figma mẫu | Nguồn file và giấy phép `[to confirm]` |
+| `ds-ex-properties.png` | Ảnh người hướng dẫn cung cấp (2026-12-02), file Figma mẫu | Nguồn file và giấy phép `[to confirm]` |
+| `ds-ex-components.png` | Ảnh người hướng dẫn cung cấp (2026-12-02), file Figma mẫu | Nguồn file và giấy phép `[to confirm]` |
